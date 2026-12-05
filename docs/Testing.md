@@ -46,8 +46,19 @@ Related: [[Architecture]].
 
 Measured: GitHub issue listings lag 2-10 s behind writes (D-012).
 
+### 2026-12-05 Single-branch migration (Agent 1, D-014), on Agent 1's computer
+| Check | How | Result |
+| --- | --- | --- |
+| Offline MCP tests: main-only commit/push, 1,500-file commit, "someone pushed first" merge then push, fast-forward, dirty-tree refusal, conflict prediction with no changes, old branch refuses commit/push, switch_to_main keeps old branch, renames/deletes, installer duplicate removal and `--add-filesystem` | `npm test` in tools/kr-mcp | PASS (17/17) |
+| MCP server over stdio, 33 tools, real repo on main, GitHub reachable | `test/mcp-smoke.mjs` | PASS |
+| Two-agent live test: tasks, reservations, overlap, race, messages, archive, sessions, complete closes task | `test/live-coordination.mjs` | PASS (after fixing the test's step order) |
+| Environment check | `tools/Test-Environment.ps1 -Live` | PASS, WARN only: old remote branches (deleted after push), Claude Desktop registration and Obsidian vault on this computer not set up yet |
+| pre-push hook: main fast-forward and tags allowed; other branches, deleting main, non-fast-forward refused | `sh tools/git-hooks/pre-push` with crafted input | PASS |
+| PowerShell scripts parse on 5.1, ASCII only | parser over 6 scripts | PASS |
+| Rojo build | `rojo build default.project.json` | PASS |
+
 ### Still to verify on Agent 2 and Agent 3 computers
-- `Setup-Developer.ps1` with their own GitHub login and the Claude Desktop config step accepted.
+- `Setup-KeyboardRun.cmd` (Setup-Developer.ps1) with their own GitHub login and the Claude Desktop config step accepted.
 - Claude Desktop (Free) loads keyboard-run next to their Filesystem and Roblox Studio servers; verification prompt from [[Agent Start Prompt]].
 - A real message and task hand-off between two different people.
 - Claude Code loading `.mcp.json` on Agent 1's next session (needs one approval click).
