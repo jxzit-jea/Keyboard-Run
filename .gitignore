@@ -1,0 +1,48 @@
+# ---- Local agent identity and Claude local config (never shared) ----
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/*.local.*
+.claude/projects/
+.claude/todos/
+.claude/shell-snapshots/
+.claude/statsig/
+
+# ---- Secrets and credentials ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.secret
+secrets/
+.secrets/
+credentials*.json
+*.cookie
+
+# ---- Obsidian personal workspace and machine config ----
+.obsidian/
+docs/.obsidian/
+.trash/
+docs/.trash/
+
+# ---- Roblox / Rojo build outputs and Studio lock files ----
+build/
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+
+# ---- Caches, temp and OS files ----
+*.tmp
+*.temp
+*.log
+*.bak
+~$*
+node_modules/
+.cache/
+Thumbs.db
+desktop.ini
+.DS_Store
