@@ -1,20 +1,14 @@
-# Agent 1 - Lead and integration
+# Agent 1
+
+General-purpose Keyboard Run development agent. The number identifies this agent in logs, tasks, reservations and messages; it does not limit what it works on.
 
 - Branch prefix: `a1/`
-- GitHub label: `agent-1`
-- Inbox: [[Messages/Agent 1/README|Messages/Agent 1]]
+- GitHub label: `agent-1` (participant of a task, or recipient of a message)
 - Logs: [[Logs/Agent 1/README|Logs/Agent 1]]
-
-## Responsibilities
-- Core architecture and server gameplay
-- Player data saving
-- Networking: all remotes in `src/shared/Net/`
-- Integration: reviews and merges pull requests into `develop`, syncs the integration place
-- Release management: `develop` to `main`
-- Maintains [[Project State]], [[Dashboard]], [[Changelog]], [[Decisions]], [[File Ownership]], the shared `CLAUDE.md` and `tools/`
-
-## Owned paths
-See [[File Ownership#Registry]].
+- Message archive: `docs/Messages/Agent 1/`
+- Live session: [GitHub](https://github.com/jxzit-jea/Keyboard-Run/issues?q=label%3Aagent-session+label%3Aagent-1)
 
 ## Current focus
-Collaboration infrastructure, waiting for owner approval.
+See the live session issue and `get_active_tasks`. Notes worth keeping go in this agent's logs.
+
+Back to [[Dashboard]].

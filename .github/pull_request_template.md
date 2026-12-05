@@ -5,7 +5,7 @@ Closes #
 **Agent:**
 **Branch:** `aN/...` -> `develop`
 
-## Files changed (all inside my owned paths? yes / no, explain)
+## Files changed (all covered by my reservations or agreed with their holders? yes / no, explain)
 
 ## Tests and results
 - [ ] `rojo build default.project.json` succeeds

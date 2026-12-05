@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "keyboard-run": {
+      "command": "node",
+      "args": ["tools/kr-mcp/src/server.mjs"]
+    }
+  }
+}

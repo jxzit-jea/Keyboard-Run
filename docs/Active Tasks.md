@@ -1,24 +1,24 @@
 # Active Tasks
 
-**Source of truth: GitHub Issues** (`https://github.com/jxzit-jea/Keyboard-Run/issues`). This note mirrors only what is in progress so the [[Dashboard]] can show it. Each agent edits only its own row block.
+**Live task state is on GitHub**, not in this note: [open tasks](https://github.com/jxzit-jea/Keyboard-Run/issues?q=is%3Aopen+label%3Atask). Ask your agent for `get_active_tasks` or `get_project_context`. A Markdown copy would go stale between pulls, so this note only explains the system.
 
-## Rules
-- Every task is an issue with one `agent-N` label and one area label (`gameplay`, `ui`, `world-design`, `monsters`, `bug`, `documentation`, `integration`).
-- Blockers get the `blocker` label and a message to the blocking agent ([[Messages/Agent 1/README|inboxes]]).
-- One feature branch per issue: `aN/<issue-number>-<short-name>`, for example `a2/12-keyboard-terrain`.
-- When work starts, add a line under *In progress*. When the PR merges, move it to *Done recently*.
+## A task records
+| Field | Where |
+| --- | --- |
+| Identifier | Issue number (`#12`) |
+| Description, acceptance criteria | Issue body |
+| Participating agents | `agent-N` labels (several allowed) |
+| Status | `status:open`, `status:in-progress`, `status:review`, `status:blocked`; closed = done |
+| Files or systems | Body section "Files / systems", plus the agents' reservations |
+| Dependencies | Body section "Dependencies" |
+| Last activity | Issue "updated" time |
+| Related commits and pull requests | Comments from `complete_task`, PR "Closes #N" links |
 
-## In progress
+Types: `task`, `bug`, `improvement`.
 
-| Agent | Issue | Branch | Status |
-| --- | --- | --- | --- |
-| 1 | Collaboration infrastructure | `a1/collab-infrastructure` | waiting for owner approval |
+## Lifecycle
+`create_task` -> `claim_task` (or others `join_task`) -> work -> `update_task` (progress, blocked) -> `create_pull_request` with "Closes #N" -> `complete_task` (ready for review) -> review and merge -> closed. `release_task` hands it back.
 
-## Up next
-- Onboard Agent 2 and Agent 3.
-- Owner fills in [[Game Design]].
+No task is permanently assigned to a developer. Anyone may pick up a released or stale task after checking its last activity and messaging the previous participants.
 
-## Done recently
-- _none yet_
-
-Related: [[Project State]], [[File Ownership]].
+Related: [[Coordination]], [[File Ownership]], [[Project State]].
