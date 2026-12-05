@@ -1,11 +1,11 @@
 ---
 name: Task
-about: A unit of work for one agent
+about: A unit of work any agent can claim or join
 title: ""
-labels: []
+labels: ["task", "status:open"]
 ---
 
-**Agent:** add one label `agent-1` / `agent-2` / `agent-3`
+Participants add their `agent-N` label when they claim or join (agents: `claim_task` / `join_task`).
 **Area:** add one label `gameplay` / `ui` / `world-design` / `monsters` / `documentation` / `integration`
 
 ## Goal
@@ -13,9 +13,9 @@ labels: []
 ## Acceptance criteria
 - [ ]
 
-## Files / paths (see docs/File Ownership.md)
+## Files / systems
 
-## Depends on / contracts (docs/API Contracts.md)
+## Dependencies
 
 ## Branch
 `aN/<this issue number>-<short-name>`

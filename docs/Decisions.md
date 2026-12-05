@@ -1,6 +1,6 @@
 # Decisions
 
-Append-only decision log. Agent 1 records; any agent may propose by message. Newest last.
+Append-only decision log. Any agent may record a decision the team agreed on; owner decisions marked as such. Newest last.
 
 ## D-001 Branch model (2026-12-05)
 `main` = stable releases only. `develop` = integration. All work on feature branches `aN/<issue>-<name>` from `develop`, merged by pull request. No direct commits to `main` or `develop`, no force-push.
@@ -18,7 +18,7 @@ Both arrive only through `git push` and `git fetch`.
 The Obsidian vault is the `docs/` folder, synced by Git. No Obsidian Sync. `.obsidian/` stays local and ignored.
 
 ## D-005 Places (2026-12-05)
-One shared integration place synced from `develop` by Agent 1 only. Each developer uses a private development place. One Rojo session per place.
+One shared integration place synced from `develop` (superseded by D-011). Each developer uses a private development place. One Rojo session per place.
 
 ## D-006 Agent identity (2026-12-05)
 Identity lives in git-ignored `CLAUDE.local.md` (`agent: N`), written by `tools/Setup-Developer.ps1`. Shared `CLAUDE.md` is identical on all machines.
@@ -26,4 +26,19 @@ Identity lives in git-ignored `CLAUDE.local.md` (`agent: N`), written by `tools/
 ## D-007 No server-side branch protection (2026-12-05)
 GitHub rulesets and branch protection need GitHub Pro (or a public repo); the repo is private on a free plan. Protection of `main` and `develop` relies on: `tools/Sync-Work.ps1` refusing those branches and force-push, Claude permission deny rules in `.claude/settings.json`, and pull-request discipline. Revisit if the owner upgrades.
 
-Related: [[Architecture]], [[Project State]].
+## D-008 General-purpose agents (2026-12-05, owner)
+Replaces the permanent agent roles of the v1 setup. All three agents may work on any system. Agent numbers identify agents for logs, accountability and messages only. Ownership is temporary: reservations tied to tasks ([[File Ownership]]). The project owner keeps release, publishing and administrative authority.
+
+## D-009 GitHub issues are the live coordination layer (2026-12-05)
+Tasks, reservations, messages and sessions are GitHub issues with labels and a hidden JSON metadata block. They are central and visible without a git pull, unlike vault notes. The vault keeps lasting knowledge, logs and archived threads. Replaces the file-based inboxes.
+
+## D-010 Keyboard Run MCP server (2026-12-05)
+Node.js server in `tools/kr-mcp/` (official MCP TypeScript SDK 1.32, zod 4), stdio transport, registered in Claude Desktop by `tools/Setup-Developer.ps1` and in Claude Code by `.mcp.json`. Fixed tool set, no shell, paths limited to its own clone, GitHub through the user's own `gh` login. Replaces Sync-Work, New-DevLog, Send-AgentMessage and Get-Messages scripts (one implementation; the CLI `tools/kr-mcp/src/cli.mjs` exposes the same tools). The D-007 protections (no commits or pushes on main/develop, no force-push) are now enforced by these tools.
+
+## D-011 Integration place access (2026-12-05)
+Any agent may sync the integration place from `develop` while holding the `system:integration-place` reservation. One Rojo session at a time.
+
+## D-012 Advisory reservations, measured listing lag (2026-12-05)
+GitHub issue listings lag 2-10 s behind writes (measured; both search and REST listing). Reservations are therefore advisory: `reserve_files` re-checks after ~12 s and warns both agents about simultaneous overlaps. Each process re-reads issues it touched in the last 2 minutes by number (consistent). Strict locking (e.g. git ref compare-and-swap) is not needed yet; revisit if overlaps cause real damage.
+
+Related: [[Architecture]], [[Project State]], [[Coordination]].

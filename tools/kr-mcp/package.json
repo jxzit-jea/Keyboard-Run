@@ -1,0 +1,22 @@
+{
+  "name": "keyboard-run-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local MCP server for Keyboard Run: safe repository, documentation and agent-coordination tools.",
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "kr": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}
