@@ -1,2 +1,23 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Windows scripts keep CRLF so Windows PowerShell 5.1 reads them cleanly
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+
+# Source and docs use LF on every machine
+*.lua text eol=lf
+*.luau text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+
+# Roblox binary formats
+*.rbxm binary
+*.rbxl binary
+*.fbx binary
+*.png binary
+*.jpg binary
+*.ogg binary
+*.mp3 binary
+*.blend binary
