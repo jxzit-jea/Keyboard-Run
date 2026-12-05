@@ -20,7 +20,10 @@ Write-Host '=== Keyboard Run developer setup ==='
 Write-Host "Repository detected: $root"
 if (-not (Test-Path (Join-Path $root '.git'))) { Write-Host 'This folder is not a git clone. Clone the repository with GitHub Desktop first.'; exit 1 }
 
-Step '1/8 GitHub CLI (tasks, messages, reservations, git login)'
+Step '1/8 Git and GitHub CLI (tasks, messages, reservations, git login)'
+# GitHub Desktop ships its own private git; the scripts and the MCP server need git on PATH.
+if (-not (Get-Command git -ErrorAction SilentlyContinue) -and (Confirm-Step 'Git for Windows is missing (GitHub Desktop''s built-in git is not usable by scripts). Install it with winget now?')) { winget install --id Git.Git -e --source winget; Update-SessionPath }
+if (-not (Get-Command git -ErrorAction SilentlyContinue)) { Write-Host 'Git is required. Install Git for Windows (https://git-scm.com/download/win), open a new terminal and run this script again.'; exit 1 }
 if (-not (Get-GhPath) -and (Confirm-Step 'GitHub CLI (gh) is missing. Install it with winget now?')) { winget install --id GitHub.cli -e --source winget; Update-SessionPath }
 $gh = Get-GhPath
 if ($gh -and -not (Test-GhReady)) {
@@ -58,6 +61,7 @@ Step '4/8 Repository settings (this repository only)'
 Invoke-RepoGit config pull.ff only | Out-Null
 Invoke-RepoGit config fetch.prune true | Out-Null
 Invoke-RepoGit config push.autoSetupRemote true | Out-Null
+Invoke-RepoGit config core.hooksPath tools/git-hooks | Out-Null  # pre-push guard: no pushes to main/develop, no force pushes
 if (-not (Invoke-RepoGit config user.name)) { $n = Read-Host 'Name for your commits'; if ($n) { Invoke-RepoGit config user.name $n | Out-Null } }
 if (-not (Invoke-RepoGit config user.email)) { $e = Read-Host 'Email for your commits (your GitHub email or noreply address)'; if ($e) { Invoke-RepoGit config user.email $e | Out-Null } }
 $s = Get-SyncStatus

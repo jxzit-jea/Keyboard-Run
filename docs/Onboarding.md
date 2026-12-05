@@ -10,6 +10,21 @@ On Windows you need:
 
 The setup script offers to install GitHub CLI, Node.js and Rokit (Rojo) for you.
 
+## Updating an existing clone
+Cloned before 2026-12-05 and `tools\kr-mcp` is missing? Your clone is out of date. In GitHub Desktop: *Repository* > *Open in Command Prompt*, then:
+
+```
+git status
+```
+If it lists changed files, stop: commit them on a feature branch or ask the owner. Do not discard them. If it is clean:
+
+```
+git fetch origin --prune
+git switch develop
+git pull --ff-only
+```
+Then continue with step 2 below. (GitHub Desktop equivalent: *Fetch origin*, Current branch `develop`, *Pull origin*.) If `git` is not recognized, install Git for Windows first: `winget install --id Git.Git -e --source winget`, then open a new Command Prompt.
+
 ## 1. Clone with GitHub Desktop
 1. GitHub Desktop > *File* > *Clone repository* > *GitHub.com* > `jxzit-jea/Keyboard-Run` > *Clone*.
 2. Switch the current branch to `develop`.
