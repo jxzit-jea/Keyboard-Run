@@ -55,10 +55,9 @@ try {
   const tv = tasks.find((x) => x.task === t.task);
   check(tv?.participants.length === 2 && tv.status === 'in-progress', 'get_active_tasks shows both participants', JSON.stringify(tv?.participants));
 
-  await settle(); // comment listings lag too
   const arch = await a.coord.archiveMessage({ message: m.message });
   const archAbs = path.join(OWN_ROOT, arch.archived);
-  check(fs.existsSync(archAbs) && /Seen (test)/.test(fs.readFileSync(archAbs, 'utf8')), 'archive_agent_message wrote the thread to the vault', arch.archived);
+  check(fs.existsSync(archAbs) && fs.readFileSync(archAbs, 'utf8').includes('Seen (test).'), 'archive_agent_message wrote the thread to the vault', arch.archived);
   fs.rmSync(archAbs);
 
   const [ra, rb] = await Promise.all([a.coord.reserveFiles({ task: t.task, paths: ['system:race-test'] }), b.coord.reserveFiles({ task: t.task, paths: ['system:race-test'] })]);
