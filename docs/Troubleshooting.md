@@ -19,7 +19,14 @@ Offline, or git has no credentials: `gh auth setup-git`. GitHub Desktop being si
 ## "Agent identity not set"
 Run `tools\Setup-Developer.ps1` and enter the number the owner gave you, or ask Claude to call `register_agent` with your number. Each computer must use a different number.
 
+## My clone still has the old infrastructure
+Symptoms: no `tools/kr-mcp` folder, only PowerShell scripts in `tools/`, fixed agent roles in `CLAUDE.md`, static [[File Ownership]].
+Cause: the clone has not fetched since collaboration v2 was merged into `develop` (2026-12-05, commit `b99a972` or later), or it is on `main` (still release 0.0.1 until the owner releases v2).
+Fix: [[Onboarding]], "Updating an existing clone".
+
 ## A commit or push is refused
+- "push to 'develop' refused" or "'main' refused" (pre-push guard): push your feature branch and open a pull request instead.
+- "GitHub has commits you do not have": Pull first (`pull_latest_changes`, or GitHub Desktop *Pull*). Never use `--no-verify` or force.
 - On `main` or `develop`: create a feature branch (`create_feature_branch`).
 - "diverged": someone else pushed to your branch. Do not force. Ask Claude to explain `check_merge_conflicts`, merge by hand together with that person.
 - "secret or local files": the file must never be committed (tokens, `.env`, `CLAUDE.local.md`).

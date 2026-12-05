@@ -21,6 +21,12 @@ GitHub links: [tasks](https://github.com/jxzit-jea/Keyboard-Run/issues?q=is%3Aop
 - **Reservations are advisory.** They are not atomic locks. GitHub listings lag 2-10 seconds behind writes (measured 2026-12-05), so two agents reserving the same path within that window can both succeed. `reserve_files` waits about 12 seconds and re-checks, and both agents get a `race_warning`. Git itself is the final safety net: diverged pushes and conflicts are refused, never auto-resolved.
 - A stale session (no heartbeat for 2 hours) or an expired reservation (no heartbeat within its TTL, default 4 hours) is shown as such and ignored by conflict checks.
 
+## Enforced vs voluntary rules
+GitHub Free cannot block pushes on this private repository ([[Decisions]] D-013).
+- **Enforced by GitHub:** only invited collaborators can push. The `push-guard` workflow reports every push to `main` or `develop` that is not a merged pull request, or that was forced, with a `blocker` issue. It detects; it cannot prevent.
+- **Voluntary (works only if everyone uses it):** the pre-push hook installed by `Setup-Developer.ps1`, the keyboard-run tools' refusals, Claude Code deny rules, pull-request review.
+- **Integration procedure:** feature branch, `push_current_branch`, `create_pull_request` into `develop`, another agent or the owner reviews and merges on GitHub. Only the owner releases `develop` to `main`, by pull request.
+
 ## Session workflow
 **Start:** `get_project_context` -> handle inbox -> `pull_latest_changes` if behind and clean -> `register_agent` -> pick a task.
 

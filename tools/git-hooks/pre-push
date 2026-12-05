@@ -1,0 +1,23 @@
+#!/bin/sh
+# Keyboard Run pre-push guard. Runs for git push and GitHub Desktop's Push button.
+# Installed per clone by tools/Setup-Developer.ps1: git config core.hooksPath tools/git-hooks
+# VOLUNTARY: `git push --no-verify` skips it. GitHub itself cannot block pushes on this plan (docs/Decisions.md D-013).
+# Refuses: pushes to main or develop (including deleting them) and non-fast-forward (force) pushes.
+status=0
+while read -r local_ref local_sha remote_ref remote_sha; do
+  branch=${remote_ref#refs/heads/}
+  case "$remote_ref" in
+    refs/heads/main|refs/heads/develop)
+      echo "Keyboard Run: push to '$branch' refused. Push your feature branch (aN/<task>-<name>) and open a pull request into develop." >&2
+      status=1
+      continue ;;
+  esac
+  case "$local_sha" in *[!0]*) ;; *) continue ;; esac   # deleting a branch
+  case "$remote_sha" in *[!0]*) ;; *) continue ;; esac  # creating a branch
+  if ! git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null; then
+    echo "Keyboard Run: push to '$branch' refused: GitHub has commits you do not have (a force push would delete them)." >&2
+    echo "Fetch, bring them in with pull_latest_changes (or GitHub Desktop: Pull), then push again. Never force-push." >&2
+    status=1
+  fi
+done
+exit $status

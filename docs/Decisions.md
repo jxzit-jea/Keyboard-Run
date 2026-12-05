@@ -41,4 +41,18 @@ Any agent may sync the integration place from `develop` while holding the `syste
 ## D-012 Advisory reservations, measured listing lag (2026-12-05)
 GitHub issue listings lag 2-10 s behind writes (measured; both search and REST listing). Reservations are therefore advisory: `reserve_files` re-checks after ~12 s and warns both agents about simultaneous overlaps. Each process re-reads issues it touched in the last 2 minutes by number (consistent). Strict locking (e.g. git ref compare-and-swap) is not needed yet; revisit if overlaps cause real damage.
 
+## D-013 Integration safety without a paid plan (2026-12-05)
+Checked 2026-12-05: branch protection and rulesets on this private personal repository return HTTP 403 ("Upgrade to GitHub Pro or make this repository public"). On a personal repository every collaborator has the same write access, so nothing on GitHub can stop a collaborator from pushing to `main` or `develop`. What the free plan gives, by layer:
+
+| Layer | Kind | Effect | Skipped by |
+|---|---|---|---|
+| Collaborator access | Enforced by GitHub | Only invited accounts can push | nobody |
+| `push-guard` workflow (`.github/workflows/push-guard.yml`) | Enforced detection | Every push to `main`/`develop` that is not a merged pull request, or is forced, fails the run and opens a `blocker` issue. It cannot undo or block the push | Editing the workflow in that same push (visible in history) |
+| pre-push hook (`tools/git-hooks/pre-push`, installed by Setup-Developer) | Voluntary | Refuses pushes to `main`/`develop` and force pushes from git and GitHub Desktop | `git push --no-verify`, or a clone without the hook |
+| keyboard-run MCP tools | Voluntary | Refuse commits on `main`/`develop`, force push, unrelated and secret files | Using git outside the tools |
+| Claude Code deny rules (`.claude/settings.json`) | Voluntary | Claude Code cannot run force push, `reset --hard`, `clean -fd` | Other clients, humans |
+| Pull request review | Voluntary team rule | Changes reach `develop` only after review; `main` only by the owner | Anyone with write access |
+
+Not adopted, owner's decision: making the repository public (free enforced protection, but the unreleased game becomes public), or moving it to a free organization (Read/Triage roles and a fork workflow, still no protection on private repositories without the Team plan). Supersedes the tool list in D-007.
+
 Related: [[Architecture]], [[Project State]], [[Coordination]].
