@@ -11,6 +11,10 @@
 *.md text eol=lf
 *.json text eol=lf
 *.toml text eol=lf
+# Shell scripts and git hooks must be LF or sh fails on Windows checkouts with autocrlf
+*.sh text eol=lf
+*.yml text eol=lf
+tools/git-hooks/* text eol=lf
 
 # Roblox binary formats
 *.rbxm binary

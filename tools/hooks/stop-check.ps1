@@ -23,8 +23,8 @@ try {
     if ($hasLog) { exit 0 }
 
     $reason = "Project files changed on this branch ($($work.Count) file(s)) but docs/Logs/Agent $agent has no log for $today. " +
-        "Before finishing: run tools/New-DevLog.ps1 -Task ""..."" and fill every section; update any docs you affected " +
-        "(Active Tasks, API Contracts, Known Bugs). If this turn was only a question and no checkpoint was reached, say so and stop."
+        "Before finishing: call the MCP tool write_development_log (fill every field), update any docs you affected " +
+        "(task status on GitHub, API Contracts, Known Bugs), and release finished reservations. If this turn was only a question and no checkpoint was reached, say so and stop."
     @{ decision = 'block'; reason = $reason } | ConvertTo-Json -Compress | Write-Output
 } catch { }
 exit 0

@@ -22,6 +22,9 @@ foreach ($b in 'main', 'develop') {
     Check ($script:GitExit -eq 0) "remote branch origin/$b exists (after fetch)"
 }
 Check (Test-GhReady) 'GitHub CLI installed and logged in' 'WARN'
+$behind = [string](Invoke-RepoGit rev-list --count develop..origin/develop)
+Check ($script:GitExit -eq 0 -and $behind -eq '0') "local develop is up to date with origin/develop (behind: $behind; fix: fetch, switch to develop, pull)" 'WARN'
+Check ([string](Invoke-RepoGit config core.hooksPath) -eq 'tools/git-hooks' -and (Test-Path (Join-Path $root 'tools\git-hooks\pre-push'))) 'pre-push guard installed (core.hooksPath = tools/git-hooks; run Setup-Developer.ps1)'
 
 # Identity and Claude config
 $agent = Get-AgentId
@@ -36,14 +39,29 @@ Check ($null -ne $json) '.claude/settings.json is valid JSON'
 Check ($null -ne $json -and $null -ne $json.hooks.SessionStart -and $null -ne $json.hooks.Stop) 'SessionStart and Stop hooks configured'
 foreach ($h in 'session-start.ps1', 'stop-check.ps1') { Check (Test-Path (Join-Path $root "tools\hooks\$h")) "hook script tools/hooks/$h" }
 
+# Keyboard Run MCP server
+$node = Get-Command node -ErrorAction SilentlyContinue
+Check ([bool]$node) "Node.js installed$(if ($node) { ' (' + (& $node.Source --version) + ')' })"
+Check (Test-Path (Join-Path $root 'tools\kr-mcp\node_modules\@modelcontextprotocol\sdk')) 'MCP dependencies installed (tools/kr-mcp: npm ci)'
+if ($node -and (Test-Path (Join-Path $root 'tools\kr-mcp\node_modules'))) {
+    $smoke = & $node.Source (Join-Path $root 'tools\kr-mcp\test\mcp-smoke.mjs') 2>&1
+    $smoke | ForEach-Object { Write-Host "    $_" }
+    Check ($LASTEXITCODE -eq 0) 'MCP server starts and answers (tools, git, vault, GitHub)'
+}
+$cfgs = @("$env:APPDATA\Claude\claude_desktop_config.json") + @(Get-ChildItem "$env:LOCALAPPDATA\Packages" -Filter 'Claude_*' -Directory -ErrorAction SilentlyContinue | ForEach-Object { Join-Path $_.FullName 'LocalCache\Roaming\Claude\claude_desktop_config.json' })
+$cfgs = @($cfgs | Where-Object { Test-Path $_ })
+$inDesktop = @($cfgs | Where-Object { (Get-Content $_ -Raw) -match '"keyboard-run"' }).Count -gt 0
+Check $inDesktop 'keyboard-run registered in Claude Desktop config (needed for Claude Desktop agents)' 'WARN'
+
 # Vault
 $notes = 'Dashboard', 'Project State', 'Game Design', 'Architecture', 'Active Tasks', 'File Ownership', 'API Contracts',
-         'Decisions', 'Known Bugs', 'Testing', 'Changelog', 'Onboarding', 'Agents\Agent 1', 'Agents\Agent 2', 'Agents\Agent 3'
+         'Decisions', 'Known Bugs', 'Testing', 'Changelog', 'Onboarding', 'Coordination', 'Agent Start Prompt', 'Troubleshooting',
+         'Agents\Agent 1', 'Agents\Agent 2', 'Agents\Agent 3'
 $missing = @($notes | Where-Object { -not (Test-Path (Join-Path $root "docs\$_.md")) })
 Check ($missing.Count -eq 0) "vault notes present$(if ($missing.Count) { ': missing ' + ($missing -join ', ') })"
 $dirs = foreach ($n in 1, 2, 3) { "docs\Logs\Agent $n"; "docs\Messages\Agent $n" }
 $missingDirs = @($dirs | Where-Object { -not (Test-Path (Join-Path $root $_)) })
-Check ($missingDirs.Count -eq 0) "log and inbox folders present$(if ($missingDirs.Count) { ': missing ' + ($missingDirs -join ', ') })"
+Check ($missingDirs.Count -eq 0) "log and message-archive folders present$(if ($missingDirs.Count) { ': missing ' + ($missingDirs -join ', ') })"
 
 # Rojo
 $env:Path = "$env:USERPROFILE\.rokit\bin;" + $env:Path

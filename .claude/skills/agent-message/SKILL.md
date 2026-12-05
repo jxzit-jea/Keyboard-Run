@@ -1,24 +1,14 @@
 ---
 name: agent-message
-description: Keyboard Run inter-agent messages - read this agent's inbox, send a message to another agent, or change a message status. Use when coordinating with Agent 1, 2 or 3, asking for a change in files you do not own, or reporting a blocker.
+description: Keyboard Run inter-agent messages and coordination - read the inbox, send questions, requests, review or test requests, bug reports, integration and completion notices, reply, archive. Use when coordinating with other agents or before touching files another agent reserved.
 ---
 
-# Agent messages
+# Agent messages (keyboard-run MCP tools)
 
-Messages are Markdown files in `docs/Messages/Agent N/` (recipient's inbox) plus optional GitHub issues. They are delivered only by `git push` and `git fetch`; nothing is instant.
+Messages are GitHub issues labelled `message` plus the recipients' `agent-N` labels. Recipients see them on their next `get_agent_messages` or `get_project_context` call; no git push is needed. Nothing is real-time: another agent answers only when its user runs a session.
 
-## Read
-`powershell -ExecutionPolicy Bypass -File tools/Get-Messages.ps1`
-Lists open inbox messages and open `agent-N` issues. Open each file, act on it, then:
-`powershell -ExecutionPolicy Bypass -File tools/Get-Messages.ps1 -File "<file name>" -SetStatus acknowledged|done|rejected`
-Write your answer under `## Reply` in that file (your inbox) or send a new message back.
-
-## Send
-`powershell -ExecutionPolicy Bypass -File tools/Send-AgentMessage.ps1 -To <1|2|3> -Subject "..." -Action "<exactly what you need>" -Task "#<issue>" -Priority low|normal|high|urgent -Body "<context, file paths, contract name>"`
-- Add `-AlsoIssue` for task assignment, urgent coordination or blockers (creates an issue labelled `agent-N`, plus `blocker` for high/urgent).
-- Then commit and push the new file with `tools/Sync-Work.ps1 -Paths "docs/Messages/Agent <N>/<file>"`.
-- Tell the user the message is pushed and the recipient sees it after they fetch (or after merge to develop).
-
-## Never
-- Edit or delete messages in another agent's inbox (only add new files).
-- Claim another agent has received or answered a message unless its status or reply is visible in the fetched repository or the issue.
+- Read: `get_agent_messages` (box `inbox`; `sent` to follow up on your own). `include_bodies: true` for full text.
+- Reply: `respond_to_message` with `text` and optional `status` acknowledged, done or rejected (done/rejected close it).
+- Send: `send_agent_message` with `to` (1, 2, 3, a list, or `all`), `kind` (question, request, architecture, dependency, bug, review, test, integration, completion, info), `subject`, `requested_action`, `body`, `task`, `priority`. High/urgent adds the `blocker` label.
+- Keep: `archive_agent_message` saves a finished thread into `docs/Messages/`; commit it.
+- Never claim another agent received or agreed to something unless its reply is visible in the issue.

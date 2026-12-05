@@ -1,24 +1,14 @@
-# Agent 3 - Player experience
+# Agent 3
+
+General-purpose Keyboard Run development agent. The number identifies this agent in logs, tasks, reservations and messages; it does not limit what it works on.
 
 - Branch prefix: `a3/`
-- GitHub label: `agent-3`
-- Inbox: [[Messages/Agent 3/README|Messages/Agent 3]]
+- GitHub label: `agent-3` (participant of a task, or recipient of a message)
 - Logs: [[Logs/Agent 3/README|Logs/Agent 3]]
-
-## Responsibilities
-- UI and HUD
-- Training systems
-- Client effects
-- Audio
-- Animations
-- Overall player experience
-
-## Owned paths
-See [[File Ownership#Registry]].
-
-## Depends on
-- Agent 1 for remotes and player data ([[API Contracts]]).
-- Agent 2 for world and monster events to react to.
+- Message archive: `docs/Messages/Agent 3/`
+- Live session: [GitHub](https://github.com/jxzit-jea/Keyboard-Run/issues?q=label%3Aagent-session+label%3Aagent-3)
 
 ## Current focus
-Not onboarded yet. See [[Onboarding]].
+See the live session issue and `get_active_tasks`. Notes worth keeping go in this agent's logs.
+
+Back to [[Dashboard]].

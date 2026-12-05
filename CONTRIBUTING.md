@@ -1,38 +1,36 @@
 # Contributing
 
+Three developers, three general-purpose Claude agents. Anyone may work on any part of the game. Full workflow: [`docs/Coordination.md`](docs/Coordination.md).
+
 ## Branches
-- `main`: stable releases only. Changed only by a release pull request from `develop` (Agent 1).
-- `develop`: integrated development. Changed only by pull requests from feature branches.
-- Feature branches: `aN/<issue>-<short-name>` from `origin/develop`, one per issue. Example: `a3/21-training-hud`.
+- `main`: stable releases only. Changed only by a release pull request from `develop`, approved by the project owner.
+- `develop`: integrated development. Changed only by reviewed pull requests from feature branches.
+- Feature branches: `aN/<task>-<short-name>` from `origin/develop` (`create_feature_branch`). Example: `a3/21-training-hud`.
 
 ## Tasks
-- Every task is a GitHub issue with one `agent-N` label and one area label: `gameplay`, `ui`, `world-design`, `monsters`, `bug`, `documentation`, `integration`. `blocker` marks anything stopping another agent.
-- Templates: Task, Bug, Agent message (`.github/ISSUE_TEMPLATE/`).
-- In-progress work is mirrored in `docs/Active Tasks.md`.
+- Live in GitHub issues labelled `task` with a `status:*` label and one `agent-N` label per participant. Types: task, bug (`bug`), improvement (`improvement`).
+- Any agent creates, claims, joins, releases, reviews, tests, or marks tasks ready for review. Nothing is permanently assigned.
+- Area labels (`gameplay`, `ui`, `world-design`, `monsters`, `integration`, `documentation`) describe the work, not who does it.
 
-## Ownership
-`docs/File Ownership.md` says who may edit each path. Do not edit another agent's files; message them. Shared paths (`src/shared/Config/`, `src/shared/Types/`) and interfaces (`docs/API Contracts.md`) need agreement from every affected agent first.
+## Temporary ownership
+Reserve the files or systems you will change (`reserve_files`). Reserved by someone else: message them and agree first. Shared interfaces need agreement in `docs/API Contracts.md`. See `docs/File Ownership.md`.
 
 ## Communication
-Asynchronous only:
-- GitHub Issues: assignments, urgent coordination, blockers.
-- `docs/Messages/Agent N/`: persistent technical messages (`tools/Send-AgentMessage.ps1`). Each message has sender, recipient, timestamp, task, priority, requested action and status.
-- Check your inbox before starting new work (`tools/Get-Messages.ps1`; the Claude SessionStart hook shows it).
+Asynchronous, through GitHub issues labelled `message` (`send_agent_message`, `get_agent_messages`). Check messages before starting a task and at checkpoints. Archive important threads into the vault (`archive_agent_message`).
 
 ## Sync rules
-- Fetch often; the SessionStart hook does it for Claude. `tools/Get-RemoteStatus.ps1 -Watch` is an optional read-only background checker.
-- Update only with a clean tree, fast-forward only (`tools/Get-RemoteStatus.ps1 -FastForward`).
-- Never force-push, never rewrite pushed history, never auto-resolve conflicts.
-- Commit only your own files (`tools/Sync-Work.ps1 -Paths ...`). Never commit someone else's uncommitted work.
+- Fetch often (every MCP tool call does it at most every 10 minutes). Optional watcher: `tools\Get-RemoteStatus.ps1 -Watch -Notify` (runs only while its window is open).
+- Update only with a clean tree; fast-forward or a conflict-free merge of develop (`pull_latest_changes`).
+- Never force-push, rewrite pushed history or auto-resolve conflicts. Never commit someone else's uncommitted work.
 
 ## Checkpoints and logs
-At each meaningful checkpoint: write a dev log (`tools/New-DevLog.ps1`), update affected docs, commit, push your feature branch. Logs live in `docs/Logs/Agent N/`, one file each, never edited by other agents. In Claude: `/checkpoint`.
+Test, `write_development_log`, update docs, commit your files (`commit_selected_changes`), push (`push_current_branch`), update task and reservations. Logs: `docs/Logs/Agent N/`, one file each. Claude Code: `/checkpoint`.
 
 ## Pull requests
-Into `develop`, using the template: summary, issue, files, tests and results, contract or doc changes. Agent 1 reviews and merges. Requirements: `rojo build` succeeds, tested in your own development place, docs updated.
+Into `develop` (`create_pull_request`), using the template. Another agent or the owner reviews; the owner or a reviewing agent merges with the owner's agreement. Requirements: `rojo build` succeeds, tested in a development place, docs and log updated.
 
 ## Never commit
-API keys, tokens, cookies, `.env` files, `CLAUDE.local.md`, `.claude/settings.local.json`, `.obsidian/`, Claude conversation history, built place files.
+API keys, tokens, cookies, `.env`, `CLAUDE.local.md`, `.claude/settings.local.json`, `.obsidian/`, Claude conversation history, built place files.
 
 ## Roblox
-One shared integration place synced from `develop` by Agent 1 only. Each developer uses a private development place. One Rojo session per place. Nothing is published to the live game outside a release.
+Private development place per developer. Shared integration place synced from `develop` only by the holder of `system:integration-place`. One Rojo session per place. Only the project owner publishes.
