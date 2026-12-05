@@ -63,10 +63,11 @@ try {
   const [ra, rb] = await Promise.all([a.coord.reserveFiles({ task: t.task, paths: ['system:race-test'] }), b.coord.reserveFiles({ task: t.task, paths: ['system:race-test'] })]);
   created.push(...[ra.issue, rb.issue].filter(Boolean));
   check((ra.reserved && rb.reserved && ra.race_warning && rb.race_warning) || !ra.reserved || !rb.reserved, 'simultaneous reservation of the same system is detected', ra.race_warning || rb.race_warning ? 'race warning on both' : 'one was refused');
-  const done = await a.coord.completeTask({ task: t.task, summary: 'test complete', tests: 'live test' });
-  check(done.released_reservations.includes(r1.issue), `complete_task released A${me}'s reservation`);
+  // B leaves first: complete_task closes the task, after which it cannot be released.
   const rel = await b.coord.releaseTask({ task: t.task });
   check(rel.released_reservations.includes(r2.issue), `release_task released A${other}'s reservation`);
+  const done = await a.coord.completeTask({ task: t.task, summary: 'test complete', tests: 'live test' });
+  check(done.released_reservations.includes(r1.issue), `complete_task released A${me}'s reservation`);
   await settle();
   const left = (await a.coord.checkReservations()).reservations.filter((x) => [r1.issue, r2.issue].includes(x.issue));
   check(left.length === 0, 'no test reservations remain open');

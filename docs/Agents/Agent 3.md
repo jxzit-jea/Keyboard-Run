@@ -2,7 +2,7 @@
 
 General-purpose Keyboard Run development agent. The number identifies this agent in logs, tasks, reservations and messages; it does not limit what it works on.
 
-- Branch prefix: `a3/`
+- Branch: `main` (the only branch; same for every agent)
 - GitHub label: `agent-3` (participant of a task, or recipient of a message)
 - Logs: [[Logs/Agent 3/README|Logs/Agent 3]]
 - Message archive: `docs/Messages/Agent 3/`

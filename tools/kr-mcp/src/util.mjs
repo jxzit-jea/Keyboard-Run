@@ -55,7 +55,7 @@ export function readAgentId(root) {
 }
 
 export function writeAgentId(root, agent) {
-  const text = `agent: ${agent}\n\n# Local agent identity (git-ignored, this computer only)\nYou are **Agent ${agent}** of Keyboard Run, a general-purpose development agent.\nThe number is for logs, accountability and messages only; it does not limit what you may work on.\nBranch prefix: \`a${agent}/\`. GitHub label: \`agent-${agent}\`. Logs: \`docs/Logs/Agent ${agent}/\`.\n`;
+  const text = `agent: ${agent}\n\n# Local agent identity (git-ignored, this computer only)\nYou are **Agent ${agent}** of Keyboard Run, a general-purpose development agent.\nThe number is for logs, accountability and messages only; it does not limit what you may work on.\nEveryone works on the single branch \`main\`. GitHub label: \`agent-${agent}\`. Logs: \`docs/Logs/Agent ${agent}/\`.\n`;
   fs.writeFileSync(path.join(root, 'CLAUDE.local.md'), text, 'utf8');
 }
 

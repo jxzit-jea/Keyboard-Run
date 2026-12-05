@@ -1,12 +1,12 @@
-# Runs on GitHub for every push to main or develop. Enforced in the sense that no client setting can skip it,
+# Runs on GitHub for every branch push. Enforced in the sense that no client setting can skip it,
 # but it only DETECTS and reports (a blocker issue and a failed run); it cannot reject the push. See docs/Decisions.md D-013.
+# Keyboard Run uses one branch, main: it flags forced pushes to main and any push that creates or updates another branch.
 name: push-guard
 on:
   push:
-    branches: [main, develop]
+    branches: ['**']
 permissions:
   contents: read
-  pull-requests: read
   issues: write
 jobs:
   guard:
@@ -16,12 +16,13 @@ jobs:
       - uses: actions/checkout@v5
         with:
           sparse-checkout: .github/scripts
-      - name: Push must come from a merged pull request
+      - name: Single-branch policy
         env:
           GH_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           BRANCH: ${{ github.ref_name }}
           SHA: ${{ github.sha }}
           FORCED: ${{ github.event.forced }}
+          DELETED: ${{ github.event.deleted }}
           ACTOR: ${{ github.actor }}
         run: sh .github/scripts/push-guard.sh

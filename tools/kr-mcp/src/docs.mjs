@@ -89,7 +89,7 @@ export function makeDocs(ctx) {
     const b = await ctx.git.branch();
     let files = a.files;
     if (!files?.length) {
-      const d = await ctx.git.gitTry(['diff', '--name-only', 'origin/develop...HEAD']);
+      const d = await ctx.git.gitTry(['diff', '--name-only', 'origin/main...HEAD']);
       files = [...new Set([...(d.code === 0 ? d.stdout.split('\n') : []), ...(await ctx.git.changes()).map((f) => f.path)])].filter((f) => f && !f.startsWith('docs/Logs/')).sort();
     }
     const dir = path.join(docsDir, 'Logs', `Agent ${agent}`);

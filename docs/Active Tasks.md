@@ -12,12 +12,12 @@
 | Files or systems | Body section "Files / systems", plus the agents' reservations |
 | Dependencies | Body section "Dependencies" |
 | Last activity | Issue "updated" time |
-| Related commits and pull requests | Comments from `complete_task`, PR "Closes #N" links |
+| Related commits | Comments from `complete_task`; commit messages `aN: ... (#N)` on main |
 
 Types: `task`, `bug`, `improvement`.
 
 ## Lifecycle
-`create_task` -> `claim_task` (or others `join_task`) -> work -> `update_task` (progress, blocked) -> `create_pull_request` with "Closes #N" -> `complete_task` (ready for review) -> review and merge -> closed. `release_task` hands it back.
+`create_task` -> `claim_task` (or others `join_task`) -> reserve files -> work on main -> `update_task` (progress, blocked) -> push to main -> `complete_task` (closes it; or `review: true` -> another agent reviews the commits on main -> `update_task` status `done`). `release_task` hands it back.
 
 No task is permanently assigned to a developer. Anyone may pick up a released or stale task after checking its last activity and messaging the previous participants.
 

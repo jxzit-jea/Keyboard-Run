@@ -10,11 +10,10 @@ try {
     $s = Get-SyncStatus
     $lines = @('=== Keyboard Run session report (git only: Node or tools/kr-mcp/node_modules missing, run tools/Setup-Developer.ps1) ===')
     $lines += if ($agent) { "Agent: Agent $agent" } else { 'Agent: NOT SET. Ask the user which agent number this computer is (1, 2 or 3) and have them run tools/Setup-Developer.ps1.' }
-    $lines += "Branch: $($s.Branch)"
+    $lines += "Branch: $($s.Branch)" + $(if (-not $s.OnMain) { ' (NOT main: switch to main before any work)' } else { '' })
     $lines += "Uncommitted files: $($s.Dirty.Count)" + $(if ($s.Dirty.Count) { ' (may be the human''s: do not commit or discard without asking)' } else { '' })
     $lines += 'Fetch: ' + $(if ($s.FetchOk) { 'ok' } else { 'FAILED (offline or not logged in)' })
-    if ($s.Upstream) { $lines += "Upstream $($s.Upstream): ahead $($s.Ahead), behind $($s.Behind)" }
-    if ($null -ne $s.BehindDevelop) { $lines += "origin/develop commits not in this branch: $($s.BehindDevelop)" }
+    $lines += "origin/main: new on GitHub $($s.Behind), not pushed yet $($s.Ahead)"
     $lines += 'Tasks, inbox and reservations unavailable here: check GitHub issues (labels task, message, reservation).'
     $lines -join "`n" | Write-Output
 } catch {

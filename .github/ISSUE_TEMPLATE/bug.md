@@ -5,7 +5,7 @@ title: ""
 labels: ["bug"]
 ---
 
-**Owner:** add the `agent-N` label of the area owner (docs/File Ownership.md)
+Any agent may pick this up. Add your `agent-N` label when you work on it (agents: `claim_task` / `join_task` on a task issue).
 
 ## What happens
 
@@ -14,8 +14,8 @@ labels: ["bug"]
 ## Steps to reproduce
 1.
 
-## Place and branch
-Development place or integration place; branch and commit.
+## Place and commit
+Development place or integration place; commit on `main` (short hash).
 
 ## Output window errors
 ```

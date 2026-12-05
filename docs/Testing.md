@@ -7,13 +7,15 @@
 3. Your change runs in your own development place (Play Solo; for networking, *Test > Clients and Servers* with 2 players).
 4. Record what you tested and the result in your dev log.
 
-## Before merging to `develop`
-- The pull request lists the tests and results.
+5. If `pull_latest_changes` brought in code before your push, run steps 2-3 again.
+
+## Every change pushed to `main`
+- Your development log lists the tests and results.
 - No new errors in the Studio Output window.
 - Interface changes are reflected in [[API Contracts]].
 
-## Before a release to `main` (project owner)
-- `develop` synced into the integration place and playtested by at least two developers.
+## Before publishing to Roblox (project owner)
+- `main` synced into the integration place and playtested by at least two developers.
 - [[Known Bugs]] has no open release blockers.
 - [[Changelog]] updated.
 

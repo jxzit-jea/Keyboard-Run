@@ -31,8 +31,8 @@ async function report(core) {
   const c = await core.projectContext();
   const r = c.repository; const L = ['=== Keyboard Run session report ==='];
   L.push(`Agent: ${c.agent ?? 'NOT SET (ask the user which agent this computer is, then register_agent)'}`);
-  L.push(`Branch: ${r.branch}${['main', 'develop'].includes(r.branch) ? ' (create a feature branch before editing)' : ''}`);
-  L.push(`Fetch: ${r.fetch_error ? 'FAILED - ' + r.fetch_error : 'ok'} | uncommitted ${r.tracked_changes} tracked, ${r.untracked} untracked | behind upstream ${r.behind} | behind origin/develop ${r.behind_develop}`);
+  L.push(`Branch: ${r.branch}${r.on_main ? '' : ' (NOT main: call switch_to_main before any work)'}`);
+  L.push(`Fetch: ${r.fetch_error ? 'FAILED - ' + r.fetch_error : 'ok'} | uncommitted ${r.tracked_changes} tracked, ${r.untracked} untracked | origin/main: behind ${r.behind ?? '?'}, unpushed ${r.ahead ?? '?'}`);
   if (r.conflicts?.length) L.push(`CONFLICTS: ${r.conflicts.join(', ')}`);
   const listOr = (v, f) => (Array.isArray(v) ? (v.length ? v.map(f) : ['  none']) : [`  unavailable: ${v.unavailable}`]);
   L.push('Active agents:', ...listOr(c.active_agents, (a) => `  Agent ${a.agent}: ${a.status}, ${a.branch}, task ${a.task ?? '-'}, heartbeat ${a.heartbeat}`));

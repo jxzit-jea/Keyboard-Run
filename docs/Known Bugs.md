@@ -1,8 +1,8 @@
 # Known Bugs
 
-Every bug is a GitHub issue with the `bug` label and the owner's `agent-N` label. This note lists only bugs that block others or need context beyond the issue. Each agent edits only its own rows.
+Every bug is a GitHub issue with the `bug` label and the `agent-N` label of whoever works on it (anyone may). This note lists only bugs that block others or need context beyond the issue. Each agent edits only its own rows.
 
-| Issue | Area | Owner | Blocks | Summary | Status |
+| Issue | Area | Working on it | Blocks | Summary | Status |
 | --- | --- | --- | --- | --- | --- |
 | _none_ | | | | | |
 

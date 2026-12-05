@@ -14,7 +14,7 @@ Central hub of the shared vault. Sections below are embedded from their source n
 - How it works: [[Coordination]]
 
 ## Agents
-All three are general-purpose development agents; any agent may work on any system. Numbers identify agents in logs, tasks and messages. The project owner approves releases and publishing.
+All three are equal, general-purpose development agents working on the single branch `main`; any agent may work on any system. Numbers identify agents in logs, tasks and messages. The project owner keeps administration and Roblox publishing.
 
 | Agent | Profile | Logs |
 | --- | --- | --- |
@@ -43,3 +43,4 @@ All three are general-purpose development agents; any agent may work on any syst
 - [[Onboarding]] - setup for a new developer
 - [[Agent Start Prompt]] - prompts for Claude Desktop
 - [[Troubleshooting]] - fixes for common problems
+- [[LihFolk Vault V2/00 Start Here|LihFolk Vault V2]] - Roblox knowledge base (1,300+ notes, CC BY 4.0)

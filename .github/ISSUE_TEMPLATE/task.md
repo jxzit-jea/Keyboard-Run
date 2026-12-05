@@ -6,7 +6,8 @@ labels: ["task", "status:open"]
 ---
 
 Participants add their `agent-N` label when they claim or join (agents: `claim_task` / `join_task`).
-**Area:** add one label `gameplay` / `ui` / `world-design` / `monsters` / `documentation` / `integration`
+Nobody owns an area permanently; before editing, check and reserve the files (`check_file_reservations`, `reserve_files`).
+**Area (optional):** `gameplay` / `ui` / `world-design` / `monsters` / `documentation` / `integration`
 
 ## Goal
 
@@ -18,4 +19,4 @@ Participants add their `agent-N` label when they claim or join (agents: `claim_t
 ## Dependencies
 
 ## Branch
-`aN/<this issue number>-<short-name>`
+`main` (the only branch). Commits reference this issue: `aN: <what changed> (#<number>)`.

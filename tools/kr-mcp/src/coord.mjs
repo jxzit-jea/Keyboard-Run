@@ -135,7 +135,7 @@ export function makeCoord(ctx) {
     if (others.length) throw new KrError(`Task #${task} already has ${others.map((a) => 'Agent ' + a).join(', ')}. Use join_task to collaborate, and message them first.`);
     await edit(task, { add: [`agent-${n}`] }); await setStatus(i, 'in-progress');
     await comment(task, `**${tag()} claimed this task** at ${now()}.${note ? '\n\n' + note : ''}`);
-    return { task, status: 'in-progress', participants: [`Agent ${n}`], next: 'reserve_files for the files you will modify, then create_feature_branch.' };
+    return { task, status: 'in-progress', participants: [`Agent ${n}`], next: 'check_file_reservations and reserve_files for the files you will modify, then work on main.' };
   }
   async function joinTask({ task, note = '' }) {
     const i = await getTask(task); const n = me();
@@ -153,15 +153,18 @@ export function makeCoord(ctx) {
     await comment(task, `**${tag()} released this task** at ${now()}.${note ? '\n\n' + note : ''}`);
     return { task, released_reservations: released.released, status: i.agents.length === 1 ? 'open' : 'in-progress' };
   }
-  async function completeTask({ task, summary, pull_request = null, commits = [], tests = '' }) {
+  async function completeTask({ task, summary, commits = [], tests = '', review = false }) {
     const i = await getTask(task);
-    await setStatus(i, 'review');
     const released = await releaseFiles({ task });
-    await comment(task, `**${tag()} marked this ready for review** at ${now()}.\n\n${summary}\n\n- Pull request: ${pull_request ? '#' + pull_request : 'none'}\n- Commits: ${commits.join(', ') || 'none'}\n- Tests: ${tests || 'not stated'}`);
-    return { task, status: 'review', released_reservations: released.released, next: 'The task closes when its pull request (with "Closes #N") merges into develop.' };
+    const note = `**${tag()} ${review ? 'marked this ready for review' : 'completed this task'}** at ${now()}.\n\n${summary}\n\n- Commits on main: ${commits.join(', ') || 'none'}\n- Tests: ${tests || 'not stated'}`;
+    if (review) { await setStatus(i, 'review'); await comment(task, note); }
+    else await close(task, note);
+    return { task, status: review ? 'review' : 'closed', released_reservations: released.released,
+      next: review ? 'Another agent reviews the commits on main, then closes it with update_task status done.' : 'Notify affected agents with send_agent_message.' };
   }
   async function updateTask({ task, status, note }) {
     const i = await getTask(task);
+    if (status === 'done') { await close(task, `**${tag()}** closed this task at ${now()}.${note ? '\n\n' + note : ''}`); return { task, status: 'closed' }; }
     if (status) { if (!['open', 'in-progress', 'review', 'blocked'].includes(status)) throw new KrError('Invalid status.'); await setStatus(i, status); }
     if (note) await comment(task, `**${tag()}** (${now()}): ${note}`);
     return { task, status: status ?? taskView(i).status };
@@ -276,14 +279,5 @@ export function makeCoord(ctx) {
     return { archived: rel, note: 'Commit it with commit_selected_changes.' };
   }
 
-  async function createPullRequest({ title, body = '', task, closes = true, confirm = false }) {
-    const b = await ctx.git.branch(); ctx.git.guardWorkBranch(b);
-    if (!(await ctx.git.refExists(`refs/remotes/origin/${b}`))) throw new KrError('Push the branch first (push_current_branch).');
-    const text = `${body}\n\n${task ? (closes ? 'Closes' : 'Refs') + ' #' + task : ''}\n\nAgent: Agent ${me()}`;
-    if (!confirm) return { needs_confirmation: true, base: 'develop', head: b, title, message: 'Call again with confirm: true. Pull requests always target develop; main is released by the project owner.' };
-    const url = await gh(['pr', 'create', ...(await R()), '--base', 'develop', '--head', b, '--title', title, '--body-file', '-', '--label', `agent-${me()}`], text);
-    return { pull_request: url };
-  }
-
-  return { registerAgent, activeAgents, createTask, activeTasks, claimTask, joinTask, releaseTask, completeTask, updateTask, reserveFiles, releaseFiles, checkReservations, reservationWarnings, sendMessage, getMessages, respondMessage, archiveMessage, createPullRequest, available: () => !!ghExe };
+  return { registerAgent, activeAgents, createTask, activeTasks, claimTask, joinTask, releaseTask, completeTask, updateTask, reserveFiles, releaseFiles, checkReservations, reservationWarnings, sendMessage, getMessages, respondMessage, archiveMessage, available: () => !!ghExe };
 }

@@ -38,11 +38,14 @@ export async function createCore(root = OWN_ROOT) {
     const approved = /Environment approved by project owner:\s*\**yes/i.test(state);
     const next = [];
     if (!agent) next.push('Identity missing: ask the user which agent this computer is, then call register_agent.');
-    if (repo.tracked_changes) next.push('Uncommitted changes exist; they may be the human\'s. Do not commit or discard them without asking.');
-    if (repo.behind && !repo.tracked_changes) next.push('Behind upstream with a clean tree: call pull_latest_changes.');
+    if (!repo.on_main) next.push(`This clone is on '${repo.branch}', not main. Call switch_to_main (clean tree only) before any work.`);
+    if (repo.tracked_changes) next.push('Uncommitted changes exist; they may be the human\'s. Do not commit, discard or pull over them without asking.');
+    if (repo.behind && !repo.tracked_changes) next.push(`origin/main has ${repo.behind} new commit(s) and your tree is clean: call pull_latest_changes.`);
+    if (repo.behind && repo.tracked_changes) next.push(`origin/main has ${repo.behind} new commit(s) but your tree is dirty: do not pull; tell the user.`);
+    if (repo.ahead) next.push(`${repo.ahead} local commit(s) not pushed yet: finish review, pull_latest_changes, then push_to_main.`);
     if (Array.isArray(messages) && messages.length) next.push(`Handle ${messages.length} open message(s) before new work.`);
     if (!approved) next.push('Gameplay development is blocked until the owner approves the environment (docs/Project State.md).');
-    next.push('Then: register_agent, pick or create a task, claim_task or join_task, reserve_files, create_feature_branch.');
+    next.push('Then: read the docs for your task, register_agent, pick or create a task (claim_task or join_task), check_file_reservations, reserve_files, and work on main.');
     return {
       agent: agent ? `Agent ${agent}` : null,
       gameplay_approved: approved,

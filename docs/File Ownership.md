@@ -23,7 +23,7 @@ Reservation fields (stored in the GitHub issue): agent, task, files or systems, 
 ## Stewardship that does remain
 | Area | Who | Why |
 | --- | --- | --- |
-| Releases to `main`, Roblox publishing, repository settings, collaborator invites | Project owner | Administrative and production authority |
-| Shared rules (`CLAUDE.md`, `.claude/`, safety checks in `tools/`) | Any agent may propose; owner approves the pull request | Same rules on every machine |
+| Roblox production publishing, repository settings, collaborator invites, authorizing any branch other than `main` | Project owner | Administrative and production authority |
+| Shared rules (`CLAUDE.md`, `.claude/`, safety checks in `tools/`) | Any agent may propose (message the owner); the owner approves before the change is pushed | Same rules on every machine |
 
 Related: [[Active Tasks]], [[API Contracts]].

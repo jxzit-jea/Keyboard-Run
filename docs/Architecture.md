@@ -32,9 +32,9 @@ Rojo ignores `.gitkeep` and `.md` files. The folder layout is a starting point, 
 - Systems talk through the interfaces in [[API Contracts]], never through another system's internals.
 
 ## Places
-- One private **development place** per developer, synced with Rojo from their own feature branch. Free to break.
-- One shared **integration place**, synced from `develop` by whoever holds the `system:integration-place` reservation, for team playtests. One Rojo session at a time; no Team Create script editing while Rojo is connected.
-- Production: published only by the project owner from `main`.
+- One private **development place** per developer, synced with Rojo from their own clone of `main` (including their not-yet-pushed work). Free to break.
+- One shared **integration place**, synced from `main` by whoever holds the `system:integration-place` reservation, for team playtests. One Rojo session at a time; no Team Create script editing while Rojo is connected.
+- Production: published only by the project owner, from `main`.
 Details: [[Onboarding#Roblox Studio and Rojo]].
 
 Related: [[Decisions]], [[Testing]].

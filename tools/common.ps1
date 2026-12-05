@@ -39,24 +39,32 @@ function Test-GhReady {
     return ($LASTEXITCODE -eq 0)
 }
 
-# Read-only status. Fetch updates remote-tracking refs only; it never touches the working tree.
+# Read-only status against origin/main (the only branch). Fetch updates remote-tracking refs only; it never touches the working tree.
+# Ahead = local commits not pushed yet; Behind = commits on GitHub not pulled yet.
 function Get-SyncStatus([switch]$NoFetch) {
-    $s = [ordered]@{ Branch = ''; Dirty = @(); Upstream = ''; Ahead = 0; Behind = 0; BehindDevelop = $null; FetchOk = $null }
+    $s = [ordered]@{ Branch = ''; OnMain = $false; Dirty = @(); TrackedDirty = 0; Ahead = 0; Behind = 0; FetchOk = $null }
     if (-not $NoFetch) {
         Invoke-RepoGit fetch --prune --quiet origin | Out-Null
         $s.FetchOk = ($script:GitExit -eq 0)
     }
     $s.Branch = [string](Invoke-RepoGit rev-parse --abbrev-ref HEAD)
+    $s.OnMain = ($s.Branch -eq 'main')
     $s.Dirty = @(Invoke-RepoGit status --porcelain)
-    $up = Invoke-RepoGit rev-parse --abbrev-ref --symbolic-full-name '@{u}'
-    if ($script:GitExit -eq 0 -and $up) {
-        $s.Upstream = [string]$up
-        $c = ([string](Invoke-RepoGit rev-list --left-right --count "HEAD...$up")) -split '\s+'
-        if ($c.Count -ge 2) { $s.Ahead = [int]$c[0]; $s.Behind = [int]$c[1] }
-    }
-    $d = Invoke-RepoGit rev-list --count 'HEAD..origin/develop'
-    if ($script:GitExit -eq 0) { $s.BehindDevelop = [int]$d }
+    $s.TrackedDirty = @($s.Dirty | Where-Object { $_ -notmatch '^\?\?' }).Count
+    $c = ([string](Invoke-RepoGit rev-list --left-right --count 'HEAD...origin/main')) -split '\s+'
+    if ($script:GitExit -eq 0 -and $c.Count -ge 2) { $s.Ahead = [int]$c[0]; $s.Behind = [int]$c[1] }
     [pscustomobject]$s
+}
+
+# Remote branches other than main (there should be none).
+function Get-ExtraRemoteBranches {
+    @(Invoke-RepoGit for-each-ref --format='%(refname:short)' refs/remotes/origin | Where-Object { $_ -and $_ -ne 'origin/main' -and $_ -ne 'origin/HEAD' -and $_ -ne 'origin' })
+}
+
+# Claude Desktop config files (normal and Microsoft Store installs) that exist on this computer.
+function Get-ClaudeDesktopConfigs {
+    $c = @("$env:APPDATA\Claude\claude_desktop_config.json") + @(Get-ChildItem "$env:LOCALAPPDATA\Packages" -Filter 'Claude_*' -Directory -ErrorAction SilentlyContinue | ForEach-Object { Join-Path $_.FullName 'LocalCache\Roaming\Claude\claude_desktop_config.json' })
+    @($c | Where-Object { Test-Path $_ })
 }
 
 # Runs the Keyboard Run MCP command-line interface (same logic as the MCP tools). Returns $null if unavailable.

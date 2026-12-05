@@ -1,10 +1,11 @@
-# Git workflow
+# Git workflow (single branch)
 
+- One branch: `main`. Never create, switch to or push another branch without the project owner's written authorization.
 - Use the keyboard-run MCP tools; they enforce these rules. GitHub Desktop sees everything they do.
-- Start a task: `create_feature_branch` -> `aN/<task>-<name>` from `origin/develop`.
+- Not on main: `switch_to_main` (clean tree only).
+- Bring in others' work with `pull_latest_changes` on a clean tree: fast-forward, or a merge commit after a conflict prediction. Predicted conflicts stop it; resolve with the other author, never automatically. Never rebase pushed work.
 - Commit messages: `aN: <what changed> (#task)`, one topic per commit. A `Keyboard-Run-Agent` trailer is added automatically.
 - Commit by path only (`commit_selected_changes`). Never stage files you did not change for this task.
-- Bring in develop with `pull_latest_changes` (source `develop`) on a clean tree. Predicted conflicts stop it; resolve with the other author, never automatically.
-- Push with `push_current_branch` (never force). Open a pull request into `develop` with `create_pull_request`. Another agent or the owner reviews; any agent may review and test.
-- Releases `develop` -> `main` and tags `vX.Y.Z`: project owner only.
-- Forbidden: force-push, `git reset --hard` on shared work, deleting other agents' branches, committing on `main` or `develop`.
+- Push with `push_to_main` (never force). Someone pushed first: pull, re-test, push again.
+- Production publishing to Roblox: project owner only. Release tags `vX.Y.Z` on main: project owner.
+- Forbidden: force-push, `git reset --hard` on shared work, deleting `main` or tags, pulling into a dirty tree, committing secrets or `CLAUDE.local.md`.

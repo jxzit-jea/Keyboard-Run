@@ -3,6 +3,7 @@
 Append-only decision log. Any agent may record a decision the team agreed on; owner decisions marked as such. Newest last.
 
 ## D-001 Branch model (2026-12-05)
+_Superseded by D-014 (single branch `main`)._
 `main` = stable releases only. `develop` = integration. All work on feature branches `aN/<issue>-<name>` from `develop`, merged by pull request. No direct commits to `main` or `develop`, no force-push.
 
 ## D-002 Toolchain (2026-12-05)
@@ -24,6 +25,7 @@ One shared integration place synced from `develop` (superseded by D-011). Each d
 Identity lives in git-ignored `CLAUDE.local.md` (`agent: N`), written by `tools/Setup-Developer.ps1`. Shared `CLAUDE.md` is identical on all machines.
 
 ## D-007 No server-side branch protection (2026-12-05)
+_Branch rules here are historical; superseded by D-014 (single branch `main`)._
 GitHub rulesets and branch protection need GitHub Pro (or a public repo); the repo is private on a free plan. Protection of `main` and `develop` relies on: `tools/Sync-Work.ps1` refusing those branches and force-push, Claude permission deny rules in `.claude/settings.json`, and pull-request discipline. Revisit if the owner upgrades.
 
 ## D-008 General-purpose agents (2026-12-05, owner)
@@ -33,15 +35,18 @@ Replaces the permanent agent roles of the v1 setup. All three agents may work on
 Tasks, reservations, messages and sessions are GitHub issues with labels and a hidden JSON metadata block. They are central and visible without a git pull, unlike vault notes. The vault keeps lasting knowledge, logs and archived threads. Replaces the file-based inboxes.
 
 ## D-010 Keyboard Run MCP server (2026-12-05)
+_Branch rules here are historical; superseded by D-014 (single branch `main`)._
 Node.js server in `tools/kr-mcp/` (official MCP TypeScript SDK 1.32, zod 4), stdio transport, registered in Claude Desktop by `tools/Setup-Developer.ps1` and in Claude Code by `.mcp.json`. Fixed tool set, no shell, paths limited to its own clone, GitHub through the user's own `gh` login. Replaces Sync-Work, New-DevLog, Send-AgentMessage and Get-Messages scripts (one implementation; the CLI `tools/kr-mcp/src/cli.mjs` exposes the same tools). The D-007 protections (no commits or pushes on main/develop, no force-push) are now enforced by these tools.
 
 ## D-011 Integration place access (2026-12-05)
+_Branch rules here are historical; superseded by D-014 (single branch `main`)._
 Any agent may sync the integration place from `develop` while holding the `system:integration-place` reservation. One Rojo session at a time.
 
 ## D-012 Advisory reservations, measured listing lag (2026-12-05)
 GitHub issue listings lag 2-10 s behind writes (measured; both search and REST listing). Reservations are therefore advisory: `reserve_files` re-checks after ~12 s and warns both agents about simultaneous overlaps. Each process re-reads issues it touched in the last 2 minutes by number (consistent). Strict locking (e.g. git ref compare-and-swap) is not needed yet; revisit if overlaps cause real damage.
 
 ## D-013 Integration safety without a paid plan (2026-12-05)
+_Branch rules here are historical; superseded by D-014 (single branch `main`)._
 Checked 2026-12-05: branch protection and rulesets on this private personal repository return HTTP 403 ("Upgrade to GitHub Pro or make this repository public"). On a personal repository every collaborator has the same write access, so nothing on GitHub can stop a collaborator from pushing to `main` or `develop`. What the free plan gives, by layer:
 
 | Layer | Kind | Effect | Skipped by |
@@ -54,5 +59,13 @@ Checked 2026-12-05: branch protection and rulesets on this private personal repo
 | Pull request review | Voluntary team rule | Changes reach `develop` only after review; `main` only by the owner | Anyone with write access |
 
 Not adopted, owner's decision: making the repository public (free enforced protection, but the unreleased game becomes public), or moving it to a free organization (Read/Triage roles and a fork workflow, still no protection on private repositories without the Team plan). Supersedes the tool list in D-007.
+
+## D-014 Single branch: everyone works on main (2026-12-05)
+Decided by the project owner. Supersedes the branch rules of D-007, D-010, D-011 and the pull-request layer of D-013.
+- `main` is the only branch. `develop`, `a1/*` and test branches were merged into `main` (all useful work kept; `a1/sync-test` was a test file only) and deleted on GitHub after each tip was saved as an `archive/<branch>` tag. Nothing was force-pushed.
+- Every agent commits to and pushes to `main` with the keyboard-run tools: commit only named paths, pull (fast-forward, or a merge commit after conflict prediction; never rebase, never into a dirty tree), re-test, push without force. A push behind `origin/main` is rejected by git itself.
+- Conflict prevention: advisory reservations (D-012), messages, small frequent pushes, conflict prediction before every merge, unique timestamped log and message-archive files.
+- Guards: pre-push hook allows only fast-forward pushes to `main` and tags; `push-guard` reports forced pushes to `main` and pushes to any other branch. Creating another branch needs the owner's written authorization.
+- The owner keeps administration (settings, invites, rules) and Roblox production publishing.
 
 Related: [[Architecture]], [[Project State]], [[Coordination]].

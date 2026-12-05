@@ -1,22 +1,30 @@
 #!/bin/sh
-# Keyboard Run pre-push guard. Runs for git push and GitHub Desktop's Push button.
+# Keyboard Run pre-push guard (single-branch workflow). Runs for git push and GitHub Desktop's Push button.
 # Installed per clone by tools/Setup-Developer.ps1: git config core.hooksPath tools/git-hooks
-# VOLUNTARY: `git push --no-verify` skips it. GitHub itself cannot block pushes on this plan (docs/Decisions.md D-013).
-# Refuses: pushes to main or develop (including deleting them) and non-fast-forward (force) pushes.
+# VOLUNTARY: `git push --no-verify` skips it. GitHub Free cannot block pushes on a private repository (docs/Decisions.md D-013),
+# so .github/workflows/push-guard.yml also reports violations after the fact.
+# Allows: fast-forward pushes to main, and tags. Refuses: force pushes, deleting main, and pushing any other branch.
 status=0
+zero='0000000000000000000000000000000000000000'
 while read -r local_ref local_sha remote_ref remote_sha; do
-  branch=${remote_ref#refs/heads/}
   case "$remote_ref" in
-    refs/heads/main|refs/heads/develop)
-      echo "Keyboard Run: push to '$branch' refused. Push your feature branch (aN/<task>-<name>) and open a pull request into develop." >&2
+    refs/tags/*)
+      [ "$local_sha" = "$zero" ] && { echo "Keyboard Run: deleting tag '${remote_ref#refs/tags/}' refused (archive tags are backups)." >&2; status=1; }
+      continue ;;
+    refs/heads/main) ;;
+    *)
+      echo "Keyboard Run: push to '${remote_ref#refs/heads/}' refused. Everyone works on main only; do not create other branches." >&2
+      echo "Switch to main (MCP tool switch_to_main, or GitHub Desktop: Current branch > main) and push there." >&2
       status=1
       continue ;;
   esac
-  case "$local_sha" in *[!0]*) ;; *) continue ;; esac   # deleting a branch
-  case "$remote_sha" in *[!0]*) ;; *) continue ;; esac  # creating a branch
+  if [ "$local_sha" = "$zero" ]; then
+    echo "Keyboard Run: deleting main refused." >&2; status=1; continue
+  fi
+  [ "$remote_sha" = "$zero" ] && continue   # main does not exist on GitHub yet
   if ! git merge-base --is-ancestor "$remote_sha" "$local_sha" 2>/dev/null; then
-    echo "Keyboard Run: push to '$branch' refused: GitHub has commits you do not have (a force push would delete them)." >&2
-    echo "Fetch, bring them in with pull_latest_changes (or GitHub Desktop: Pull), then push again. Never force-push." >&2
+    echo "Keyboard Run: push to main refused: GitHub has commits you do not have (someone pushed first)." >&2
+    echo "Pull first (MCP tool pull_latest_changes, or GitHub Desktop: Fetch origin then Pull origin), re-test, then push again. Never force-push." >&2
     status=1
   fi
 done
