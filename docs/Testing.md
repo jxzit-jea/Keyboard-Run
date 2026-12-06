@@ -113,3 +113,12 @@ Not tested: phone or gamepad input, two players at once, particle look in motion
 | Script errors | Studio output, my playtests and the owner's | PASS: none from our scripts |
 | Place saved | `save_place` | PASS: Team Create version 43 |
 Not tested: phone and gamepad input, two players at once, animals fighting inside the 72-stud rings, Skins/Shop/Ranks/Wheel/Settings/Rebirth panels by eye.
+
+### 2026-12-06 Remaining 11 animals (Agent 1, #81)
+| Check | How | Result |
+| --- | --- | --- |
+| Rojo project builds | `rojo build default.project.json` | PASS |
+| Models export | stud-voxel `run.ps1 <animal>.py all`, sheet reviewed per animal | PASS: 11 sheets; Monkey limbs, Crocodile/Bear/Bison/Mammoth colours and Elephant grey reworked after first review |
+| Build at registry scale | Studio play server: `AnimalBuild` for all 14 animals from the synced rbxm, world bounding box | PASS: every height equals RelativeSize x 2.8 x Shape.H (2.0 to 12.3 studs) |
+| Clips present | read each `<Name>Clips` | PASS: Attack, Hit, Idle, Walk, Win for all 14 |
+Not tested: equipping the 11 new animals in a playtest (Studio was in the owner's Play session), clip look in game, rings with the new animals, phone and gamepad.

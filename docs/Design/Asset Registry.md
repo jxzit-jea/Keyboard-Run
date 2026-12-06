@@ -52,6 +52,18 @@ Items built in Studio from them:
 | Lion prototype | `assets/Animals/Lion/`; `src/shared/Animals/Lion*.luau` | same | same | Lion, Medium | 79 / 948, 6.7 studs | 13 bones; same clips | prototype (owner review) |
 | T-Rex prototype | `assets/Animals/TRex/`; `src/shared/Animals/TRex*.luau` | same | same | T-Rex, Colossal | 92 / 1104, 12.3 studs | 11 bones; same clips | prototype (owner review) |
 
+| Penguin v1 | `assets/Animals/Penguin/` (penguin.py, out/); `src/shared/Animals/PenguinData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Penguin, Small | 61 / 732, 3.4 studs tall | 8 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Turtle v1 | `assets/Animals/Turtle/` (turtle.py, out/); `src/shared/Animals/TurtleData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Turtle, Small | 67 / 804, 2.0 studs tall | 9 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Monkey v1 | `assets/Animals/Monkey/` (monkey.py, out/); `src/shared/Animals/MonkeyData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Monkey, Small | 59 / 708, 4.5 studs tall | 12 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Cheetah v1 | `assets/Animals/Cheetah/` (cheetah.py, out/); `src/shared/Animals/CheetahData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Cheetah, Medium | 91 / 1092, 4.7 studs tall | 13 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Tiger v1 | `assets/Animals/Tiger/` (tiger.py, out/); `src/shared/Animals/TigerData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Tiger, Medium | 94 / 1128, 6.0 studs tall | 13 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Crocodile v1 | `assets/Animals/Crocodile/` (crocodile.py, out/); `src/shared/Animals/CrocodileData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Crocodile, Medium | 116 / 1392, 2.5 studs tall | 11 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Bear v1 | `assets/Animals/Bear/` (bear.py, out/); `src/shared/Animals/BearData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Bear, Large | 60 / 720, 8.1 studs tall | 11 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Bison v1 | `assets/Animals/Bison/` (bison.py, out/); `src/shared/Animals/BisonData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Bison, Large | 53 / 636, 8.7 studs tall | 9 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Elephant v1 | `assets/Animals/Elephant/` (elephant.py, out/); `src/shared/Animals/ElephantData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Elephant, Giant | 77 / 924, 10.4 studs tall | 13 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Mammoth v1 | `assets/Animals/Mammoth/` (mammoth.py, out/); `src/shared/Animals/MammothData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Mammoth, Giant | 86 / 1032, 11.8 studs tall | 13 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+| Dragon v1 | `assets/Animals/Dragon/` (dragon.py, out/); `src/shared/Animals/DragonData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Dragon, Giant | 137 / 1644, 10.6 studs tall | 16 bones; Idle, Walk, Attack, Hit, Win | v1 (owner review) |
+
 UI icons (Codex pack, `assets/ui-icons`, `assets/rarity`) uploaded 2026-12-06 by Agent 1 through Studio; the ids live in `src/shared/UI/Theme.luau` (34 images).
 
 Details: [[Animals and Training#7. Starter models (built 2026-12-06)]], [[Animal Registry]].

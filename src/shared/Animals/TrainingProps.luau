@@ -11,7 +11,8 @@ function Props.update(character: Model)
 	local scaleValue = character:GetAttribute("BuildScale")
 	local scale = if typeof(scaleValue) == "number" then scaleValue else 1
 	for _, side in {"L", "R"} do
-		local bone = character:FindFirstChild("B_fore." .. side) or character:FindFirstChild("B_leg." .. side)
+		local bone = character:FindFirstChild("B_fore." .. side) or character:FindFirstChild("B_arm." .. side)
+			or character:FindFirstChild("B_leg." .. side)
 		if not bone or not bone:IsA("BasePart") then continue end
 		for i = -1, 1 do
 			local p = Instance.new("Part")

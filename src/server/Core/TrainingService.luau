@@ -99,7 +99,8 @@ function Service.Start(player: Player, machine: Instance): (boolean, string)
 		local pos = surface.Position + Vector3.new(0, surface.Size.Y / 2 + hum.HipHeight + root.Size.Y / 2 + 0.1, 0)
 		if kind == "PullupBar" then
 			local bar = machine:FindFirstChild("Bar")
-			local shoulder = character:FindFirstChild("B_arm.L") or character:FindFirstChild("B_leg.L")
+			local shoulder = character:FindFirstChild("B_fore.L") or character:FindFirstChild("B_arm.L")
+				or character:FindFirstChild("B_leg.L")
 			if bar and bar:IsA("BasePart") and shoulder and shoulder:IsA("BasePart") then
 				local offset = shoulder.Position.Y - root.Position.Y
 				local scale = character:GetAttribute("BuildScale")
