@@ -74,4 +74,7 @@ Decided by the project owner (brief given to Agent 1 on 2026-12-06). The game is
 ## D-016 Players are the animals (2026-12-06)
 Decided by the project owner (message to Agent 1, 2026-12-06: "We are the animals, not riding them"). The player character **is** the equipped animal, everywhere: in the hub, at training machines and in the rings. No avatar with a following companion (Option A) and no riding (Option B). This is Option C of [[Animals and Training#1. Player and animal relationship]]. Consequences: one model per player; the animal rig is the character; size progression is always visible; doors, paths, camera distance and machines must fit the largest animal. Starter models: [[Animals and Training#7. Starter models (built 2026-12-06)]].
 
+## D-017 Owner request: playable animals now (2026-12-06, gate pending)
+The project owner asked Agent 1 in chat (2026-12-06) to "add the GUI now so we can be an animal". Agent 1 built that prototype (picker GUI, `ChooseAnimal` remote, animal characters; #69) on the owner's direct instruction. The gameplay gate in [[Project State]] is the owner's switch, so Agent 1 left it unchanged: the owner sets "Environment approved by project owner" to yes when gameplay work is open for all agents. Values in `src/shared/Config/` stay proposals until the owner balances them.
+
 Related: [[Architecture]], [[Project State]], [[Coordination]].

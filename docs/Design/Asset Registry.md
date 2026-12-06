@@ -38,13 +38,15 @@ Items built in Studio from them:
 | Clash burst template | `ReplicatedStorage.VFX.Clash` | Agent 1, vfxmith texture shortlist + pack `cube` image | needs work (not checked by eye) |
 | Ambient zone effects (44 emitters) | `Workspace.Map.FX` | Agent 1, pull-up pack VFX images | needs work (not checked by eye) |
 | Detail pass v1 (stands, ring light gantries, braziers, lamp cages, bridge, flags, 220 grass tufts) | `Workspace.Map.Detail` | Agent 1, original parts | needs work (placeholder art) |
+| Treadmills I-V (animal head arches), pull-up bars I-V, weight rack dressing, ring `DetailV2`, flowers, benches, butterflies, Animal Hall showcase | `Map.SpeedGym`, `Map.StrengthGym`, `Map.Rings.*.DetailV2`, `Map.Detail.{Flowers,Benches,Butterflies}`, `Map.AnimalHall.Displays` | Agent 1, original parts; VFX textures from the pull-up pack ids | prototype (checked by eye, owner review) |
+| Pull-up pack kit and scripts | `ServerStorage.PullupKit`, `ReplicatedStorage.Pullup*`, `StarterPlayerScripts.PullupAnimator/PullupVFX`, `ServerStorage.PackExtras_NotRunning` | Folk Pull-up Pack `.rbxm` | meshes do not load (author-owned ids); inert until re-uploaded |
 
 ## Animal models
 | Name | Location | Format | Origin / license | Animal | Size | Rig / clips | Status |
 |---|---|---|---|---|---|---|---|
-| Mouse starter | `assets/Animals/Mouse/` (source, sheet, gif, Data/Clips Luau, .blend); Studio `ServerStorage.Animals.Mouse` + AnimalHall Pedestal1 | stud-voxel box rig: one studded Part per box | Original, Agent 1, made with the `lihfolk-stud-voxel` skill (output is ours) | Mouse, tier 1 | 77 boxes, ~3.3 studs | 14 bones, Motor6Ds; Idle, Walk, Attack, Hit, Win | needs work (starter, owner review) |
-| Wolf starter | `assets/Animals/Wolf/`; Studio `ServerStorage.Animals.Wolf` + Pedestal7 | same | same | Wolf, tier 4 | 85 boxes, ~8.6 studs | 13 bones; same clips | needs work (starter, owner review) |
-| Gorilla starter | `assets/Animals/Gorilla/`; Studio `ServerStorage.Animals.Gorilla` + Pedestal9 | same | same | Gorilla, tier 5 | 68 boxes, ~11.2 studs | 10 bones; same clips | needs work (starter, owner review) |
+| Mouse starter | `assets/Animals/Mouse/` (source, sheet, gif, Data/Clips Luau, .blend); runtime copy `src/shared/Animals/MouseData|Clips.luau`; AnimalHall Pedestal1 | stud-voxel box rig: one studded Part per box | Original, Agent 1, made with the `lihfolk-stud-voxel` skill (output is ours) | Mouse, tier 1 | 77 boxes, ~3.3 studs | 14 bones, Motor6Ds; Idle, Walk, Attack, Hit, Win | needs work (starter, owner review) |
+| Wolf starter | `assets/Animals/Wolf/`; `src/shared/Animals/Wolf*.luau`; Pedestal7 | same | same | Wolf, tier 4 | 85 boxes, ~8.6 studs | 13 bones; same clips | needs work (starter, owner review) |
+| Gorilla starter | `assets/Animals/Gorilla/`; `src/shared/Animals/Gorilla*.luau`; Pedestal9 | same | same | Gorilla, tier 5 | 68 boxes, ~11.2 studs | 10 bones; same clips | needs work (starter, owner review) |
 
 Details: [[Animals and Training#7. Starter models (built 2026-12-06)]].
 

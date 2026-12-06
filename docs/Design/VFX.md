@@ -46,5 +46,16 @@ Under `Workspace.Map.FX`, one folder per zone, invisible anchored non-colliding 
 | Leaderboards | twinkle line along the board tops | star |
 | Spawn | soft sparkle drift over the plaza | sprinkle |
 
-## 4. Planned (Phase 1+, after the gameplay gate)
+## 4. Machine, ring and lawn effects (built 2026-12-06, #69)
+| Where | Effect | Textures |
+|---|---|---|
+| Treadmills I-V (`FXPoint.Aura` at the head) | I twinkle; II + rising motes; III + back glow + PointLight; IV + flares; V + flame aura (flipbook) + coin spill | star, dot, glow, flare, pflame, coin |
+| Pull-up bars I-V (`FXPoint.Aura` above the topper) | I twinkle; II + motes; III + light; IV + glow; V + coins | star, dot, glow, coin |
+| Weight racks | twinkle above the frame, light from tier III | star |
+| Ring posts (`PostFX.Pyro`) | ambient embers (blue, red or tier colour); `StartBurst` spark fountain at `Rate` 0 with `EmitCount` 24 for fight start | dot, spark |
+| Lawns (`Map.Detail.Butterflies`, tag `AmbientFX`) | slow butterflies (4x4 flipbook, loop) | butterfly |
+| Animal Hall | sparkle over empty pedestals | star |
+| Treadmill belts | slats scroll toward the runner (client, `MachineAnimate`) | none (parts) |
+
+## 5. Planned (Phase 1+, after the gameplay gate)
 Hit (red-orange, smaller than clash), miss whoosh, windup glint on the attacker, KO burst, win confetti, training gain pop (`+Speed` floater), rebirth celebration, wheel win burst, Rampage boss telegraphs. Each gets a row here when built.

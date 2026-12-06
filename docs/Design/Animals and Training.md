@@ -2,6 +2,21 @@
 
 Status: **proposed** (Agent 1, 2026-12-06). Roster and numbers need owner approval. Player = animal is decided (D-016).
 
+## 8. Playable animals v1 (built 2026-12-06)
+Owner request (chat, 2026-12-06): "Add the GUI now so we can be an animal". Task #69, [[Decisions]] D-016 and D-017. Code is Rojo-managed in `src/`; contracts in [[API Contracts#ChooseAnimal v1]].
+
+| Piece | File | What it does |
+|---|---|---|
+| Roster config | `src/shared/Config/Animals.luau` | Mouse (tier 1), Wolf (4), Gorilla (5): build scale, WalkSpeed, JumpPower, non-studded keys, picker blurb, base stats 1-10, accent colour. All values are proposals |
+| Builder | `src/shared/Animals/AnimalBuild.luau` | `<Name>Data` to a studded Part model with bone parts and Motor6Ds, scaled by `k` |
+| Animator | `src/shared/Animals/AnimalAnimator.luau` | plays `<Name>Clips` by writing Motor6D.Transform (root translation scaled by `k`), with cross-fade |
+| Server | `src/server/Core/AnimalService.server.luau` | validates `ChooseAnimal`, builds the character (invisible collision HumanoidRootPart sized from the model, Humanoid without Animator, invisible Head on the head bone), keeps the spot and facing, respawns as the chosen animal, sets camera minimum zoom from the animal height |
+| Client animation | `src/client/Controllers/AnimalAnimate.client.luau` | animates every animal character in range: Walk (rate follows ground speed), Idle, Hit on death; sets the camera subject to the new body; also animates `AnimalShowcase` display models |
+| Picker GUI | `src/client/Controllers/AnimalPicker.client.luau` | "ANIMALS" HUD button + "CHOOSE YOUR BEAST" panel: one card per animal with a spinning 3D preview, tier, blurb, four stat bars and a BECOME button. Opens on join until an animal is chosen; gamepad selection; scales down on narrow screens |
+
+Verified in a Studio playtest (place 122567182970660, 2026-12-06): picker shows three cards with previews; Become Wolf and Become Gorilla turn the player into that animal; camera follows; W walks with the Walk clip; invalid, unknown and too-fast requests are ignored; death respawns as the same animal; no script errors.
+
+Known limits: the Humanoid has no Animator (it would reset the clip poses), so default R15 animations and emotes do not apply; Motor6D poses are local, so every client animates every animal itself; collision is one box (tails and ears pass through walls); all animals are selectable (no ownership yet); Attack/Hit/Win clips wait for the combat prototype. Not tested on a phone or with a gamepad.
 Related: [[Game Design]], [[Combat and Clash]], [[Progression and Economy]], [[Asset Registry]], [[World Art and UI]].
 
 ## 1. Player and animal relationship
@@ -103,6 +118,6 @@ Agent 1, on the owner's request. The three Phase 1 prototype animals, made with 
 | Gorilla (tier 5) | `assets/Animals/Gorilla/gorilla.py` | 10 (body, head, jaw, 2 x arm + forearm, 2 legs) | 68 | Idle 100, Walk 24 (knuckle walk), Attack 34 (two-fist ground slam), Hit 20, Win 60 (chest beat) | ~11.2 studs (scale 3.4) | Pedestal9 |
 
 - **Files per animal** (`assets/Animals/<Name>/out/<Name>/`): `sheet.png` (4 views + 2 action poses), `loop.gif` (walk), `<Name>Data.luau` (bones + boxes, in studs at scale 1), `<Name>Clips.luau` (keyframes per clip), `<Name>.blend`. Rebuild: `blender -b --factory-startup --python <skill>/scripts/studlib.py -- <name>.py all <out dir>`, then `py <skill>/scripts/post.py <out dir>` (render frames are git-ignored).
-- **In Studio:** templates in `ServerStorage.Animals` (Studio-managed), one Part per box with studs, invisible bone parts chained by Motor6Ds in a `Joints` folder (same structure the skill's `ModelBuild`/`ModelAnimator` use, so the clips can play on them). Scale: Mouse 3.5 studs x roster scale, set at build time (attribute `BuildScale`).
+- **In Studio:** (superseded by section 8: the Studio templates were never saved and are gone; animals are now built at runtime from the Data modules) one Part per box with studs, invisible bone parts chained by Motor6Ds in a `Joints` folder (same structure the skill's `ModelBuild`/`ModelAnimator` use, so the clips can play on them). Scale: Mouse 3.5 studs x roster scale, set at build time (attribute `BuildScale`).
 - **Attack clips follow** [[Combat and Clash#3. Attack lifecycle (server state machine per fighter)]]: windup, strike, recovery are separate phases inside each clip, so the server timings can be matched later.
-- **Not done yet:** Humanoid/HumanoidRootPart and collision boxes for playable characters (Phase 1, after the gameplay gate), clip playback in Studio, skins, the rest of the roster. Not checked by eye in Studio (black screenshots); the Blender sheets were reviewed.
+- **Not done yet:** skins, the rest of the roster, Attack/Hit/Win playback driven by combat. Playable characters and Idle/Walk playback: section 8.

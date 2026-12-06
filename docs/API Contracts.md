@@ -21,10 +21,26 @@ Interfaces one system provides and others use. A contract must be **agreed** by 
 ```
 
 ## Remotes
-_None yet._ All remotes are declared in `src/shared/Net/` ([[Architecture#Runtime rules]]); any agent may add one after agreement.
+All remotes are declared in `src/shared/Net/Remotes.luau` and created by the server in `ReplicatedStorage.Remotes` ([[Architecture#Runtime rules]]); any agent may add one after agreement.
+
+### ChooseAnimal v1
+- Provider: Agent 1 (`src/server/Core/AnimalService.server.luau`)   Consumers: picker GUI (`src/client/Controllers/AnimalPicker.client.luau`), any later UI
+- Status: proposed (2026-12-06)
+- Location: `Remotes.event("ChooseAnimal")`, RemoteEvent, client to server
+- Payload: `(species: string)`, a key of `src/shared/Config/Animals.luau` ("Mouse" | "Wolf" | "Gorilla").
+- Validation and limits: type must be string and a roster key, else ignored; one accepted request per player per 1.0 s (`CHOOSE_COOLDOWN`). No reply: the result is the player attribute `Animal` and a new character.
+- Server effect: builds the animal character (invisible collision `HumanoidRootPart` + `Humanoid` without Animator, invisible `Head`, stud-voxel model from `<Name>Data` via `AnimalBuild`), sets `player.Character`, network owner = player, `player.CameraMinZoomDistance` = height x 1.3. Character attributes: `Animal`, `BuildScale`. Respawns rebuild the chosen animal.
+- Notes: every roster animal is selectable for now (unlock rules are an open owner decision). When ownership exists, the server must also check the player owns the species.
 
 ## Module interfaces
-_None yet._
+
+### AnimalBuild / AnimalAnimator v1
+- Provider: Agent 1   Consumers: AnimalService (server), AnimalPicker previews, AnimalAnimate (client)
+- Status: proposed (2026-12-06)
+- Location: `src/shared/Animals/`
+- `AnimalBuild(data, place: CFrame, name: string, k: number, noStud: {[string]: boolean}) -> Model`: one studded Part per box welded to `B_<bone>` parts chained by Motor6Ds in `Joints`; `Root` (anchored, PrimaryPart) on the ground at `place`; attribute `BuildScale = k`.
+- `AnimalAnimator.new(model, clips, k, fps?)`, `:Play(name, loop, fade?) -> seconds`, `:Step(dt)`, `:Finished()`: writes Motor6D.Transform; client only, cosmetic. Clips: Idle, Walk, Attack, Hit, Win.
+- Data: `<Name>Data` and `<Name>Clips` are generated copies of `assets/Animals/<Name>/out/<Name>/`; rebuild them with the stud-voxel pipeline, never edit by hand.
 
 ### World tags v0
 - Provider: Agent 1   Consumers: any agent building world systems
@@ -32,7 +48,8 @@ _None yet._
 - Location: Studio place `Workspace.Map` ([[World Art and UI#6. Hub greybox v0 (built 2026-12-06)]])
 - Tags and attributes:
   - `RingPad` (8): attributes `RingId` ("Beginner" | "Standard" | "Advanced" | "Open"), `PadId` (1 | 2). Ring models carry `RingId`; `Canvas` has `FightFloor`; `FighterMark1/2` have `FighterSlot`; `Barrier` has `RingBarrier`; screen panel has `RingScreen`.
-  - `TrainingMachine` (10): models with `MachineKind` ("Treadmill" | "Weights") and `Tier` (1-5); child `UsePad` (attribute `UsePad`).
+  - `TrainingMachine` (15): models with `MachineKind` ("Treadmill" | "Weights" | "PullupBar"), `Tier` (1-5), `Rarity`, `DisplayName`; child `UsePad` (attribute `UsePad`). Treadmills also have a `Slats` folder (attributes `BeltCFrame`, `Length`, `Speed`) moved by `MachineAnimate.client` and a `Belt` part (attribute `Belt`). Streaming mode Atomic.
+  - `AnimalShowcase` (3): Animal Hall display models with attribute `Animal`, animated (Idle) by `AnimalAnimate.client`.
   - `CompanionZone` (1): invisible volume `AFKZone`.
   - `DailyWheel` (1), `LeaderboardBoard` (3, attribute `Board` = "MostCoins" | "MostWins" | "Rebirths", child `Panel` with `BoardPanel`), `RebirthAltar` (1), `ShopPrompt` (2, attribute `Shop`), `AnimalDisplay` (12, attribute `AnimalDisplaySlot`), `RampageZone` (1; `BossSpawn`, `RampageCountdown` attributes on children).
 - Notes: servers find world objects by tag, never by path. Prices and requirements are not on the map; scripts fill labels from config.

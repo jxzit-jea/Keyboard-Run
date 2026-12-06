@@ -77,3 +77,22 @@ Data checks only: Studio screenshots were black, nothing was looked at by eye. N
 | Braziers resting on something | downward raycast | first build FAIL (floating 11 studs), fixed with stands to the ground |
 | Grass only on bare ground | 5 raycasts per tuft must hit `Ground` | PASS by construction (220 placed, 422 tries) |
 | Place saved | `save_place` | PASS: Team Create version 21 |
+
+### 2026-12-06 Playable animals and detail pass v2 (Agent 1, #69), Studio place 122567182970660
+| Check | How | Result |
+| --- | --- | --- |
+| Rojo project builds | `rojo build default.project.json` | PASS |
+| Picker GUI renders | playtest, screenshot | PASS: three cards with 3D previews, stat bars, buttons |
+| Become an animal | click Become Wolf; fire `ChooseAnimal("Gorilla")` | PASS: character replaced, one character per player |
+| Remote validation | duplicate within 1 s, number argument, unknown species | PASS: ignored |
+| Clips play | read Motor6D.Transform over time | first FAIL (Humanoid Animator reset the poses), PASS after removing the Animator |
+| Camera follows the animal | `CameraSubject == Humanoid` | first FAIL, PASS after the client sets the subject |
+| Walk | hold W in the playtest | PASS: moves, Walk clip |
+| Respawn keeps the animal | Health = 0, wait RespawnTime | PASS: Gorilla again, owner = player |
+| Treadmill belts move | slat position over 0.3 s in play | PASS |
+| Showcase streamed in | play, find `WolfDisplay` | PASS |
+| Script errors | Studio output | PASS: none from our scripts |
+| Studio scripts equal repo files | length + checksum of 14 scripts | PASS |
+| Pull-up pack meshes | `ContentProvider:PreloadAsync` | FAIL: author-owned ids, upload needed |
+| Place saved | `save_place` | PASS: Team Create version 30 |
+Not tested: phone or gamepad input, two players at once, particle look in motion.

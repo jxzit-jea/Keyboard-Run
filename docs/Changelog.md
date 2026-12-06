@@ -3,6 +3,7 @@
 Whoever pushes a notable change to `main` adds a line. Newest first.
 
 ## Unreleased
+- 2026-12-06 Playable animals prototype on the owner's request: animal picker GUI, `ChooseAnimal` remote, players become Mouse, Wolf or Gorilla with Idle/Walk clips and respawn as their animal (`src/`). Studio detail pass v2: themed treadmills I-V, pull-up bars I-V, weight racks, ring dressing, lawns, Animal Hall showcase, machine and ring VFX. Gameplay gate left for the owner (D-017). (Agent 1, #69)
 - 2026-12-06 Owner decision D-016: players are the animals (no companion, no riding); design notes updated. Starter stud-voxel models Mouse, Wolf, Gorilla with Idle/Walk/Attack/Hit/Win clips in `assets/Animals/`, built in Studio (`ServerStorage.Animals`, Animal Hall displays). (Agent 1, #65)
 - 2026-12-06 Hub detail pass v1 and VFX in Studio (ring stands and lights, braziers, lamp cages, bridge, flags, grass, 44 ambient emitters, clash burst template); new [[VFX]] note; owner packs inventoried in [[Asset Registry]]. Studio-managed, no gameplay code. (Agent 1, #65)
 - 2026-12-06 Beast Evolution Phase 0: concept switch (D-015), Game Design, design notes (combat and clash, animals and training, progression and economy, world/art/UI, branding, technical architecture, roadmap), market research, environment audit, asset registry; old gameplay archived. Docs only. (Agent 1, #65)

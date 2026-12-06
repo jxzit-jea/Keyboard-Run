@@ -1,0 +1,45 @@
+--!strict
+-- Every RemoteEvent / RemoteFunction of the game, created by the server in ReplicatedStorage.Remotes.
+-- Contracts (arguments, validation, rate limits) are in docs/API Contracts.md. Add new remotes here only.
+local RunService = game:GetService("RunService")
+local ReplicatedStorage = game:GetService("ReplicatedStorage")
+
+local EVENTS = {
+	"ChooseAnimal", -- client -> server: (species: string). Server validates and turns the player into that animal.
+}
+
+local Remotes = {}
+
+local function folder(): Folder
+	if RunService:IsServer() then
+		-- lihfolk-ignore: findfirstchild-chain (type cast only; nil is checked below)
+		local f = ReplicatedStorage:FindFirstChild("Remotes") :: Folder?
+		if not f then
+			local nf = Instance.new("Folder")
+			nf.Name = "Remotes"
+			nf.Parent = ReplicatedStorage
+			f = nf
+		end
+		return f :: Folder
+	end
+	return ReplicatedStorage:WaitForChild("Remotes") :: Folder
+end
+
+function Remotes.event(name: string): RemoteEvent
+	assert(table.find(EVENTS, name), "unknown remote " .. name)
+	local f = folder()
+	if RunService:IsServer() then
+		-- lihfolk-ignore: findfirstchild-chain (type cast only; nil is checked below)
+		local e = f:FindFirstChild(name) :: RemoteEvent?
+		if not e then
+			local ne = Instance.new("RemoteEvent")
+			ne.Name = name
+			ne.Parent = f
+			e = ne
+		end
+		return e :: RemoteEvent
+	end
+	return f:WaitForChild(name) :: RemoteEvent
+end
+
+return Remotes

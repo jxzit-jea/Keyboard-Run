@@ -2,6 +2,21 @@
 
 Status: **proposed** (Agent 1, 2026-12-06). The owner sends final map, art and UI references; nothing here is final.
 
+## 8. Detail pass v2 (built 2026-12-06)
+Owner request (2026-12-06): fix the map, more detail and VFX, better treadmills, bars and fighting rings. Studio-managed (task #69). Rules from the `folk-treadmills` skill and the pull-up pack: original designs, rarity = richer silhouette and effects, effects at the head (y >= 9), nothing on the floor, models streamed Atomic.
+
+| Area | What changed |
+|---|---|
+| Speed gym | The five treadmills were rebuilt from parts as a tier ladder, each with an animal head arch from our roster: Mouse Run I (Common), Bunny Hop II (Uncommon), Fox Dash III (Rare), Wolf Sprint IV (Epic), Gorilla Charge V (Legendary). Each has a plinth with a glow line, a stepped rail with trim light, rollers with tier caps, handrails with grips, a sloped console with a "+SPEED" screen, a tier plate and a name/rarity label. Belt slats scroll toward the runner (`MachineAnimate.client`). VFX by rarity: twinkles (I), motes (II), back glow + light (III), flares (IV), flame aura + coins (V) |
+| Strength gym | New row of five pull-up bars (`PullupBar1-5`, tag `TrainingMachine`, `MachineKind` "PullupBar"): Log, Bamboo, Iron, Crystal, Golden, each with its own topper, rubber mat, glow lines, grips, use pad, label and rarity VFX. Weight racks got rubber mats, a frame bar, tier plates, glow strips and a dumbbell stand. The gym sign moved behind the gym so it no longer covers the labels |
+| Fighting rings | Each ring has a `DetailV2` model: tier-coloured canvas emblem with claw marks, glowing boundary inside the ropes, apron light band and stripe, blue/red/neutral corner pads with trim, steps up on the join side, an apron name plate, ember fountains on the post caps and a dormant `StartBurst` emitter (`EmitCount` 24) for fight starts |
+| Lawns | 70 flower patches, 18 benches along the avenues and 14 butterfly emitters, placed only on bare `Ground` with clear space (ray + box checks) |
+| Animal Hall | Mouse, Wolf and Gorilla showcase models on Pedestals 1, 7 and 9 (idle animation), name/tier labels, and a sparkling "?" on the 9 empty pedestals |
+| Fixes | One floating tree lowered onto its rock; the lost `ServerStorage.Animals` templates replaced by runtime builds |
+
+Checked by eye with Studio screenshots (they work again in this session): treadmills, rings, pull-up bars and the Animal Hall. Particle effects were not watched moving in Edit mode.
+
+Pack meshes: the Folk Pull-up Pack `.rbxm` was inserted and its kit, modules and the cosmetic animator/VFX scripts are installed (`ServerStorage.PullupKit`, `ReplicatedStorage.Pullup*`, `StarterPlayerScripts.PullupAnimator/PullupVFX`), but its meshes **do not load** (`PreloadAsync` Failure: the ids belong to the pack author). The client-side rep script `PullupPlayer` is parked in `ServerStorage.PackExtras_NotRunning` because training must be server-authoritative. Using the pack and treadmill meshes needs a 3D Importer upload of the GLBs by the owner.
 Related: [[Game Design]], [[Branding and Discovery]], [[Asset Registry]], [[Animals and Training]], [[Combat and Clash]].
 
 ## 1. Owner references received (2026-12-06)
