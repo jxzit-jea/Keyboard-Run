@@ -1,6 +1,6 @@
 # Roadmap
 
-Status: **proposed** (Agent 1, 2026-12-06). Each phase ends with documented, testable deliverables and owner review. Gameplay work (Phase 1+) starts only after "Environment approved by project owner: yes" in [[Project State]].
+Status: **proposed** (Agent 1, 2026-12-06). Each phase ends with documented, testable deliverables and owner review. Gameplay work (Phase 1+) starts only after the owner sets the environment approval in [[Project State]] to yes.
 
 | Phase | Goal | Deliverables | Exit test |
 |---|---|---|---|

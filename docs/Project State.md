@@ -28,7 +28,7 @@ Proposed order. The project owner confirms scope in [[Game Design]]. Phases in [
 
 ## Blockers
 - Agents 2 and 3 not verified on their computers yet: they follow [[Onboarding]] (pull main, run `Setup-KeyboardRun.cmd`).
-- Gameplay gate: owner must set "Environment approved by project owner: yes" before Phase 1 code.
+- Gameplay gate: closed until the owner changes the approval line in Status to yes (needed before Phase 1 code).
 - Open owner decisions: see [[Game Design#Open decisions (owner)]].
 
 ## Next
