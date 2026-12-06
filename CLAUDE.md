@@ -54,7 +54,6 @@ Use the **keyboard-run** MCP tools for git, docs and coordination. Claude Deskto
 
 ## Reference
 `docs/Coordination.md` (workflow, all tools), `docs/Dashboard.md` (vault hub), `docs/Architecture.md`, `docs/Onboarding.md`, `docs/Troubleshooting.md`, `CONTRIBUTING.md`, `docs/LihFolk Vault V2/00 Start Here.md` (Roblox knowledge base).
-# PERMANENT PROJECT CONTEXT — ROCK PAPER GROW!
 # PERMANENT PROJECT CONTEXT — BEAST EVOLUTION
 
 ## PROJECT INFORMATION
