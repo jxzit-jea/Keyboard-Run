@@ -3,30 +3,36 @@
 Shared note: any agent updates it after meaningful changes (keep edits to your own lines). Shown on the [[Dashboard]].
 
 ## Status
-- Phase: **M0 - collaboration infrastructure (single branch `main`, equal general-purpose agents, MCP server)**
+- Game: **Beast Evolution!** (provisional name): real-time multiplayer animal fighting, training and rebirth ([[Game Design]], [[Decisions]] D-015). Keyboard Run and Rock Paper Scissors concepts archived ([[Archive/Keyboard Run Gameplay]]).
+- Phase: **Phase 0 - pre-production** (audit, research, design proposals; [[Roadmap]])
 - Environment approved by project owner: **no** (gameplay work is blocked until this says yes)
 - Branch: `main` only (develop and feature branches retired 2026-12-05, history kept as `archive/*` tags; [[Decisions]] D-014).
-- Last updated: 2026-12-05 by Agent 1
+- Last updated: 2026-12-06 by Agent 1
 
 ## Milestones
-Proposed order. The project owner confirms scope in [[Game Design]].
+Proposed order. The project owner confirms scope in [[Game Design]]. Phases in [[Roadmap]].
 - [x] M0 Repository, vault, agent workflow, Rojo config
 - [x] M0b Collaboration v2 merged (#6)
 - [x] M0c Single-branch consolidation: everything on `main`, LihFolk Vault V2 added (2026-12-05)
 - [ ] M0d Verified on all three computers (friends run Setup-KeyboardRun.cmd)
 - [ ] M0 approved by project owner
-- [ ] M1 Core loop prototype (server + client)
-- [ ] M2 Keyboard world and stage generation
-- [ ] M3 Monsters
-- [ ] M4 UI, training, audio, animation pass
-- [ ] M5 Integration playtest in the shared integration place
-- [ ] M6 First release published to Roblox (owner)
+- [x] P0a Phase 0 pre-production docs drafted (2026-12-06, #65)
+- [ ] P0b Owner review of Phase 0 proposals and visual references
+- [ ] P1 Combat prototype (one ring, 3 animals, clash resolver)
+- [ ] P2 Animals and training
+- [ ] P3 Competition and economy
+- [ ] P4 Collection and rebirth
+- [ ] P5 Events and world
+- [ ] P6 Premium cosmetics and polish
+- [ ] P7 Release preparation and first publish (owner)
 
 ## Blockers
 - Agents 2 and 3 not verified on their computers yet: they follow [[Onboarding]] (pull main, run `Setup-KeyboardRun.cmd`).
+- Gameplay gate: owner must set "Environment approved by project owner: yes" before Phase 1 code.
+- Open owner decisions: see [[Game Design#Open decisions (owner)]].
 
 ## Next
-- Owner reviews and approves the environment.
-- Owner invites collaborators; any agent creates the first gameplay tasks after approval.
+- Owner reviews the Phase 0 notes and sends visual references (animals, studs, map, machines, rings, UI).
+- Owner approves the environment; then any agent creates Phase 1 tasks from [[Roadmap]].
 
 Related: [[Active Tasks]], [[Decisions]], [[Changelog]].

@@ -68,4 +68,7 @@ Decided by the project owner. Supersedes the branch rules of D-007, D-010, D-011
 - Guards: pre-push hook allows only fast-forward pushes to `main` and tags; `push-guard` reports forced pushes to `main` and pushes to any other branch. Creating another branch needs the owner's written authorization.
 - The owner keeps administration (settings, invites, rules) and Roblox production publishing.
 
+## D-015 New concept: Beast Evolution (2026-12-06)
+Decided by the project owner (brief given to Agent 1 on 2026-12-06). The game is now **Beast Evolution!** (provisional name): real-time multiplayer animal fighting in rings with one attack button, a server-authoritative clash rule (simultaneous valid hits cancel), four per-animal stats (Speed, Force, Health, Companionship) raised by treadmill, weights and an AFK companionship zone, server-funded fight rewards, rank, skins, rebirth after a qualifying win with every required animal, a daily wheel, a 15-minute Rampage event and global leaderboards. Keyboard Run gameplay and the short-lived Rock Paper Scissors concept ("Rock Paper Grow!") are abandoned and archived in [[Archive/Keyboard Run Gameplay]]. Repository, tools, workflow and vault stay as they are. All details in [[Game Design]] are proposals until the owner approves them; the gameplay gate in [[Project State]] still applies.
+
 Related: [[Architecture]], [[Project State]], [[Coordination]].

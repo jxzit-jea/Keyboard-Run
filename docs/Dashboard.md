@@ -1,5 +1,7 @@
 # Keyboard Run - Dashboard
 
+Current game: **Beast Evolution!** (provisional name, [[Decisions]] D-015). The repository and tools keep the Keyboard Run name.
+
 Central hub of the shared vault. Sections below are embedded from their source notes; edit the source note. **Live** state (tasks, reservations, messages, sessions) is on GitHub: ask your agent for `get_project_context`, or open the links.
 
 ## Status
@@ -31,6 +33,8 @@ All three are equal, general-purpose development agents working on the single br
 ## All documents
 - [[Project State]] - status, milestones, blockers
 - [[Game Design]] - what we are building
+- Beast Evolution design: [[Combat and Clash]] · [[Animals and Training]] · [[Progression and Economy]] · [[World Art and UI]] · [[Branding and Discovery]] · [[Technical Architecture]] · [[Roadmap]] · [[Asset Registry]]
+- Research: [[Market Research]] · [[Environment and Capabilities]] · archive: [[Archive/Keyboard Run Gameplay]]
 - [[Architecture]] - code layout, Rojo, runtime rules, places
 - [[API Contracts]] - shared interfaces
 - [[Coordination]] - tasks, reservations, messages, sessions, all MCP tools

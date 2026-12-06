@@ -3,6 +3,7 @@
 Whoever pushes a notable change to `main` adds a line. Newest first.
 
 ## Unreleased
+- 2026-12-06 Beast Evolution Phase 0: concept switch (D-015), Game Design, design notes (combat and clash, animals and training, progression and economy, world/art/UI, branding, technical architecture, roadmap), market research, environment audit, asset registry; old gameplay archived. Docs only. (Agent 1, #65)
 - 2026-12-05 Single-branch architecture: develop, a1/* and test branches consolidated into `main` and archived as `archive/*` tags; MCP tools work on main only (`push_to_main`, `switch_to_main`, merge-based `pull_latest_changes`, commits of any size); pre-push hook and push-guard enforce main-only; `Setup-KeyboardRun.cmd` installs or updates any computer; LihFolk Vault V2 added to the vault. (Agent 1, D-014)
 - 2026-12-05 Integration safety on the free plan: pre-push hook (voluntary), push-guard workflow (enforced detection), Setup installs Git for Windows, Test-Environment flags a stale develop. (Agent 1, #50)
 - 2026-12-05 Collaboration v2: general-purpose agents, Keyboard Run MCP server, GitHub-based tasks, reservations, messages and sessions, Claude Desktop installer. (Agent 1, #6)
