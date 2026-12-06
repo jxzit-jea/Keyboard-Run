@@ -62,3 +62,4 @@ At report creation, only intended Codex code/docs plus unrelated Untitled 1.md w
 - Final UI test passed: Mouse Speed 10.0 and +1.0 gain after an actual treadmill tick; stop progress reset to 0.
 - Final Studio save succeeded as Team Create version 35; not published. Playtest stopped.
 - Conflict check found no current or predicted conflicts; fetched main remained current. Commit preview contained exactly 18 intended files and excluded Untitled 1.md.
+- Source and tests committed as 4c57764 and successfully pushed to origin/main through the authorized CLI. Only unrelated Untitled 1.md remained untracked after that push. This documentation addendum records the observed outcome; task #72 is handed off for review.
