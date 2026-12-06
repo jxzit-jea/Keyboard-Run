@@ -1,5 +1,5 @@
 --!strict
--- Animal picker: a HUD button and a panel with one card per roster animal (3D preview, tier, base stats).
+-- Animal picker: 3D preview, tier, live session stats and gains above the species baseline.
 -- "Become" sends ChooseAnimal(species); the server validates and builds the animal character (AnimalService).
 -- Opens by itself on join until the player has picked an animal. Works with mouse, touch and gamepad.
 local Players = game:GetService("Players")
@@ -14,6 +14,7 @@ local Shared = ReplicatedStorage:WaitForChild("Shared")
 local Animals = require(Shared:WaitForChild("Config"):WaitForChild("Animals"))
 local Remotes = require(Shared:WaitForChild("Net"):WaitForChild("Remotes"))
 local AnimalFolder = Shared:WaitForChild("Animals")
+local StatsView = require(Shared:WaitForChild("UI"):WaitForChild("AnimalStatsView"))
 local build = require(AnimalFolder:WaitForChild("AnimalBuild"))
 
 local chooseEvent = Remotes.event("ChooseAnimal")
@@ -29,7 +30,6 @@ local STAT_COLORS = {
 	Companionship = Color3.fromRGB(255, 150, 220),
 }
 local STAT_ORDER = { "Speed", "Force", "Health", "Companionship" }
-local STAT_MAX = 10
 
 local function corner(parent: Instance, r: number)
 	local c = Instance.new("UICorner")
@@ -70,6 +70,7 @@ end
 local gui = Instance.new("ScreenGui")
 gui.Name = "AnimalPicker"
 gui.ResetOnSpawn = false
+gui.ScreenInsets = Enum.ScreenInsets.CoreUISafeInsets
 gui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 gui.Parent = player:WaitForChild("PlayerGui")
 
@@ -189,22 +190,32 @@ for _, id in ids do
 	blurb.TextColor3 = Color3.fromRGB(210, 215, 235)
 	blurb.TextXAlignment = Enum.TextXAlignment.Left
 
+	local statRows: {[string]: {bonus: TextLabel, value: TextLabel}} = {}
 	for i, stat in STAT_ORDER do
 		local y = 0.62 + (i - 1) * 0.055
 		local name = label(frame, stat, UDim2.fromScale(0.4, 0.045), UDim2.fromScale(0.05, y))
 		name.TextXAlignment = Enum.TextXAlignment.Left
-		local bar = Instance.new("Frame")
-		bar.BackgroundColor3 = Color3.fromRGB(20, 22, 34)
-		bar.Position = UDim2.fromScale(0.47, y + 0.008)
-		bar.Size = UDim2.fromScale(0.48, 0.03)
-		bar.Parent = frame
-		corner(bar, 6)
-		local fill = Instance.new("Frame")
-		fill.BackgroundColor3 = STAT_COLORS[stat]
-		fill.Size = UDim2.fromScale(math.clamp((def.Stats :: any)[stat] / STAT_MAX, 0.05, 1), 1)
-		fill.Parent = bar
-		corner(fill, 6)
+		local bonus = label(frame, "", UDim2.fromScale(0.27, 0.04), UDim2.fromScale(0.47, y + 0.003))
+		bonus.Name = stat .. "Gain"
+		bonus.TextColor3 = Color3.fromRGB(155, 215, 179)
+		local value = label(frame, "", UDim2.fromScale(0.2, 0.045), UDim2.fromScale(0.75, y))
+		value.Name = stat .. "Value"
+		value.TextXAlignment = Enum.TextXAlignment.Right
+		value.TextColor3 = STAT_COLORS[stat]
+		statRows[stat] = {bonus=bonus, value=value}
 	end
+	local disconnectStats = StatsView.bind(player, id, function(values)
+		local trained = false
+		for stat, widgets in statRows do
+			local value = values[stat]
+			widgets.value.Text = string.format("%.1f", value)
+			local gain = value - (def.Stats :: any)[stat]
+			widgets.bonus.Text = if gain > 0 then string.format("+%.1f", gain) else "BASE"
+			if value > (def.Stats :: any)[stat] then trained = true end
+		end
+		blurb.Text = if trained then "Session stats • reset when you leave" else def.Blurb
+	end)
+	gui.Destroying:Connect(disconnectStats)
 
 	local button = Instance.new("TextButton")
 	button.Name = "Become"
@@ -241,6 +252,7 @@ end
 
 local function setOpen(open: boolean)
 	panel.Visible = open
+	player.PlayerGui:SetAttribute("AnimalPickerOpen", open)
 	if open then
 		refreshCurrent()
 		-- narrow phone screens: shrink the whole panel instead of squashing the cards

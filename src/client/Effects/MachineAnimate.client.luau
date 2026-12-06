@@ -7,7 +7,7 @@ local RunService = game:GetService("RunService")
 
 local RANGE = 220 -- studs from the camera
 
-type Belt = { slats: { BasePart }, cf: CFrame, length: number, speed: number }
+type Belt = { slats: { BasePart }, cf: CFrame, length: number, speed: number, offset: number }
 local belts: { [Instance]: Belt } = {}
 
 local function add(machine: Instance)
@@ -25,7 +25,7 @@ local function add(machine: Instance)
 			table.insert(slats, s)
 		end
 	end
-	belts[machine] = { slats = slats, cf = cf, length = length, speed = speed }
+	belts[machine] = { slats = slats, cf = cf, length = length, speed = speed, offset = 0 }
 end
 
 CollectionService:GetInstanceAddedSignal("TrainingMachine"):Connect(add)
@@ -36,20 +36,21 @@ for _, m in CollectionService:GetTagged("TrainingMachine") do
 	add(m)
 end
 
-RunService.RenderStepped:Connect(function()
+RunService.RenderStepped:Connect(function(dt)
 	local cam = workspace.CurrentCamera
 	if not cam then
 		return
 	end
 	local camPos = cam.CFrame.Position
-	local t = os.clock()
-	for _, b in belts do
+	for machine, b in belts do
 		if (b.cf.Position - camPos).Magnitude > RANGE then
 			continue
 		end
 		local n = #b.slats
+		if n == 0 then continue end
 		local gap = b.length / n
-		local shift = (t * b.speed) % b.length
+		b.offset = (b.offset + dt * b.speed * (if machine:GetAttribute("OccupantUserId") then 1 else 0.12)) % b.length
+		local shift = b.offset
 		for i, s in b.slats do
 			-- moves toward -Z (the runner); wraps from the front roller back to the head end
 			local z = b.length / 2 - ((i - 0.5) * gap + shift) % b.length

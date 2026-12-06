@@ -11,6 +11,8 @@ local Shared = ReplicatedStorage:WaitForChild("Shared")
 local AnimalFolder = Shared:WaitForChild("Animals")
 local Animals = require(Shared:WaitForChild("Config"):WaitForChild("Animals"))
 local AnimalAnimator = require(AnimalFolder:WaitForChild("AnimalAnimator"))
+local TrainingAnimations = require(AnimalFolder:WaitForChild("TrainingAnimations"))
+local TrainingProps = require(AnimalFolder:WaitForChild("TrainingProps"))
 
 local MAX_DISTANCE = 250 -- studs; animals further from the camera keep their last pose
 local clipsCache: { [string]: any } = {}
@@ -42,6 +44,9 @@ local function track(character: Model)
 	end
 	local k = character:GetAttribute("BuildScale")
 	local anim = AnimalAnimator.new(character, clipsFor(id), if typeof(k) == "number" then k else Animals[id].Scale)
+	TrainingAnimations.install(anim, if typeof(k) == "number" then k else Animals[id].Scale)
+	TrainingProps.update(character)
+	character:GetAttributeChangedSignal("TrainingKind"):Connect(function() TrainingProps.update(character) end)
 	anim:Play("Idle", true, 0)
 	active[character] = { anim = anim, hum = hum, root = root, walk = Animals[id].WalkSpeed }
 	character.AncestryChanged:Connect(function(_, parent)
@@ -85,7 +90,7 @@ for _, p in Players:GetPlayers() do
 	watch(p)
 end
 
-RunService.RenderStepped:Connect(function(dt)
+RunService.PreSimulation:Connect(function(dt)
 	local cam = workspace.CurrentCamera
 	local camPos = if cam then cam.CFrame.Position else Vector3.zero
 	for character, st in active do
@@ -99,6 +104,12 @@ RunService.RenderStepped:Connect(function(dt)
 		elseif st.hum.Health <= 0 then
 			st.anim:Play("Hit", false, 0.1)
 			st.anim.Speed = 1
+		elseif character:GetAttribute("TrainingKind") == "Treadmill" then
+			st.anim:Play("Walk", true, 0.2)
+			st.anim.Speed = 1.35
+		elseif character:GetAttribute("TrainingKind") and (character:GetAttribute("TrainingKind") ~= "Companionship" or ground < 1) then
+			st.anim:Play("Train" .. tostring(character:GetAttribute("TrainingKind")), true, 0.2)
+			st.anim.Speed = 1
 		elseif ground > 1 then
 			st.anim:Play("Walk", true, 0.15)
 			st.anim.Speed = math.clamp(ground / st.walk, 0.6, 1.8)
@@ -107,5 +118,6 @@ RunService.RenderStepped:Connect(function(dt)
 			st.anim.Speed = 1
 		end
 		st.anim:Step(dt)
+		TrainingAnimations.alignGrip(st.anim, character)
 	end
 end)

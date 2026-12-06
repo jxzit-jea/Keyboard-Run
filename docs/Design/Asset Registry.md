@@ -5,6 +5,7 @@ Every asset the project uses or may use: source, license, state. Any agent adds 
 Related: [[World Art and UI]], [[Environment and Capabilities]].
 
 ## Inventory 2026-12-06 (Agent 1)
+Historical pre-production snapshot. The empty-source findings below predate the later Animal models and Studio detail passes recorded further down this page; they are not the current inventory.
 Scope searched: the repository (`assets/`, `src/`), the Studio place connected on Agent 1's computer (read-only). Personal folders outside the project were not scanned.
 
 | Asset | Location | Format | Origin / license | Purpose | Quality | Rig / anim | Status |

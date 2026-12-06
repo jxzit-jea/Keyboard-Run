@@ -5,6 +5,7 @@ local RunService = game:GetService("RunService")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
 local EVENTS = {
+	"StopTraining", -- client -> server: no payload; can only end the sender's session.
 	"ChooseAnimal", -- client -> server: (species: string). Server validates and turns the player into that animal.
 }
 

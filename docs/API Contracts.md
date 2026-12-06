@@ -54,6 +54,15 @@ All remotes are declared in `src/shared/Net/Remotes.luau` and created by the ser
   - `DailyWheel` (1), `LeaderboardBoard` (3, attribute `Board` = "MostCoins" | "MostWins" | "Rebirths", child `Panel` with `BoardPanel`), `RebirthAltar` (1), `ShopPrompt` (2, attribute `Shop`), `AnimalDisplay` (12, attribute `AnimalDisplaySlot`), `RampageZone` (1; `BossSpawn`, `RampageCountdown` attributes on children).
 - Notes: servers find world objects by tag, never by path. Prices and requirements are not on the map; scripts fill labels from config.
 
+### Training prototype v1 (2026-12-06)
+- Implemented on the owner's gym request; behavior and validation: [[Training Gym Prototype]].
+- Server module `Server.Core.TrainingService`: `Init()`, `Start(player, machine) -> (boolean, reason)`, `Stop(player)`.
+- Start uses server-created `UsePad.TrainPrompt.Triggered`; validates registered station, alive animal, distance, occupancy and cooldown. Grove entry/exit uses server volume checks.
+- `StopTraining`: client to server RemoteEvent, no payload; only stops the sender's session. No client progression values accepted.
+- Player attributes: `TrainingKind`, `TrainingStation`, `TrainingProgress`, `TrainingReps`, `TrainingMessage`. Character: `TrainingKind`, `TrainingStarted`, `TrainingGrip`. Machine: `OccupantUserId`.
+- Stats: `Player.TrainingStats.<Species>` attributes Speed, Force, Health, Companionship. Session-only; persistence and movement/combat integration remain pending.
+- Cosmetics use `Shared.Animals.TrainingAnimations.install(animator, scale)`, `alignGrip(animator, character)` and `TrainingProps.update(character)` through the existing animal animator.
+
 ## Asset IDs
 _None yet._
 
