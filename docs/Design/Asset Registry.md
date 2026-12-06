@@ -39,6 +39,15 @@ Items built in Studio from them:
 | Ambient zone effects (44 emitters) | `Workspace.Map.FX` | Agent 1, pull-up pack VFX images | needs work (not checked by eye) |
 | Detail pass v1 (stands, ring light gantries, braziers, lamp cages, bridge, flags, 220 grass tufts) | `Workspace.Map.Detail` | Agent 1, original parts | needs work (placeholder art) |
 
+## Animal models
+| Name | Location | Format | Origin / license | Animal | Size | Rig / clips | Status |
+|---|---|---|---|---|---|---|---|
+| Mouse starter | `assets/Animals/Mouse/` (source, sheet, gif, Data/Clips Luau, .blend); Studio `ServerStorage.Animals.Mouse` + AnimalHall Pedestal1 | stud-voxel box rig: one studded Part per box | Original, Agent 1, made with the `lihfolk-stud-voxel` skill (output is ours) | Mouse, tier 1 | 77 boxes, ~3.3 studs | 14 bones, Motor6Ds; Idle, Walk, Attack, Hit, Win | needs work (starter, owner review) |
+| Wolf starter | `assets/Animals/Wolf/`; Studio `ServerStorage.Animals.Wolf` + Pedestal7 | same | same | Wolf, tier 4 | 85 boxes, ~8.6 studs | 13 bones; same clips | needs work (starter, owner review) |
+| Gorilla starter | `assets/Animals/Gorilla/`; Studio `ServerStorage.Animals.Gorilla` + Pedestal9 | same | same | Gorilla, tier 5 | 68 boxes, ~11.2 studs | 10 bones; same clips | needs work (starter, owner review) |
+
+Details: [[Animals and Training#7. Starter models (built 2026-12-06)]].
+
 ## Not yet checked
 - Agents 2 and 3 computers and any Studio places they have.
 - The LihFolk Asset Pack (if installed: `lihfolk:assets`); check its license per item before use.

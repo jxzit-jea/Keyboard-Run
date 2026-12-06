@@ -1,20 +1,26 @@
 # Animals and Training
 
-Status: **proposed** (Agent 1, 2026-12-06). Roster, numbers and the avatar relationship need owner approval.
+Status: **proposed** (Agent 1, 2026-12-06). Roster and numbers need owner approval. Player = animal is decided (D-016).
 
 Related: [[Game Design]], [[Combat and Clash]], [[Progression and Economy]], [[Asset Registry]], [[World Art and UI]].
 
 ## 1. Player and animal relationship
-| Option | Outside combat | In a ring | Pros | Cons |
-|---|---|---|---|---|
-| **A. Avatar + companion** (owner's preliminary) | Avatar walks, animal follows | Character swapped to the animal rig | Avatar identity kept; matches brief | Two models per player; follower replication; camera transition |
-| B. Ride the animal | Avatar rides animal | Animal fights, rider cosmetic | Shows both; vehicle-like control | Mounting rigs per species; huge animals + rider camera |
-| C. You are the animal | Always the animal | Same | Simplest; size progression always visible | Loses avatar identity |
+## 1. Player and animal relationship
+**Decided 2026-12-06 by the owner: the player IS the animal ([[Decisions]] D-016).** No avatar, no companion follower, no riding.
 
-**Recommendation for the prototype:** A, built so the in-ring swap is the same code path that C would use everywhere. If playtests show the follower adds little, switching to C is cheap.
-- Follower: one server-created model per player, `AlignPosition` / `AlignOrientation`, network owner = that player, path smoothing on the client. Distance-based detail (far followers: no animation).
-- In ring: `player.Character` replaced by a cloned animal rig with a Humanoid (owner keeps physics, so movement stays responsive). Camera zoom set from animal size. After the fight, restore the avatar at the ring exit.
-- Training: Option A plays the animal's training animation at the machine while the avatar stands at the control panel.
+| Option | Outside combat | In a ring | Status |
+|---|---|---|---|
+| A. Avatar + companion | Avatar walks, animal follows | Character swapped to the animal rig | rejected |
+| B. Ride the animal | Avatar rides animal | Animal fights, rider cosmetic | rejected |
+| **C. You are the animal** | Always the animal | Same | **chosen** |
+
+Implementation notes (proposal, Phase 1+):
+- `player.Character` is the equipped animal's rig from the moment the player spawns. Switching animals respawns the character as the new species (server-side, only outside fights).
+- The player owns the character's physics, so movement stays responsive; the server checks speed against the species stat cap (anti-exploit baseline).
+- Camera distance = base + k x animal height; small animals get a subtle outline so they stay visible next to giants.
+- Training: the animal itself uses the machine (runs on the belt, lifts or pushes at the weights). Animations per species and machine kind.
+- Identity: name tag above the animal; avatar items do not apply. Personalisation comes from skins, accessories and auras on the animal.
+- Hub scale: doors, paths, machine pads and ring entries sized for the largest animal in that area ([[World Art and UI#Size and camera]]).
 
 ## 2. Statistics
 | Stat | Raises | Combat effect (via snapshot) | Cap |
@@ -59,7 +65,7 @@ Chosen for silhouette contrast, recognizability and one clear attack identity ea
 | Player-owned animal record | profile `Animals[speciesId]` | server only | `{Speed, Force, Health, Companionship, TrainingXP, Wins, EquippedSkin}` |
 | Permanent unlocks | profile `OwnedSkins`, `Entitlements` | server only | set of ids |
 | Rebirth cycle record | profile `Cycle` | server only | `{RosterVersion, WinsBySpecies}` |
-Species definitions are frozen tables; player records are deep-copied from templates on creation so no two players share a table. Full schema: [[Technical Architecture#Data schema]].
+Species definitions are frozen tables; player records are deep-copied from templates on creation so no two players share a table. Full schema: [[Technical Architecture#4. Data schema (v1 proposal)]].
 
 ## 5. Training
 All gains are server ticks. The client sends only "start/stop using machine M"; the server checks position, machine ownership, equipped animal, then grants on its own timer.
@@ -84,4 +90,19 @@ All gains are server ticks. The client sends only "start/stop using machine M"; 
 Base gain, tick length, machine multipliers, species multipliers, stat caps, diminishing scale, costs, unlock conditions, companionship rate, session and daily caps.
 
 ## 6. Animal page (UI)
-Name, species, tier, rarity, 3D viewport preview (rotate, zoom), equipped skin, animated bars for the four stats with cap marker, training progress, legitimate wins, rebirth checkmark for this cycle, skins owned / locked with prices, accessory and aura slots, unlock requirements. Detail: [[World Art and UI#UI]].
+Name, species, tier, rarity, 3D viewport preview (rotate, zoom), equipped skin, animated bars for the four stats with cap marker, training progress, legitimate wins, rebirth checkmark for this cycle, skins owned / locked with prices, accessory and aura slots, unlock requirements. Detail: [[World Art and UI#4. UI]].
+
+
+## 7. Starter models (built 2026-12-06)
+Agent 1, on the owner's request. The three Phase 1 prototype animals, made with the `lihfolk-stud-voxel` box rig in headless Blender (stud texture on every box, chunky stepped boxes, big expressive eyes), then built in Studio from the exported data. **Status: starter art for review, not final** (the owner's references decide the final look).
+
+| Animal | Source | Bones | Boxes | Clips (30 fps) | Height in Studio | Display |
+|---|---|---|---|---|---|---|
+| Mouse (tier 1) | `assets/Animals/Mouse/mouse.py` | 14 (body, head, jaw, 2 ears, 4 legs, 4 tail) | 77 | Idle 90, Walk 14, Attack 30 (bite), Hit 20, Win 60 (hops) | ~3.3 studs (scale 1.0) | `AnimalHall` Pedestal1 |
+| Wolf (tier 4) | `assets/Animals/Wolf/wolf.py` | 13 (body, head, jaw, 2 ears, 4 legs, 3 tail) | 85 | Idle 90, Walk 18 (trot), Attack 32 (pounce + snap), Hit 20, Win 60 (howl) | ~8.6 studs (scale 2.6) | Pedestal7 |
+| Gorilla (tier 5) | `assets/Animals/Gorilla/gorilla.py` | 10 (body, head, jaw, 2 x arm + forearm, 2 legs) | 68 | Idle 100, Walk 24 (knuckle walk), Attack 34 (two-fist ground slam), Hit 20, Win 60 (chest beat) | ~11.2 studs (scale 3.4) | Pedestal9 |
+
+- **Files per animal** (`assets/Animals/<Name>/out/<Name>/`): `sheet.png` (4 views + 2 action poses), `loop.gif` (walk), `<Name>Data.luau` (bones + boxes, in studs at scale 1), `<Name>Clips.luau` (keyframes per clip), `<Name>.blend`. Rebuild: `blender -b --factory-startup --python <skill>/scripts/studlib.py -- <name>.py all <out dir>`, then `py <skill>/scripts/post.py <out dir>` (render frames are git-ignored).
+- **In Studio:** templates in `ServerStorage.Animals` (Studio-managed), one Part per box with studs, invisible bone parts chained by Motor6Ds in a `Joints` folder (same structure the skill's `ModelBuild`/`ModelAnimator` use, so the clips can play on them). Scale: Mouse 3.5 studs x roster scale, set at build time (attribute `BuildScale`).
+- **Attack clips follow** [[Combat and Clash#3. Attack lifecycle (server state machine per fighter)]]: windup, strike, recovery are separate phases inside each clip, so the server timings can be matched later.
+- **Not done yet:** Humanoid/HumanoidRootPart and collision boxes for playable characters (Phase 1, after the gameplay gate), clip playback in Studio, skins, the rest of the roster. Not checked by eye in Studio (black screenshots); the Blender sheets were reviewed.

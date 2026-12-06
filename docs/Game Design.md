@@ -26,7 +26,7 @@ Obtain animal → train (treadmill, weights, companionship) → fight in a ring 
 | Rings, fight lifecycle, reward tiers | approved concept, proposed details | [[Combat and Clash#7. Fight lifecycle (ArenaService)]], [[Progression and Economy#2. Fight rewards]] |
 | Animals, 4 stats, animal page | approved concept | [[Animals and Training]] |
 | Roster and unlock order | proposal | [[Animals and Training#3. Roster (preliminary, not approved)]] |
-| Player-avatar relationship | open (Option A proposed) | [[Animals and Training#1. Player and animal relationship]] |
+| Player-avatar relationship | **decided: the player is the animal** ([[Decisions]] D-016) | [[Animals and Training#1. Player and animal relationship]] |
 | Treadmill, weights, AFK companionship | approved concept | [[Animals and Training#5. Training]] |
 | Coins, rank, anti-farming | approved concept, proposed rules | [[Progression and Economy]] |
 | Rebirth (per-species wins, chosen skin) | approved concept; reset rules open | [[Progression and Economy#5. Rebirth]] |
@@ -46,7 +46,7 @@ The server decides: animal ownership, training gains, companionship, combat elig
 Rock Paper Scissors; player-funded wagering or Robux betting; coin trading; paid random crates (unless a compliance review and owner approval happen); paid extra spins; offline progression; separate pets (later extension, must not duplicate the combat animal).
 
 ## Open decisions (owner)
-Final name · roster and unlock conditions · avatar/animal presentation · attack timings and balance · companionship benefits · training curves · rank requirements · reward limits · rebirth reset option (A/B/C) · rebirth skin roster and fallback reward · Rampage format · wheel reward table · premium prices · final map, art and UI style · optional pets.
+Final name · roster and unlock conditions · attack timings and balance · companionship benefits · training curves · rank requirements · reward limits · rebirth reset option (A/B/C) · rebirth skin roster and fallback reward · Rampage format · wheel reward table · premium prices · final map, art and UI style · optional pets.
 
 Research: [[Market Research]]. Tools: [[Environment and Capabilities]]. Assets: [[Asset Registry]].
 

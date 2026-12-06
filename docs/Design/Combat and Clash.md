@@ -75,7 +75,7 @@ Spark burst and ring shockwave at the midpoint, a sharp "clang", a 2-frame camer
 - Rate limit the Attack remote (token bucket, e.g. 6/s) and drop excess silently.
 
 ## 6. Damage and fairness
-Stats come from the **snapshot** taken at fight start ([[Animals and Training#Statistics]]).
+Stats come from the **snapshot** taken at fight start ([[Animals and Training#2. Statistics]]).
 
 Proposal:
 ```
@@ -99,8 +99,8 @@ Bonus(x)= Cap * (1 - exp(-x / Scale))     -- diminishing, capped
 | 6 | `Countdown` | 3 s, attacks disabled |
 | 7 | `Fighting` | Lifecycle + clash resolver; round timer (e.g. 90 s) |
 | 8 | `Result` | KO, timeout (higher remaining HP %; equal = draw), forfeit (leave ring / disconnect) |
-| 9 | `Reward` | One idempotent transaction keyed by `fightId` ([[Progression and Economy#Fight rewards]]) |
-| 10 | `Cleanup` | Restore avatars, clear state, ring back to `Idle` |
+| 9 | `Reward` | One idempotent transaction keyed by `fightId` ([[Progression and Economy#2. Fight rewards]]) |
+| 10 | `Cleanup` | Return both animals to the ring exit at full health, clear state, ring back to `Idle` (players are the animals, D-016) |
 
 Edge cases:
 - **Disconnect / leave ring / reset character:** forfeit. Winner gets the reward only if the fight passed minimum legitimacy (e.g. ≥ 10 s and both attacked); otherwise cancelled, no reward, no rebirth credit.

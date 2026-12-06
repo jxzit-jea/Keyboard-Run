@@ -20,7 +20,7 @@ src/shared/
 src/server/
   Core/     Bootstrap, PlayerLifecycle
   Data/     ProfileStore (session lock, schema, migrations), Purchases (ProcessReceipt)
-  Animals/  AnimalService (ownership, equip, follower, rig swap)
+  Animals/  AnimalService (ownership, equip, animal character spawn: the player is the animal, D-016)
   Combat/   CombatService (attack state machine), HitQuery, ClashResolver
   Arena/    ArenaService (ring state machine), RewardService, AntiFarm
   Training/ TrainingService (machines + companionship zone)

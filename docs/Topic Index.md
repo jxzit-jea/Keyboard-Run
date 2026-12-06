@@ -7,7 +7,8 @@ Where each project topic lives. The project rules list these topics; most are se
 | Game design | [[Game Design]] | proposal, owner review |
 | Market research | [[Market Research]] | done 2026-12-06 |
 | Art direction | [[World Art and UI#2. Art direction (preliminary)]] | waiting for owner references |
-| Animal registry and roster | [[Animals and Training#3. Roster (preliminary, not approved)]] | proposal |
+| Animal registry and roster | [[Animals and Training#3. Roster (preliminary, not approved)]], models: [[Animals and Training#7. Starter models (built 2026-12-06)]] | roster proposal; 3 starter models built |
+| Player = animal | [[Animals and Training#1. Player and animal relationship]], [[Decisions]] D-016 | decided |
 | Statistics | [[Animals and Training#2. Statistics]] | proposal |
 | Training | [[Animals and Training#5. Training]] | approved concept |
 | Companionship | [[Animals and Training#5. Training]] (AFK zone) | benefits open |

@@ -1,0 +1,4 @@
+# Blender render frames and backups are rebuilt by studlib.py; keep only sheet.png, loop.gif, Data/Clips, .blend
+*/out/*/render/
+*.blend1
+__pycache__/

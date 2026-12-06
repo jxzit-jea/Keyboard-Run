@@ -45,7 +45,7 @@ Pipeline (per [[LihFolk Vault V2/00 Start Here|LihFolk]] Blender notes): concept
 - Animal scale 1x-5x. Ring floor sized for the largest animal in that ring's bracket.
 - Camera distance = base + k × animal height; FOV unchanged.
 - Small animals get a subtle outline / name tag so they stay visible next to giants.
-- Doors and paths ≥ the largest animal's width in hub areas; giants use their follower only in the hub (Option A), so the avatar stays the navigation size.
+- Doors and paths ≥ the largest animal's width in hub areas: players walk the hub as their animal (D-016), so giants (~12 studs tall, ~10 wide at scale 3.4) must fit everywhere they are allowed.
 
 ## 4. UI
 House style decision pending: either the LihFolk UI kit (`lihfolk:lihfolk-ui`) or a custom kit from the owner's UI references. No emojis as icons.
@@ -55,7 +55,7 @@ Screens: HUD (coins, rank, equipped animal button, Rampage countdown), Animal co
 Mobile: attack button bottom right ≥ 120 px, thumbstick left, nothing important in the top-left Roblox menu area. Controller: every menu reachable with `GuiService.SelectedObject`.
 
 ## 5. First-time experience (proposal, skippable)
-1. Spawn with a Mouse following you; arrow to the treadmill (≤ 10 s).
+1. Spawn as a Mouse (the player is the animal, D-016); arrow to the treadmill (≤ 10 s).
 2. 15 s treadmill: Speed bar fills, "+Speed" pops.
 3. Weights: Force pop.
 4. Beginner ring vs a **clearly labelled training dummy** ("Practice Bot", never shown as a player): teaches move, attack, clash (the dummy attacks back slowly).
