@@ -96,3 +96,20 @@ Data checks only: Studio screenshots were black, nothing was looked at by eye. N
 | Pull-up pack meshes | `ContentProvider:PreloadAsync` | FAIL: author-owned ids, upload needed |
 | Place saved | `save_place` | PASS: Team Create version 30 |
 Not tested: phone or gamepad input, two players at once, particle look in motion.
+
+### 2026-12-06 UI system, roster registry, prototypes, rings (Agent 1, #78), Studio place 122567182970660
+| Check | How | Result |
+| --- | --- | --- |
+| Rojo project builds | `rojo build default.project.json` | PASS |
+| Studio scripts match repo | `tools/studio/SyncFromRbxasset.luau` (kr_sync_3) | PASS: synced, AnimalPicker removed |
+| HUD renders | playtest, screenshot | first FAIL (equipped card and chips overlapped the nav), PASS after LayoutOrder fix and nav moved right |
+| Animals menu | playtest: grid, filters, profile, 3D preview | PASS: 14 cards, previews for Hamster/Lion/T-Rex, "IN PRODUCTION" for the rest |
+| Profile text | owner playtest | first FAIL (info text too small, owned Hamster showed "Studio test"), PASS after TextSize 16 and owned-before-dev check |
+| Equip T-Rex | Equip in profile | PASS: `Animal` = TRex, collision box 3.9 x 6.3 x 10.2 |
+| Registry key safety | `Animals["Sizes"]` | first FAIL (metatable resolved it), PASS after moving sizes to `AnimalSizes.luau` |
+| T-Rex camera | play as T-Rex | first FAIL (camera inside the tail), PASS after length-based min zoom |
+| Size lineup | world bounding boxes of the three models | PASS: 2.8 / 6.7 / 12.3 studs tall |
+| Pack meshes uploaded | 3D Importer, `ContentProvider:PreloadAsync` on 17 MeshParts | PASS: 17 Success |
+| Script errors | Studio output, my playtests and the owner's | PASS: none from our scripts |
+| Place saved | `save_place` | PASS: Team Create version 43 |
+Not tested: phone and gamepad input, two players at once, animals fighting inside the 72-stud rings, Skins/Shop/Ranks/Wheel/Settings/Rebirth panels by eye.

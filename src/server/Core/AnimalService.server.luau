@@ -3,8 +3,7 @@
 -- Remote ChooseAnimal(species) is validated here (type, roster, rate). The server builds the character:
 -- an invisible collision HumanoidRootPart + Humanoid, with the stud-voxel animal welded on (AnimalBuild).
 -- Clients animate every animal character locally (AnimalAnimate.client), cosmetic only.
--- shortcut: every roster animal is selectable (unlock rules are an open design decision); gate on owned
--- animals once the data layer exists.
+-- Equip rule lives in Ownership.canEquip (owned, or any modelled animal in Studio sessions).
 local Players = game:GetService("Players")
 local ReplicatedStorage = game:GetService("ReplicatedStorage")
 
@@ -13,19 +12,22 @@ local Animals = require(Shared:WaitForChild("Config"):WaitForChild("Animals"))
 local Remotes = require(Shared:WaitForChild("Net"):WaitForChild("Remotes"))
 local AnimalFolder = Shared:WaitForChild("Animals")
 local build = require(AnimalFolder:WaitForChild("AnimalBuild"))
+local Ownership = require(script.Parent:WaitForChild("Ownership"))
 
 local CHOOSE_COOLDOWN = 1.0 -- seconds between accepted ChooseAnimal requests per player
 local CAMERA_ZOOM_PER_STUD = 1.3 -- minimum camera distance per stud of animal height
+local CAMERA_ZOOM_PER_LENGTH = 0.9 -- minimum camera distance per stud of animal length (nose to tail)
 
 local chooseEvent = Remotes.event("ChooseAnimal")
 local lastChoose: { [Player]: number } = {}
 local dataCache: { [string]: any } = {}
 
 local function animalData(id: string): any
-	if not dataCache[id] then
-		dataCache[id] = require(AnimalFolder:WaitForChild(id .. "Data") :: ModuleScript)
+	local name = Animals[id].Model :: string
+	if not dataCache[name] then
+		dataCache[name] = require(AnimalFolder:WaitForChild(name .. "Data") :: ModuleScript)
 	end
-	return dataCache[id]
+	return dataCache[name]
 end
 
 local function spawnCFrame(player: Player): CFrame
@@ -108,7 +110,8 @@ local function makeCharacter(player: Player, id: string): Model
 	model.PrimaryPart = hrp
 	model:SetAttribute("Animal", id)
 	-- big animals fill the screen at the default zoom: keep the camera back by about the animal's height
-	player.CameraMinZoomDistance = math.max(0.5, height * CAMERA_ZOOM_PER_STUD)
+	-- long animals (crocodile, T-Rex) also need room behind them, or the camera sits inside the tail
+	player.CameraMinZoomDistance = math.max(0.5, height * CAMERA_ZOOM_PER_STUD, ext.Z * CAMERA_ZOOM_PER_LENGTH)
 	return model
 end
 
@@ -131,7 +134,7 @@ local function becomeAnimal(player: Player, id: string)
 end
 
 chooseEvent.OnServerEvent:Connect(function(player: Player, species: unknown)
-	if typeof(species) ~= "string" or Animals[species :: string] == nil then
+	if typeof(species) ~= "string" or not Ownership.canEquip(player, species :: string) then
 		return
 	end
 	local now = os.clock()
@@ -151,6 +154,7 @@ local function onCharacterAdded(player: Player, character: Model)
 end
 
 local function onPlayerAdded(player: Player)
+	Ownership.init(player)
 	player.CharacterAdded:Connect(function(character)
 		onCharacterAdded(player, character)
 	end)

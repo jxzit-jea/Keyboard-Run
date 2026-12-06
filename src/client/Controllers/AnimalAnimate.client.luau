@@ -19,10 +19,11 @@ local clipsCache: { [string]: any } = {}
 local active: { [Model]: { anim: any, hum: Humanoid?, root: BasePart, walk: number } } = {}
 
 local function clipsFor(id: string): any
-	if not clipsCache[id] then
-		clipsCache[id] = require(AnimalFolder:WaitForChild(id .. "Clips") :: ModuleScript)
+	local name = Animals[id].Model :: string
+	if not clipsCache[name] then
+		clipsCache[name] = require(AnimalFolder:WaitForChild(name .. "Clips") :: ModuleScript)
 	end
-	return clipsCache[id]
+	return clipsCache[name]
 end
 
 local function track(character: Model)
@@ -30,7 +31,7 @@ local function track(character: Model)
 		return
 	end
 	local id = character:GetAttribute("Animal")
-	if typeof(id) ~= "string" or not Animals[id] then
+	if typeof(id) ~= "string" or not Animals[id] or not Animals[id].Model then
 		return
 	end
 	local hum = character:WaitForChild("Humanoid", 10) :: Humanoid?
@@ -67,7 +68,7 @@ end
 
 local function trackDisplay(model: Instance)
 	local id = model:GetAttribute("Animal")
-	if not model:IsA("Model") or active[model] or typeof(id) ~= "string" or not Animals[id] or not model.PrimaryPart then
+	if not model:IsA("Model") or active[model] or typeof(id) ~= "string" or not Animals[id] or not Animals[id].Model or not model.PrimaryPart then
 		return
 	end
 	local k = model:GetAttribute("BuildScale")

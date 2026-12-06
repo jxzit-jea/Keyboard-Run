@@ -48,14 +48,30 @@ Items built in Studio from them:
 | Mouse starter | `assets/Animals/Mouse/` (source, sheet, gif, Data/Clips Luau, .blend); runtime copy `src/shared/Animals/MouseData|Clips.luau`; AnimalHall Pedestal1 | stud-voxel box rig: one studded Part per box | Original, Agent 1, made with the `lihfolk-stud-voxel` skill (output is ours) | Mouse, tier 1 | 77 boxes, ~3.3 studs | 14 bones, Motor6Ds; Idle, Walk, Attack, Hit, Win | needs work (starter, owner review) |
 | Wolf starter | `assets/Animals/Wolf/`; `src/shared/Animals/Wolf*.luau`; Pedestal7 | same | same | Wolf, tier 4 | 85 boxes, ~8.6 studs | 13 bones; same clips | needs work (starter, owner review) |
 | Gorilla starter | `assets/Animals/Gorilla/`; `src/shared/Animals/Gorilla*.luau`; Pedestal9 | same | same | Gorilla, tier 5 | 68 boxes, ~11.2 studs | 10 bones; same clips | needs work (starter, owner review) |
+| Hamster prototype | `assets/Animals/Hamster/` (hamster.py, out/); `src/shared/Animals/HamsterData|Clips.luau` | stud-voxel box rig | Original, Agent 1 (`lihfolk-stud-voxel`) | Hamster, Tiny | 63 boxes / 756 tris, 2.8 studs tall | 11 bones; Idle, Walk, Attack, Hit, Win | prototype (owner review) |
+| Lion prototype | `assets/Animals/Lion/`; `src/shared/Animals/Lion*.luau` | same | same | Lion, Medium | 79 / 948, 6.7 studs | 13 bones; same clips | prototype (owner review) |
+| T-Rex prototype | `assets/Animals/TRex/`; `src/shared/Animals/TRex*.luau` | same | same | T-Rex, Colossal | 92 / 1104, 12.3 studs | 11 bones; same clips | prototype (owner review) |
 
-Details: [[Animals and Training#7. Starter models (built 2026-12-06)]].
+UI icons (Codex pack, `assets/ui-icons`, `assets/rarity`) uploaded 2026-12-06 by Agent 1 through Studio; the ids live in `src/shared/UI/Theme.luau` (34 images).
+
+Details: [[Animals and Training#7. Starter models (built 2026-12-06)]], [[Animal Registry]].
 
 ## Not yet checked
 - Agents 2 and 3 computers and any Studio places they have.
 - The LihFolk Asset Pack (if installed: `lihfolk:assets`); check its license per item before use.
 - The owner's Roblox inventory / group assets.
 - Whether the owner can upload the pull-up and treadmill meshes under the group, so all three agents see them.
+
+## Pack meshes uploaded 2026-12-06 (Agent 1, owner's account, #78)
+Uploaded with Studio's 3D Importer on the owner's go-ahead; creator = the owner's account (no group was offered). Stored in Studio `ServerStorage.PackMeshes` (not placed on the map yet). The kits' GLBs all share the scene name `TreadmillSet`, so copies with the file name as scene name were imported (geometry unchanged). License: the LihFolk pack license allows use inside our own game; do not share or redistribute the kit files or meshes outside it. `ContentProvider:PreloadAsync` on the 17 MeshParts: all Success.
+
+| Set | Mesh asset ids |
+|---|---|
+| Lion treadmill | Lion 114702655841953, LionBelt 121951343468897, LionHead 75913176605940, LionHeadLids 129194507013099, LionRoller 124489346308229, LionTail 94089227491861, glow 85383076734965 |
+| Gorilla treadmill | Gorilla 96676347187158, GorillaArmL 107523884736910, GorillaArmR 99068741664830, GorillaBelt 107329235076599, GorillaHead 115763755957016, GorillaHeadLids 72428206672574, GorillaRoller 91061982589892, glow 85383076734965 |
+| Bamboo pull-up bar | Bamboo 101322757349217, BambooBar 72678845239146, BambooChime 78893421130447, glow 122537528614635 |
+
+The older `ServerStorage.PullupKit` (187 models) still points at the pack author's ids, which do not load here.
 
 ## Template for new rows
 `| Name | path or asset id | format | creator + license | animal / system | tris, texture size | rig family, clips | status |`

@@ -23,14 +23,25 @@ Interfaces one system provides and others use. A contract must be **agreed** by 
 ## Remotes
 All remotes are declared in `src/shared/Net/Remotes.luau` and created by the server in `ReplicatedStorage.Remotes` ([[Architecture#Runtime rules]]); any agent may add one after agreement.
 
-### ChooseAnimal v1
-- Provider: Agent 1 (`src/server/Core/AnimalService.server.luau`)   Consumers: picker GUI (`src/client/Controllers/AnimalPicker.client.luau`), any later UI
-- Status: proposed (2026-12-06)
+### ChooseAnimal v2 (2026-12-06, #78)
+- Provider: Agent 1 (`src/server/Core/AnimalService.server.luau`)   Consumers: Animals menu (`src/client/UI/Panels/Animals.luau`). v1's picker GUI is deleted.
+- Status: proposed
 - Location: `Remotes.event("ChooseAnimal")`, RemoteEvent, client to server
-- Payload: `(species: string)`, a key of `src/shared/Config/Animals.luau` ("Mouse" | "Wolf" | "Gorilla").
-- Validation and limits: type must be string and a roster key, else ignored; one accepted request per player per 1.0 s (`CHOOSE_COOLDOWN`). No reply: the result is the player attribute `Animal` and a new character.
-- Server effect: builds the animal character (invisible collision `HumanoidRootPart` + `Humanoid` without Animator, invisible `Head`, stud-voxel model from `<Name>Data` via `AnimalBuild`), sets `player.Character`, network owner = player, `player.CameraMinZoomDistance` = height x 1.3. Character attributes: `Animal`, `BuildScale`. Respawns rebuild the chosen animal.
-- Notes: every roster animal is selectable for now (unlock rules are an open owner decision). When ownership exists, the server must also check the player owns the species.
+- Payload: `(id: string)`, a key of `src/shared/Config/Animals.luau` (the registry is a plain map with no metatable, so no other string resolves).
+- Validation and limits: string, registry key, and `Ownership.canEquip(player, id)` must return true (model exists, and the player owns the animal or the server set `DevUnlock` in Studio); else ignored. One accepted request per player per 1.0 s (`CHOOSE_COOLDOWN`). No reply: the result is the player attribute `Animal` and a new character.
+- Server effect: builds the animal character from `def.Model` (`<Model>Data` via `AnimalBuild`), sets `player.Character`, network owner = player, `CameraMinZoomDistance = max(0.5, height x 1.3, length x 0.9)`. Character attributes: `Animal`, `BuildScale`.
+
+### Player progression snapshot v0 (2026-12-06, #78)
+- Provider: Agent 1 (`src/server/Core/Ownership.luau`)   Consumers: HUD and menus (`src/client/UI/`)
+- Server-written player attributes: `Money` (number), `Rebirths` (number), `Rank` (string), `RebirthEligible` (bool), `DevUnlock` (bool, `RunService:IsStudio()`).
+- Folders under the player: `Owned` (attribute `<AnimalId> = true`), `Wins` (attribute `<AnimalId>` = qualifying wins this cycle).
+- Clients only read these. Session-only: nothing is saved yet and nothing awards money or wins. The future data layer must keep the same names or bump this contract.
+
+## UI modules v1 (2026-12-06, #78)
+- `Shared.UI.Theme`: colours, fonts, rarity colours, stat colours, icon asset ids. Only place for them.
+- `Shared.UI.Kit`: `make, round, stroke, sheen, text, icon, button, bar, chip, tag, toast, panel, tabs, grid, confirm`. `panel(gui, title, icon, colour)` returns `{Root, Body, Open, Close, IsOpen, OnClose}`; a panel may define `Show()`.
+- `Shared.UI.AnimalPreview.new(parent, id, {Spin?, Drag?, Size?, Position?}) -> handle?` (nil when the animal has no model); `handle:Destroy()`.
+- HUD router: `ctx.open(name, arg?)` with name "Animals" | "Skins" | "Shop" | "Rebirth" | "Ranks" | "Wheel" | "Settings". Details: [[UI Design System]].
 
 ## Module interfaces
 

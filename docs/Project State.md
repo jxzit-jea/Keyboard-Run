@@ -7,7 +7,7 @@ Shared note: any agent updates it after meaningful changes (keep edits to your o
 - Phase: **Phase 0 - pre-production** (audit, research, design proposals; [[Roadmap]])
 - Environment approved by project owner: **no** (gameplay work is blocked until this says yes)
 - Branch: `main` only (develop and feature branches retired 2026-12-05, history kept as `archive/*` tags; [[Decisions]] D-014).
-- Last updated: 2026-12-06 by Agent 1 (#69)
+- Last updated: 2026-12-06 by Agent 1 (#78)
 
 ## Milestones
 Proposed order. The project owner confirms scope in [[Game Design]]. Phases in [[Roadmap]].
@@ -22,6 +22,7 @@ Proposed order. The project owner confirms scope in [[Game Design]]. Phases in [
 - [x] Starter animal models Mouse, Wolf, Gorilla (stud-voxel, rigged, 5 clips each) in `assets/Animals/` and Studio; owner decision D-016: players are the animals (2026-12-06)
 - [x] Playable animals prototype on the owner's chat request (2026-12-06, #69): picker GUI, ChooseAnimal remote, animal characters with Idle/Walk, respawn as the chosen animal ([[Animals and Training#8. Playable animals v1 (built 2026-12-06)]]). The gate line above is for the owner to change ([[Decisions]] D-017).
 - [x] Gym, ring and hub detail pass v2: themed treadmills I-V, pull-up bars I-V, weight rack dressing, ring dressing, lawns, Animal Hall showcase (2026-12-06, #69, [[World Art and UI#8. Detail pass v2 (built 2026-12-06)]])
+- [x] UI design system + HUD and menus, 14-animal registry (D-018), Hamster/Lion/T-Rex prototypes, 72-stud rings, size lineup (2026-12-06, #78, [[UI Design System]], [[Animal Registry]])
 - [ ] P0b Owner review of Phase 0 proposals and visual references
 - [ ] P1 Combat prototype (one ring, 3 animals, clash resolver)
 - [ ] P2 Animals and training
