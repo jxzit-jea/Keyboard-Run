@@ -48,7 +48,7 @@ Mouse, Wolf and Gorilla stay in the registry as `Legacy = true` (hub showcases, 
 | Mammoth | 11.8 | 15.9 | 6.3 | same rule | 86 / 1032 / 13 |
 | Dragon | 10.6 | 20.0 | 11.2 | same rule | 137 / 1644 / 16 |
 
-The last 11 rows (2026-12-06, #81) were measured in Studio by building each model with `AnimalBuild` at its registry scale (world bounding box of the visible parts); every animal hit its target height. Not yet equipped in a playtest.
+The last 11 rows (2026-12-06, #81) were measured in Studio by building each model with `AnimalBuild` at its registry scale (world bounding box of the visible parts); every animal hit its target height. All 11 equip in a playtest (2026-12-06), and `workspace.SizeComparison` shows the real models.
 
 Collision: one invisible box (`HumanoidRootPart`), visual parts have `CanCollide/CanQuery/CanTouch = false`. Tails, manes and jaws never collide. The 0.45 length factor keeps the T-Rex tail out of the collision box. Attack hitboxes are not built yet (combat is not live).
 

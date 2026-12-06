@@ -121,4 +121,8 @@ Not tested: phone and gamepad input, two players at once, animals fighting insid
 | Models export | stud-voxel `run.ps1 <animal>.py all`, sheet reviewed per animal | PASS: 11 sheets; Monkey limbs, Crocodile/Bear/Bison/Mammoth colours and Elephant grey reworked after first review |
 | Build at registry scale | Studio play server: `AnimalBuild` for all 14 animals from the synced rbxm, world bounding box | PASS: every height equals RelativeSize x 2.8 x Shape.H (2.0 to 12.3 studs) |
 | Clips present | read each `<Name>Clips` | PASS: Attack, Hit, Idle, Walk, Win for all 14 |
-Not tested: equipping the 11 new animals in a playtest (Studio was in the owner's Play session), clip look in game, rings with the new animals, phone and gamepad.
+| Equip in a playtest | Studio playtest after sync `kr_sync_4`: fire `ChooseAnimal` for each of the 11, read the `Animal` attribute, character name, HumanoidRootPart size and camera subject | First rapid run (requests closer than the 1.0 s `CHOOSE_COOLDOWN`): Monkey, Tiger, Crocodile dropped and the attribute kept the previous animal, as designed. Re-run 1.5 s apart: PASS for all 11 (HRP from Penguin 1.54 x 1.78 x 1.16 to Dragon 6.71 x 5.39 x 9.00), camera on the character |
+| Script errors | Studio output during the equip test | PASS: none from our scripts |
+| Size lineup | `workspace.SizeComparison` rebuilt in Edit with `AnimalBuild` at registry scale, translucent target boxes removed, screenshot | PASS: 14 real models side by side, labels show measured height and length |
+| Place saved | `save_place` | PASS: Team Create version 46 |
+Not tested: clip look in game for the 11 (walk/attack by eye), rings with the new animals, phone and gamepad.
