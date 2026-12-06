@@ -33,3 +33,7 @@ Grass green, ring red and sky blue as the base (fits the references), gold for r
 
 ## Promo video concepts
 15-30 s: a tiny mouse trains → wins a clash → evolves step by step → ends as a giant in a rebirth skin. All captured from the real game.
+
+## Original art collection — Codex, 2026-12-06
+
+Four experience icons, six thumbnail compositions in clean/text variants, three provisional wordmarks, and feature banner templates now exist under `assets/`. See [[Graphical Style Guide]], [[Graphical Asset Inventory]], and [[Visual Market Research]]. Recommend icon B (close-up Gorilla) for owner review: its face reads best at small sizes. No brand approval or marketing upload is implied. Unimplemented skins/features are visibly labeled concept artwork.

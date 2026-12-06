@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-06",
+  "exports": 244,
+  "counts": {
+    "ui-icons": 158,
+    "rarity": 49,
+    "branding": 3,
+    "thumbnails": 12,
+    "game-icons": 4,
+    "banners": 18
+  },
+  "errors": [],
+  "largestThumbnailBytes": 2742821,
+  "runtimeTested": false
+}

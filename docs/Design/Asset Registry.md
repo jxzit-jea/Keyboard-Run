@@ -59,3 +59,15 @@ Details: [[Animals and Training#7. Starter models (built 2026-12-06)]].
 
 ## Template for new rows
 `| Name | path or asset id | format | creator + license | animal / system | tris, texture size | rig family, clips | status |`
+
+## Original graphics pack — Codex, 2026-12-06
+
+| Collection | Source/export paths | Provenance | Status |
+|---|---|---|---|
+| 63 UI symbols, 158 variants | `assets/ui-icons/*.svg`, `*.png` | Original vector paths, Codex | Foundation; not uploaded or tested in live UI |
+| 4 icons, 6 paired thumbnails | `assets/game-icons/`, `assets/thumbnails/` | Native renders of project Mouse/Wolf/Gorilla; original layout | Owner review; staged concepts |
+| 3 logos, 18 banner exports | `assets/branding/`, `assets/banners/` | Original editable vector compositions | Provisional branding/templates |
+| 7 rarity families, 49 layers | `assets/rarity/` | Original silhouettes, numerals and cards | Static treatments; animation not integrated |
+| Editable scene and generators | `assets/source-files/`, `assets/renders/` | Existing authorized animal sources + exported Studio primitives | Textures packed in `.blend`; no source animal changed |
+
+The authoritative per-export inventory is `assets/branding/manifest.json` (244 entries). Roblox IDs remain null. See [[Graphical Asset Inventory]] and [[Graphical Style Guide]].

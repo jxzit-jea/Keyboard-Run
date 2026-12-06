@@ -1,0 +1,245 @@
+name,purpose,source,export,width,height,approval,roblox_asset_id,tested_in_game
+speed__normal,ui-icons,assets/ui-icons/speed__normal.svg,assets/ui-icons/speed__normal.png,128,128,review,,false
+speed__mono,ui-icons,assets/ui-icons/speed__mono.svg,assets/ui-icons/speed__mono.png,128,128,review,,false
+speed__selected,ui-icons,assets/ui-icons/speed__selected.svg,assets/ui-icons/speed__selected.png,128,128,review,,false
+speed__hovered,ui-icons,assets/ui-icons/speed__hovered.svg,assets/ui-icons/speed__hovered.png,128,128,review,,false
+speed__pressed,ui-icons,assets/ui-icons/speed__pressed.svg,assets/ui-icons/speed__pressed.png,128,128,review,,false
+speed__disabled,ui-icons,assets/ui-icons/speed__disabled.svg,assets/ui-icons/speed__disabled.png,128,128,review,,false
+speed__locked,ui-icons,assets/ui-icons/speed__locked.svg,assets/ui-icons/speed__locked.png,128,128,review,,false
+speed__unlocked,ui-icons,assets/ui-icons/speed__unlocked.svg,assets/ui-icons/speed__unlocked.png,128,128,review,,false
+speed__active,ui-icons,assets/ui-icons/speed__active.svg,assets/ui-icons/speed__active.png,128,128,review,,false
+speed__inactive,ui-icons,assets/ui-icons/speed__inactive.svg,assets/ui-icons/speed__inactive.png,128,128,review,,false
+force__normal,ui-icons,assets/ui-icons/force__normal.svg,assets/ui-icons/force__normal.png,128,128,review,,false
+force__mono,ui-icons,assets/ui-icons/force__mono.svg,assets/ui-icons/force__mono.png,128,128,review,,false
+force__selected,ui-icons,assets/ui-icons/force__selected.svg,assets/ui-icons/force__selected.png,128,128,review,,false
+force__hovered,ui-icons,assets/ui-icons/force__hovered.svg,assets/ui-icons/force__hovered.png,128,128,review,,false
+force__pressed,ui-icons,assets/ui-icons/force__pressed.svg,assets/ui-icons/force__pressed.png,128,128,review,,false
+force__disabled,ui-icons,assets/ui-icons/force__disabled.svg,assets/ui-icons/force__disabled.png,128,128,review,,false
+force__locked,ui-icons,assets/ui-icons/force__locked.svg,assets/ui-icons/force__locked.png,128,128,review,,false
+force__unlocked,ui-icons,assets/ui-icons/force__unlocked.svg,assets/ui-icons/force__unlocked.png,128,128,review,,false
+force__active,ui-icons,assets/ui-icons/force__active.svg,assets/ui-icons/force__active.png,128,128,review,,false
+force__inactive,ui-icons,assets/ui-icons/force__inactive.svg,assets/ui-icons/force__inactive.png,128,128,review,,false
+health__normal,ui-icons,assets/ui-icons/health__normal.svg,assets/ui-icons/health__normal.png,128,128,review,,false
+health__mono,ui-icons,assets/ui-icons/health__mono.svg,assets/ui-icons/health__mono.png,128,128,review,,false
+health__selected,ui-icons,assets/ui-icons/health__selected.svg,assets/ui-icons/health__selected.png,128,128,review,,false
+health__hovered,ui-icons,assets/ui-icons/health__hovered.svg,assets/ui-icons/health__hovered.png,128,128,review,,false
+health__pressed,ui-icons,assets/ui-icons/health__pressed.svg,assets/ui-icons/health__pressed.png,128,128,review,,false
+health__disabled,ui-icons,assets/ui-icons/health__disabled.svg,assets/ui-icons/health__disabled.png,128,128,review,,false
+health__locked,ui-icons,assets/ui-icons/health__locked.svg,assets/ui-icons/health__locked.png,128,128,review,,false
+health__unlocked,ui-icons,assets/ui-icons/health__unlocked.svg,assets/ui-icons/health__unlocked.png,128,128,review,,false
+health__active,ui-icons,assets/ui-icons/health__active.svg,assets/ui-icons/health__active.png,128,128,review,,false
+health__inactive,ui-icons,assets/ui-icons/health__inactive.svg,assets/ui-icons/health__inactive.png,128,128,review,,false
+companionship__normal,ui-icons,assets/ui-icons/companionship__normal.svg,assets/ui-icons/companionship__normal.png,128,128,review,,false
+companionship__mono,ui-icons,assets/ui-icons/companionship__mono.svg,assets/ui-icons/companionship__mono.png,128,128,review,,false
+companionship__selected,ui-icons,assets/ui-icons/companionship__selected.svg,assets/ui-icons/companionship__selected.png,128,128,review,,false
+companionship__hovered,ui-icons,assets/ui-icons/companionship__hovered.svg,assets/ui-icons/companionship__hovered.png,128,128,review,,false
+companionship__pressed,ui-icons,assets/ui-icons/companionship__pressed.svg,assets/ui-icons/companionship__pressed.png,128,128,review,,false
+companionship__disabled,ui-icons,assets/ui-icons/companionship__disabled.svg,assets/ui-icons/companionship__disabled.png,128,128,review,,false
+companionship__locked,ui-icons,assets/ui-icons/companionship__locked.svg,assets/ui-icons/companionship__locked.png,128,128,review,,false
+companionship__unlocked,ui-icons,assets/ui-icons/companionship__unlocked.svg,assets/ui-icons/companionship__unlocked.png,128,128,review,,false
+companionship__active,ui-icons,assets/ui-icons/companionship__active.svg,assets/ui-icons/companionship__active.png,128,128,review,,false
+companionship__inactive,ui-icons,assets/ui-icons/companionship__inactive.svg,assets/ui-icons/companionship__inactive.png,128,128,review,,false
+money__normal,ui-icons,assets/ui-icons/money__normal.svg,assets/ui-icons/money__normal.png,128,128,review,,false
+money__mono,ui-icons,assets/ui-icons/money__mono.svg,assets/ui-icons/money__mono.png,128,128,review,,false
+rank__normal,ui-icons,assets/ui-icons/rank__normal.svg,assets/ui-icons/rank__normal.png,128,128,review,,false
+rank__mono,ui-icons,assets/ui-icons/rank__mono.svg,assets/ui-icons/rank__mono.png,128,128,review,,false
+experience__normal,ui-icons,assets/ui-icons/experience__normal.svg,assets/ui-icons/experience__normal.png,128,128,review,,false
+experience__mono,ui-icons,assets/ui-icons/experience__mono.svg,assets/ui-icons/experience__mono.png,128,128,review,,false
+animal-evolution__normal,ui-icons,assets/ui-icons/animal-evolution__normal.svg,assets/ui-icons/animal-evolution__normal.png,128,128,review,,false
+animal-evolution__mono,ui-icons,assets/ui-icons/animal-evolution__mono.svg,assets/ui-icons/animal-evolution__mono.png,128,128,review,,false
+animal-unlock__normal,ui-icons,assets/ui-icons/animal-unlock__normal.svg,assets/ui-icons/animal-unlock__normal.png,128,128,review,,false
+animal-unlock__mono,ui-icons,assets/ui-icons/animal-unlock__mono.svg,assets/ui-icons/animal-unlock__mono.png,128,128,review,,false
+rebirth__normal,ui-icons,assets/ui-icons/rebirth__normal.svg,assets/ui-icons/rebirth__normal.png,128,128,review,,false
+rebirth__mono,ui-icons,assets/ui-icons/rebirth__mono.svg,assets/ui-icons/rebirth__mono.png,128,128,review,,false
+victory__normal,ui-icons,assets/ui-icons/victory__normal.svg,assets/ui-icons/victory__normal.png,128,128,review,,false
+victory__mono,ui-icons,assets/ui-icons/victory__mono.svg,assets/ui-icons/victory__mono.png,128,128,review,,false
+defeat__normal,ui-icons,assets/ui-icons/defeat__normal.svg,assets/ui-icons/defeat__normal.png,128,128,review,,false
+defeat__mono,ui-icons,assets/ui-icons/defeat__mono.svg,assets/ui-icons/defeat__mono.png,128,128,review,,false
+win-streak__normal,ui-icons,assets/ui-icons/win-streak__normal.svg,assets/ui-icons/win-streak__normal.png,128,128,review,,false
+win-streak__mono,ui-icons,assets/ui-icons/win-streak__mono.svg,assets/ui-icons/win-streak__mono.png,128,128,review,,false
+global-ranking__normal,ui-icons,assets/ui-icons/global-ranking__normal.svg,assets/ui-icons/global-ranking__normal.png,128,128,review,,false
+global-ranking__mono,ui-icons,assets/ui-icons/global-ranking__mono.svg,assets/ui-icons/global-ranking__mono.png,128,128,review,,false
+attack__normal,ui-icons,assets/ui-icons/attack__normal.svg,assets/ui-icons/attack__normal.png,128,128,review,,false
+attack__mono,ui-icons,assets/ui-icons/attack__mono.svg,assets/ui-icons/attack__mono.png,128,128,review,,false
+fight__normal,ui-icons,assets/ui-icons/fight__normal.svg,assets/ui-icons/fight__normal.png,128,128,review,,false
+fight__mono,ui-icons,assets/ui-icons/fight__mono.svg,assets/ui-icons/fight__mono.png,128,128,review,,false
+challenge__normal,ui-icons,assets/ui-icons/challenge__normal.svg,assets/ui-icons/challenge__normal.png,128,128,review,,false
+challenge__mono,ui-icons,assets/ui-icons/challenge__mono.svg,assets/ui-icons/challenge__mono.png,128,128,review,,false
+clash__normal,ui-icons,assets/ui-icons/clash__normal.svg,assets/ui-icons/clash__normal.png,128,128,review,,false
+clash__mono,ui-icons,assets/ui-icons/clash__mono.svg,assets/ui-icons/clash__mono.png,128,128,review,,false
+cancellation__normal,ui-icons,assets/ui-icons/cancellation__normal.svg,assets/ui-icons/cancellation__normal.png,128,128,review,,false
+cancellation__mono,ui-icons,assets/ui-icons/cancellation__mono.svg,assets/ui-icons/cancellation__mono.png,128,128,review,,false
+damage__normal,ui-icons,assets/ui-icons/damage__normal.svg,assets/ui-icons/damage__normal.png,128,128,review,,false
+damage__mono,ui-icons,assets/ui-icons/damage__mono.svg,assets/ui-icons/damage__mono.png,128,128,review,,false
+health-recovery__normal,ui-icons,assets/ui-icons/health-recovery__normal.svg,assets/ui-icons/health-recovery__normal.png,128,128,review,,false
+health-recovery__mono,ui-icons,assets/ui-icons/health-recovery__mono.svg,assets/ui-icons/health-recovery__mono.png,128,128,review,,false
+attack-cooldown__normal,ui-icons,assets/ui-icons/attack-cooldown__normal.svg,assets/ui-icons/attack-cooldown__normal.png,128,128,review,,false
+attack-cooldown__mono,ui-icons,assets/ui-icons/attack-cooldown__mono.svg,assets/ui-icons/attack-cooldown__mono.png,128,128,review,,false
+arena__normal,ui-icons,assets/ui-icons/arena__normal.svg,assets/ui-icons/arena__normal.png,128,128,review,,false
+arena__mono,ui-icons,assets/ui-icons/arena__mono.svg,assets/ui-icons/arena__mono.png,128,128,review,,false
+spectate__normal,ui-icons,assets/ui-icons/spectate__normal.svg,assets/ui-icons/spectate__normal.png,128,128,review,,false
+spectate__mono,ui-icons,assets/ui-icons/spectate__mono.svg,assets/ui-icons/spectate__mono.png,128,128,review,,false
+treadmill__normal,ui-icons,assets/ui-icons/treadmill__normal.svg,assets/ui-icons/treadmill__normal.png,128,128,review,,false
+treadmill__mono,ui-icons,assets/ui-icons/treadmill__mono.svg,assets/ui-icons/treadmill__mono.png,128,128,review,,false
+weights__normal,ui-icons,assets/ui-icons/weights__normal.svg,assets/ui-icons/weights__normal.png,128,128,review,,false
+weights__mono,ui-icons,assets/ui-icons/weights__mono.svg,assets/ui-icons/weights__mono.png,128,128,review,,false
+speed-training__normal,ui-icons,assets/ui-icons/speed-training__normal.svg,assets/ui-icons/speed-training__normal.png,128,128,review,,false
+speed-training__mono,ui-icons,assets/ui-icons/speed-training__mono.svg,assets/ui-icons/speed-training__mono.png,128,128,review,,false
+force-training__normal,ui-icons,assets/ui-icons/force-training__normal.svg,assets/ui-icons/force-training__normal.png,128,128,review,,false
+force-training__mono,ui-icons,assets/ui-icons/force-training__mono.svg,assets/ui-icons/force-training__mono.png,128,128,review,,false
+health-training__normal,ui-icons,assets/ui-icons/health-training__normal.svg,assets/ui-icons/health-training__normal.png,128,128,review,,false
+health-training__mono,ui-icons,assets/ui-icons/health-training__mono.svg,assets/ui-icons/health-training__mono.png,128,128,review,,false
+companionship-training__normal,ui-icons,assets/ui-icons/companionship-training__normal.svg,assets/ui-icons/companionship-training__normal.png,128,128,review,,false
+companionship-training__mono,ui-icons,assets/ui-icons/companionship-training__mono.svg,assets/ui-icons/companionship-training__mono.png,128,128,review,,false
+afk-zone__normal,ui-icons,assets/ui-icons/afk-zone__normal.svg,assets/ui-icons/afk-zone__normal.png,128,128,review,,false
+afk-zone__mono,ui-icons,assets/ui-icons/afk-zone__mono.svg,assets/ui-icons/afk-zone__mono.png,128,128,review,,false
+training-bonus__normal,ui-icons,assets/ui-icons/training-bonus__normal.svg,assets/ui-icons/training-bonus__normal.png,128,128,review,,false
+training-bonus__mono,ui-icons,assets/ui-icons/training-bonus__mono.svg,assets/ui-icons/training-bonus__mono.png,128,128,review,,false
+animals__normal,ui-icons,assets/ui-icons/animals__normal.svg,assets/ui-icons/animals__normal.png,128,128,review,,false
+animals__mono,ui-icons,assets/ui-icons/animals__mono.svg,assets/ui-icons/animals__mono.png,128,128,review,,false
+skins__normal,ui-icons,assets/ui-icons/skins__normal.svg,assets/ui-icons/skins__normal.png,128,128,review,,false
+skins__mono,ui-icons,assets/ui-icons/skins__mono.svg,assets/ui-icons/skins__mono.png,128,128,review,,false
+pets__normal,ui-icons,assets/ui-icons/pets__normal.svg,assets/ui-icons/pets__normal.png,128,128,review,,false
+pets__mono,ui-icons,assets/ui-icons/pets__mono.svg,assets/ui-icons/pets__mono.png,128,128,review,,false
+inventory__normal,ui-icons,assets/ui-icons/inventory__normal.svg,assets/ui-icons/inventory__normal.png,128,128,review,,false
+inventory__mono,ui-icons,assets/ui-icons/inventory__mono.svg,assets/ui-icons/inventory__mono.png,128,128,review,,false
+accessories__normal,ui-icons,assets/ui-icons/accessories__normal.svg,assets/ui-icons/accessories__normal.png,128,128,review,,false
+accessories__mono,ui-icons,assets/ui-icons/accessories__mono.svg,assets/ui-icons/accessories__mono.png,128,128,review,,false
+auras__normal,ui-icons,assets/ui-icons/auras__normal.svg,assets/ui-icons/auras__normal.png,128,128,review,,false
+auras__mono,ui-icons,assets/ui-icons/auras__mono.svg,assets/ui-icons/auras__mono.png,128,128,review,,false
+crates__normal,ui-icons,assets/ui-icons/crates__normal.svg,assets/ui-icons/crates__normal.png,128,128,review,,false
+crates__mono,ui-icons,assets/ui-icons/crates__mono.svg,assets/ui-icons/crates__mono.png,128,128,review,,false
+collection-book__normal,ui-icons,assets/ui-icons/collection-book__normal.svg,assets/ui-icons/collection-book__normal.png,128,128,review,,false
+collection-book__mono,ui-icons,assets/ui-icons/collection-book__mono.svg,assets/ui-icons/collection-book__mono.png,128,128,review,,false
+locked-item__normal,ui-icons,assets/ui-icons/locked-item__normal.svg,assets/ui-icons/locked-item__normal.png,128,128,review,,false
+locked-item__mono,ui-icons,assets/ui-icons/locked-item__mono.svg,assets/ui-icons/locked-item__mono.png,128,128,review,,false
+unlocked-item__normal,ui-icons,assets/ui-icons/unlocked-item__normal.svg,assets/ui-icons/unlocked-item__normal.png,128,128,review,,false
+unlocked-item__mono,ui-icons,assets/ui-icons/unlocked-item__mono.svg,assets/ui-icons/unlocked-item__mono.png,128,128,review,,false
+equipped-item__normal,ui-icons,assets/ui-icons/equipped-item__normal.svg,assets/ui-icons/equipped-item__normal.png,128,128,review,,false
+equipped-item__mono,ui-icons,assets/ui-icons/equipped-item__mono.svg,assets/ui-icons/equipped-item__mono.png,128,128,review,,false
+favorite-item__normal,ui-icons,assets/ui-icons/favorite-item__normal.svg,assets/ui-icons/favorite-item__normal.png,128,128,review,,false
+favorite-item__mono,ui-icons,assets/ui-icons/favorite-item__mono.svg,assets/ui-icons/favorite-item__mono.png,128,128,review,,false
+daily-wheel__normal,ui-icons,assets/ui-icons/daily-wheel__normal.svg,assets/ui-icons/daily-wheel__normal.png,128,128,review,,false
+daily-wheel__mono,ui-icons,assets/ui-icons/daily-wheel__mono.svg,assets/ui-icons/daily-wheel__mono.png,128,128,review,,false
+daily-reward__normal,ui-icons,assets/ui-icons/daily-reward__normal.svg,assets/ui-icons/daily-reward__normal.png,128,128,review,,false
+daily-reward__mono,ui-icons,assets/ui-icons/daily-reward__mono.svg,assets/ui-icons/daily-reward__mono.png,128,128,review,,false
+rampage__normal,ui-icons,assets/ui-icons/rampage__normal.svg,assets/ui-icons/rampage__normal.png,128,128,review,,false
+rampage__mono,ui-icons,assets/ui-icons/rampage__mono.svg,assets/ui-icons/rampage__mono.png,128,128,review,,false
+event-countdown__normal,ui-icons,assets/ui-icons/event-countdown__normal.svg,assets/ui-icons/event-countdown__normal.png,128,128,review,,false
+event-countdown__mono,ui-icons,assets/ui-icons/event-countdown__mono.svg,assets/ui-icons/event-countdown__mono.png,128,128,review,,false
+event-rewards__normal,ui-icons,assets/ui-icons/event-rewards__normal.svg,assets/ui-icons/event-rewards__normal.png,128,128,review,,false
+event-rewards__mono,ui-icons,assets/ui-icons/event-rewards__mono.svg,assets/ui-icons/event-rewards__mono.png,128,128,review,,false
+rare-reward__normal,ui-icons,assets/ui-icons/rare-reward__normal.svg,assets/ui-icons/rare-reward__normal.png,128,128,review,,false
+rare-reward__mono,ui-icons,assets/ui-icons/rare-reward__mono.svg,assets/ui-icons/rare-reward__mono.png,128,128,review,,false
+shop__normal,ui-icons,assets/ui-icons/shop__normal.svg,assets/ui-icons/shop__normal.png,128,128,review,,false
+shop__mono,ui-icons,assets/ui-icons/shop__mono.svg,assets/ui-icons/shop__mono.png,128,128,review,,false
+settings__normal,ui-icons,assets/ui-icons/settings__normal.svg,assets/ui-icons/settings__normal.png,128,128,review,,false
+settings__mono,ui-icons,assets/ui-icons/settings__mono.svg,assets/ui-icons/settings__mono.png,128,128,review,,false
+home__normal,ui-icons,assets/ui-icons/home__normal.svg,assets/ui-icons/home__normal.png,128,128,review,,false
+home__mono,ui-icons,assets/ui-icons/home__mono.svg,assets/ui-icons/home__mono.png,128,128,review,,false
+leaderboard__normal,ui-icons,assets/ui-icons/leaderboard__normal.svg,assets/ui-icons/leaderboard__normal.png,128,128,review,,false
+leaderboard__mono,ui-icons,assets/ui-icons/leaderboard__mono.svg,assets/ui-icons/leaderboard__mono.png,128,128,review,,false
+information__normal,ui-icons,assets/ui-icons/information__normal.svg,assets/ui-icons/information__normal.png,128,128,review,,false
+information__mono,ui-icons,assets/ui-icons/information__mono.svg,assets/ui-icons/information__mono.png,128,128,review,,false
+help__normal,ui-icons,assets/ui-icons/help__normal.svg,assets/ui-icons/help__normal.png,128,128,review,,false
+help__mono,ui-icons,assets/ui-icons/help__mono.svg,assets/ui-icons/help__mono.png,128,128,review,,false
+close__normal,ui-icons,assets/ui-icons/close__normal.svg,assets/ui-icons/close__normal.png,128,128,review,,false
+close__mono,ui-icons,assets/ui-icons/close__mono.svg,assets/ui-icons/close__mono.png,128,128,review,,false
+back__normal,ui-icons,assets/ui-icons/back__normal.svg,assets/ui-icons/back__normal.png,128,128,review,,false
+back__mono,ui-icons,assets/ui-icons/back__mono.svg,assets/ui-icons/back__mono.png,128,128,review,,false
+search__normal,ui-icons,assets/ui-icons/search__normal.svg,assets/ui-icons/search__normal.png,128,128,review,,false
+search__mono,ui-icons,assets/ui-icons/search__mono.svg,assets/ui-icons/search__mono.png,128,128,review,,false
+filter__normal,ui-icons,assets/ui-icons/filter__normal.svg,assets/ui-icons/filter__normal.png,128,128,review,,false
+filter__mono,ui-icons,assets/ui-icons/filter__mono.svg,assets/ui-icons/filter__mono.png,128,128,review,,false
+sound__normal,ui-icons,assets/ui-icons/sound__normal.svg,assets/ui-icons/sound__normal.png,128,128,review,,false
+sound__mono,ui-icons,assets/ui-icons/sound__mono.svg,assets/ui-icons/sound__mono.png,128,128,review,,false
+music__normal,ui-icons,assets/ui-icons/music__normal.svg,assets/ui-icons/music__normal.png,128,128,review,,false
+music__mono,ui-icons,assets/ui-icons/music__mono.svg,assets/ui-icons/music__mono.png,128,128,review,,false
+reduced-effects__normal,ui-icons,assets/ui-icons/reduced-effects__normal.svg,assets/ui-icons/reduced-effects__normal.png,128,128,review,,false
+reduced-effects__mono,ui-icons,assets/ui-icons/reduced-effects__mono.svg,assets/ui-icons/reduced-effects__mono.png,128,128,review,,false
+common__badge,rarity,assets/rarity/common__badge.svg,assets/rarity/common__badge.png,256,256,review,,false
+common__card,rarity,assets/rarity/common__card.svg,assets/rarity/common__card.png,320,420,review,,false
+common__border,rarity,assets/rarity/common__border.svg,assets/rarity/common__border.png,320,420,review,,false
+common__glow,rarity,assets/rarity/common__glow.svg,assets/rarity/common__glow.png,320,420,review,,false
+common__unlock,rarity,assets/rarity/common__unlock.svg,assets/rarity/common__unlock.png,320,420,review,,false
+common__reveal,rarity,assets/rarity/common__reveal.svg,assets/rarity/common__reveal.png,320,420,review,,false
+common__indicator,rarity,assets/rarity/common__indicator.svg,assets/rarity/common__indicator.png,320,420,review,,false
+uncommon__badge,rarity,assets/rarity/uncommon__badge.svg,assets/rarity/uncommon__badge.png,256,256,review,,false
+uncommon__card,rarity,assets/rarity/uncommon__card.svg,assets/rarity/uncommon__card.png,320,420,review,,false
+uncommon__border,rarity,assets/rarity/uncommon__border.svg,assets/rarity/uncommon__border.png,320,420,review,,false
+uncommon__glow,rarity,assets/rarity/uncommon__glow.svg,assets/rarity/uncommon__glow.png,320,420,review,,false
+uncommon__unlock,rarity,assets/rarity/uncommon__unlock.svg,assets/rarity/uncommon__unlock.png,320,420,review,,false
+uncommon__reveal,rarity,assets/rarity/uncommon__reveal.svg,assets/rarity/uncommon__reveal.png,320,420,review,,false
+uncommon__indicator,rarity,assets/rarity/uncommon__indicator.svg,assets/rarity/uncommon__indicator.png,320,420,review,,false
+rare__badge,rarity,assets/rarity/rare__badge.svg,assets/rarity/rare__badge.png,256,256,review,,false
+rare__card,rarity,assets/rarity/rare__card.svg,assets/rarity/rare__card.png,320,420,review,,false
+rare__border,rarity,assets/rarity/rare__border.svg,assets/rarity/rare__border.png,320,420,review,,false
+rare__glow,rarity,assets/rarity/rare__glow.svg,assets/rarity/rare__glow.png,320,420,review,,false
+rare__unlock,rarity,assets/rarity/rare__unlock.svg,assets/rarity/rare__unlock.png,320,420,review,,false
+rare__reveal,rarity,assets/rarity/rare__reveal.svg,assets/rarity/rare__reveal.png,320,420,review,,false
+rare__indicator,rarity,assets/rarity/rare__indicator.svg,assets/rarity/rare__indicator.png,320,420,review,,false
+epic__badge,rarity,assets/rarity/epic__badge.svg,assets/rarity/epic__badge.png,256,256,review,,false
+epic__card,rarity,assets/rarity/epic__card.svg,assets/rarity/epic__card.png,320,420,review,,false
+epic__border,rarity,assets/rarity/epic__border.svg,assets/rarity/epic__border.png,320,420,review,,false
+epic__glow,rarity,assets/rarity/epic__glow.svg,assets/rarity/epic__glow.png,320,420,review,,false
+epic__unlock,rarity,assets/rarity/epic__unlock.svg,assets/rarity/epic__unlock.png,320,420,review,,false
+epic__reveal,rarity,assets/rarity/epic__reveal.svg,assets/rarity/epic__reveal.png,320,420,review,,false
+epic__indicator,rarity,assets/rarity/epic__indicator.svg,assets/rarity/epic__indicator.png,320,420,review,,false
+legendary__badge,rarity,assets/rarity/legendary__badge.svg,assets/rarity/legendary__badge.png,256,256,review,,false
+legendary__card,rarity,assets/rarity/legendary__card.svg,assets/rarity/legendary__card.png,320,420,review,,false
+legendary__border,rarity,assets/rarity/legendary__border.svg,assets/rarity/legendary__border.png,320,420,review,,false
+legendary__glow,rarity,assets/rarity/legendary__glow.svg,assets/rarity/legendary__glow.png,320,420,review,,false
+legendary__unlock,rarity,assets/rarity/legendary__unlock.svg,assets/rarity/legendary__unlock.png,320,420,review,,false
+legendary__reveal,rarity,assets/rarity/legendary__reveal.svg,assets/rarity/legendary__reveal.png,320,420,review,,false
+legendary__indicator,rarity,assets/rarity/legendary__indicator.svg,assets/rarity/legendary__indicator.png,320,420,review,,false
+mythical__badge,rarity,assets/rarity/mythical__badge.svg,assets/rarity/mythical__badge.png,256,256,review,,false
+mythical__card,rarity,assets/rarity/mythical__card.svg,assets/rarity/mythical__card.png,320,420,review,,false
+mythical__border,rarity,assets/rarity/mythical__border.svg,assets/rarity/mythical__border.png,320,420,review,,false
+mythical__glow,rarity,assets/rarity/mythical__glow.svg,assets/rarity/mythical__glow.png,320,420,review,,false
+mythical__unlock,rarity,assets/rarity/mythical__unlock.svg,assets/rarity/mythical__unlock.png,320,420,review,,false
+mythical__reveal,rarity,assets/rarity/mythical__reveal.svg,assets/rarity/mythical__reveal.png,320,420,review,,false
+mythical__indicator,rarity,assets/rarity/mythical__indicator.svg,assets/rarity/mythical__indicator.png,320,420,review,,false
+rebirth-exclusive__badge,rarity,assets/rarity/rebirth-exclusive__badge.svg,assets/rarity/rebirth-exclusive__badge.png,256,256,review,,false
+rebirth-exclusive__card,rarity,assets/rarity/rebirth-exclusive__card.svg,assets/rarity/rebirth-exclusive__card.png,320,420,review,,false
+rebirth-exclusive__border,rarity,assets/rarity/rebirth-exclusive__border.svg,assets/rarity/rebirth-exclusive__border.png,320,420,review,,false
+rebirth-exclusive__glow,rarity,assets/rarity/rebirth-exclusive__glow.svg,assets/rarity/rebirth-exclusive__glow.png,320,420,review,,false
+rebirth-exclusive__unlock,rarity,assets/rarity/rebirth-exclusive__unlock.svg,assets/rarity/rebirth-exclusive__unlock.png,320,420,review,,false
+rebirth-exclusive__reveal,rarity,assets/rarity/rebirth-exclusive__reveal.svg,assets/rarity/rebirth-exclusive__reveal.png,320,420,review,,false
+rebirth-exclusive__indicator,rarity,assets/rarity/rebirth-exclusive__indicator.svg,assets/rarity/rebirth-exclusive__indicator.png,320,420,review,,false
+logo_1_provisional,branding,assets/branding/logo_1_provisional.svg,assets/branding/logo_1_provisional.png,1880,560,provisional name; owner approval required,,false
+logo_2_provisional,branding,assets/branding/logo_2_provisional.svg,assets/branding/logo_2_provisional.png,1880,560,provisional name; owner approval required,,false
+logo_3_provisional,branding,assets/branding/logo_3_provisional.svg,assets/branding/logo_3_provisional.png,1880,560,provisional name; owner approval required,,false
+thumb_01_progression__clean,thumbnails,assets/thumbnails/thumb_01_progression__clean.svg,assets/thumbnails/thumb_01_progression__clean.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_01_progression__text,thumbnails,assets/thumbnails/thumb_01_progression__text.svg,assets/thumbnails/thumb_01_progression__text.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_02_arena_concept__clean,thumbnails,assets/thumbnails/thumb_02_arena_concept__clean.svg,assets/thumbnails/thumb_02_arena_concept__clean.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_02_arena_concept__text,thumbnails,assets/thumbnails/thumb_02_arena_concept__text.svg,assets/thumbnails/thumb_02_arena_concept__text.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_03_training__clean,thumbnails,assets/thumbnails/thumb_03_training__clean.svg,assets/thumbnails/thumb_03_training__clean.png,1920,1080,review: implemented prototype; not approved for marketing,,false
+thumb_03_training__text,thumbnails,assets/thumbnails/thumb_03_training__text.svg,assets/thumbnails/thumb_03_training__text.png,1920,1080,review: implemented prototype; not approved for marketing,,false
+thumb_04_rebirth_concept__clean,thumbnails,assets/thumbnails/thumb_04_rebirth_concept__clean.svg,assets/thumbnails/thumb_04_rebirth_concept__clean.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_04_rebirth_concept__text,thumbnails,assets/thumbnails/thumb_04_rebirth_concept__text.svg,assets/thumbnails/thumb_04_rebirth_concept__text.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_05_rampage_concept__clean,thumbnails,assets/thumbnails/thumb_05_rampage_concept__clean.svg,assets/thumbnails/thumb_05_rampage_concept__clean.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_05_rampage_concept__text,thumbnails,assets/thumbnails/thumb_05_rampage_concept__text.svg,assets/thumbnails/thumb_05_rampage_concept__text.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_06_collection_concept__clean,thumbnails,assets/thumbnails/thumb_06_collection_concept__clean.svg,assets/thumbnails/thumb_06_collection_concept__clean.png,1920,1080,concept only: unimplemented feature/skin,,false
+thumb_06_collection_concept__text,thumbnails,assets/thumbnails/thumb_06_collection_concept__text.svg,assets/thumbnails/thumb_06_collection_concept__text.png,1920,1080,concept only: unimplemented feature/skin,,false
+icon_a_tiny_titan,game-icons,assets/game-icons/icon_a_tiny_titan.svg,assets/game-icons/icon_a_tiny_titan.png,512,512,concept; owner approval required,,false
+icon_b_ultimate,game-icons,assets/game-icons/icon_b_ultimate.svg,assets/game-icons/icon_b_ultimate.png,512,512,concept; owner approval required,,false
+icon_c_confrontation,game-icons,assets/game-icons/icon_c_confrontation.svg,assets/game-icons/icon_c_confrontation.png,512,512,concept; owner approval required,,false
+icon_d_evolution,game-icons,assets/game-icons/icon_d_evolution.svg,assets/game-icons/icon_d_evolution.png,512,512,concept; owner approval required,,false
+banner_rampage__clean,banners,assets/banners/banner_rampage__clean.svg,assets/banners/banner_rampage__clean.png,1280,400,template; feature approval required,,false
+banner_rampage__text,banners,assets/banners/banner_rampage__text.svg,assets/banners/banner_rampage__text.png,1280,400,template; feature approval required,,false
+banner_rebirth__clean,banners,assets/banners/banner_rebirth__clean.svg,assets/banners/banner_rebirth__clean.png,1280,400,template; feature approval required,,false
+banner_rebirth__text,banners,assets/banners/banner_rebirth__text.svg,assets/banners/banner_rebirth__text.png,1280,400,template; feature approval required,,false
+banner_daily-wheel__clean,banners,assets/banners/banner_daily-wheel__clean.svg,assets/banners/banner_daily-wheel__clean.png,1280,400,template; feature approval required,,false
+banner_daily-wheel__text,banners,assets/banners/banner_daily-wheel__text.svg,assets/banners/banner_daily-wheel__text.png,1280,400,template; feature approval required,,false
+banner_new-animal__clean,banners,assets/banners/banner_new-animal__clean.svg,assets/banners/banner_new-animal__clean.png,1280,400,template; feature approval required,,false
+banner_new-animal__text,banners,assets/banners/banner_new-animal__text.svg,assets/banners/banner_new-animal__text.png,1280,400,template; feature approval required,,false
+banner_rare-skin__clean,banners,assets/banners/banner_rare-skin__clean.svg,assets/banners/banner_rare-skin__clean.png,1280,400,template; feature approval required,,false
+banner_rare-skin__text,banners,assets/banners/banner_rare-skin__text.svg,assets/banners/banner_rare-skin__text.png,1280,400,template; feature approval required,,false
+banner_training__clean,banners,assets/banners/banner_training__clean.svg,assets/banners/banner_training__clean.png,1280,400,template; feature approval required,,false
+banner_training__text,banners,assets/banners/banner_training__text.svg,assets/banners/banner_training__text.png,1280,400,template; feature approval required,,false
+banner_tournament__clean,banners,assets/banners/banner_tournament__clean.svg,assets/banners/banner_tournament__clean.png,1280,400,template; feature approval required,,false
+banner_tournament__text,banners,assets/banners/banner_tournament__text.svg,assets/banners/banner_tournament__text.png,1280,400,template; feature approval required,,false
+banner_collection__clean,banners,assets/banners/banner_collection__clean.svg,assets/banners/banner_collection__clean.png,1280,400,template; feature approval required,,false
+banner_collection__text,banners,assets/banners/banner_collection__text.svg,assets/banners/banner_collection__text.png,1280,400,template; feature approval required,,false
+banner_seasonal__clean,banners,assets/banners/banner_seasonal__clean.svg,assets/banners/banner_seasonal__clean.png,1280,400,template; feature approval required,,false
+banner_seasonal__text,banners,assets/banners/banner_seasonal__text.svg,assets/banners/banner_seasonal__text.png,1280,400,template; feature approval required,,false

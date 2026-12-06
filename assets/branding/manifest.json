@@ -1,0 +1,4154 @@
+{
+  "version": 1,
+  "created": "2026-12-06",
+  "assets": [
+    {
+      "name": "speed__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__normal.svg",
+      "export": "assets/ui-icons/speed__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2507
+    },
+    {
+      "name": "speed__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__mono.svg",
+      "export": "assets/ui-icons/speed__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2285
+    },
+    {
+      "name": "speed__selected",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__selected.svg",
+      "export": "assets/ui-icons/speed__selected.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3380
+    },
+    {
+      "name": "speed__hovered",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__hovered.svg",
+      "export": "assets/ui-icons/speed__hovered.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3380
+    },
+    {
+      "name": "speed__pressed",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__pressed.svg",
+      "export": "assets/ui-icons/speed__pressed.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2256
+    },
+    {
+      "name": "speed__disabled",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__disabled.svg",
+      "export": "assets/ui-icons/speed__disabled.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2253
+    },
+    {
+      "name": "speed__locked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__locked.svg",
+      "export": "assets/ui-icons/speed__locked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3331
+    },
+    {
+      "name": "speed__unlocked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__unlocked.svg",
+      "export": "assets/ui-icons/speed__unlocked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3297
+    },
+    {
+      "name": "speed__active",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__active.svg",
+      "export": "assets/ui-icons/speed__active.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3380
+    },
+    {
+      "name": "speed__inactive",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed__inactive.svg",
+      "export": "assets/ui-icons/speed__inactive.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2253
+    },
+    {
+      "name": "force__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__normal.svg",
+      "export": "assets/ui-icons/force__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2311
+    },
+    {
+      "name": "force__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__mono.svg",
+      "export": "assets/ui-icons/force__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2871
+    },
+    {
+      "name": "force__selected",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__selected.svg",
+      "export": "assets/ui-icons/force__selected.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3728
+    },
+    {
+      "name": "force__hovered",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__hovered.svg",
+      "export": "assets/ui-icons/force__hovered.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3728
+    },
+    {
+      "name": "force__pressed",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__pressed.svg",
+      "export": "assets/ui-icons/force__pressed.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2310
+    },
+    {
+      "name": "force__disabled",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__disabled.svg",
+      "export": "assets/ui-icons/force__disabled.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1761
+    },
+    {
+      "name": "force__locked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__locked.svg",
+      "export": "assets/ui-icons/force__locked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3078
+    },
+    {
+      "name": "force__unlocked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__unlocked.svg",
+      "export": "assets/ui-icons/force__unlocked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3048
+    },
+    {
+      "name": "force__active",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__active.svg",
+      "export": "assets/ui-icons/force__active.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3728
+    },
+    {
+      "name": "force__inactive",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force__inactive.svg",
+      "export": "assets/ui-icons/force__inactive.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1761
+    },
+    {
+      "name": "health__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__normal.svg",
+      "export": "assets/ui-icons/health__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2504
+    },
+    {
+      "name": "health__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__mono.svg",
+      "export": "assets/ui-icons/health__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2234
+    },
+    {
+      "name": "health__selected",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__selected.svg",
+      "export": "assets/ui-icons/health__selected.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3414
+    },
+    {
+      "name": "health__hovered",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__hovered.svg",
+      "export": "assets/ui-icons/health__hovered.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3414
+    },
+    {
+      "name": "health__pressed",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__pressed.svg",
+      "export": "assets/ui-icons/health__pressed.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2215
+    },
+    {
+      "name": "health__disabled",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__disabled.svg",
+      "export": "assets/ui-icons/health__disabled.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2350
+    },
+    {
+      "name": "health__locked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__locked.svg",
+      "export": "assets/ui-icons/health__locked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3354
+    },
+    {
+      "name": "health__unlocked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__unlocked.svg",
+      "export": "assets/ui-icons/health__unlocked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3327
+    },
+    {
+      "name": "health__active",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__active.svg",
+      "export": "assets/ui-icons/health__active.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3414
+    },
+    {
+      "name": "health__inactive",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health__inactive.svg",
+      "export": "assets/ui-icons/health__inactive.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2350
+    },
+    {
+      "name": "companionship__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__normal.svg",
+      "export": "assets/ui-icons/companionship__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4032
+    },
+    {
+      "name": "companionship__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__mono.svg",
+      "export": "assets/ui-icons/companionship__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3872
+    },
+    {
+      "name": "companionship__selected",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__selected.svg",
+      "export": "assets/ui-icons/companionship__selected.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3887
+    },
+    {
+      "name": "companionship__hovered",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__hovered.svg",
+      "export": "assets/ui-icons/companionship__hovered.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3887
+    },
+    {
+      "name": "companionship__pressed",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__pressed.svg",
+      "export": "assets/ui-icons/companionship__pressed.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3600
+    },
+    {
+      "name": "companionship__disabled",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__disabled.svg",
+      "export": "assets/ui-icons/companionship__disabled.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3833
+    },
+    {
+      "name": "companionship__locked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__locked.svg",
+      "export": "assets/ui-icons/companionship__locked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4612
+    },
+    {
+      "name": "companionship__unlocked",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__unlocked.svg",
+      "export": "assets/ui-icons/companionship__unlocked.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4589
+    },
+    {
+      "name": "companionship__active",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__active.svg",
+      "export": "assets/ui-icons/companionship__active.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3887
+    },
+    {
+      "name": "companionship__inactive",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship__inactive.svg",
+      "export": "assets/ui-icons/companionship__inactive.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "statistics",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3833
+    },
+    {
+      "name": "money__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/money__normal.svg",
+      "export": "assets/ui-icons/money__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5011
+    },
+    {
+      "name": "money__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/money__mono.svg",
+      "export": "assets/ui-icons/money__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 6020
+    },
+    {
+      "name": "rank__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rank__normal.svg",
+      "export": "assets/ui-icons/rank__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2855
+    },
+    {
+      "name": "rank__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rank__mono.svg",
+      "export": "assets/ui-icons/rank__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2463
+    },
+    {
+      "name": "experience__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/experience__normal.svg",
+      "export": "assets/ui-icons/experience__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2943
+    },
+    {
+      "name": "experience__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/experience__mono.svg",
+      "export": "assets/ui-icons/experience__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2841
+    },
+    {
+      "name": "animal-evolution__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/animal-evolution__normal.svg",
+      "export": "assets/ui-icons/animal-evolution__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3498
+    },
+    {
+      "name": "animal-evolution__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/animal-evolution__mono.svg",
+      "export": "assets/ui-icons/animal-evolution__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3762
+    },
+    {
+      "name": "animal-unlock__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/animal-unlock__normal.svg",
+      "export": "assets/ui-icons/animal-unlock__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4246
+    },
+    {
+      "name": "animal-unlock__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/animal-unlock__mono.svg",
+      "export": "assets/ui-icons/animal-unlock__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4027
+    },
+    {
+      "name": "rebirth__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rebirth__normal.svg",
+      "export": "assets/ui-icons/rebirth__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4021
+    },
+    {
+      "name": "rebirth__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rebirth__mono.svg",
+      "export": "assets/ui-icons/rebirth__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3806
+    },
+    {
+      "name": "victory__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/victory__normal.svg",
+      "export": "assets/ui-icons/victory__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2971
+    },
+    {
+      "name": "victory__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/victory__mono.svg",
+      "export": "assets/ui-icons/victory__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2531
+    },
+    {
+      "name": "defeat__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/defeat__normal.svg",
+      "export": "assets/ui-icons/defeat__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3347
+    },
+    {
+      "name": "defeat__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/defeat__mono.svg",
+      "export": "assets/ui-icons/defeat__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2814
+    },
+    {
+      "name": "win-streak__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/win-streak__normal.svg",
+      "export": "assets/ui-icons/win-streak__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4028
+    },
+    {
+      "name": "win-streak__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/win-streak__mono.svg",
+      "export": "assets/ui-icons/win-streak__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3856
+    },
+    {
+      "name": "global-ranking__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/global-ranking__normal.svg",
+      "export": "assets/ui-icons/global-ranking__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4671
+    },
+    {
+      "name": "global-ranking__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/global-ranking__mono.svg",
+      "export": "assets/ui-icons/global-ranking__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "progression",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4961
+    },
+    {
+      "name": "attack__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/attack__normal.svg",
+      "export": "assets/ui-icons/attack__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2679
+    },
+    {
+      "name": "attack__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/attack__mono.svg",
+      "export": "assets/ui-icons/attack__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2628
+    },
+    {
+      "name": "fight__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/fight__normal.svg",
+      "export": "assets/ui-icons/fight__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3938
+    },
+    {
+      "name": "fight__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/fight__mono.svg",
+      "export": "assets/ui-icons/fight__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3949
+    },
+    {
+      "name": "challenge__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/challenge__normal.svg",
+      "export": "assets/ui-icons/challenge__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1694
+    },
+    {
+      "name": "challenge__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/challenge__mono.svg",
+      "export": "assets/ui-icons/challenge__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1660
+    },
+    {
+      "name": "clash__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/clash__normal.svg",
+      "export": "assets/ui-icons/clash__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3927
+    },
+    {
+      "name": "clash__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/clash__mono.svg",
+      "export": "assets/ui-icons/clash__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4002
+    },
+    {
+      "name": "cancellation__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/cancellation__normal.svg",
+      "export": "assets/ui-icons/cancellation__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3278
+    },
+    {
+      "name": "cancellation__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/cancellation__mono.svg",
+      "export": "assets/ui-icons/cancellation__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2814
+    },
+    {
+      "name": "damage__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/damage__normal.svg",
+      "export": "assets/ui-icons/damage__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2897
+    },
+    {
+      "name": "damage__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/damage__mono.svg",
+      "export": "assets/ui-icons/damage__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2872
+    },
+    {
+      "name": "health-recovery__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health-recovery__normal.svg",
+      "export": "assets/ui-icons/health-recovery__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3098
+    },
+    {
+      "name": "health-recovery__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health-recovery__mono.svg",
+      "export": "assets/ui-icons/health-recovery__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3105
+    },
+    {
+      "name": "attack-cooldown__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/attack-cooldown__normal.svg",
+      "export": "assets/ui-icons/attack-cooldown__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3465
+    },
+    {
+      "name": "attack-cooldown__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/attack-cooldown__mono.svg",
+      "export": "assets/ui-icons/attack-cooldown__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3206
+    },
+    {
+      "name": "arena__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/arena__normal.svg",
+      "export": "assets/ui-icons/arena__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3271
+    },
+    {
+      "name": "arena__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/arena__mono.svg",
+      "export": "assets/ui-icons/arena__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3462
+    },
+    {
+      "name": "spectate__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/spectate__normal.svg",
+      "export": "assets/ui-icons/spectate__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3613
+    },
+    {
+      "name": "spectate__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/spectate__mono.svg",
+      "export": "assets/ui-icons/spectate__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "combat",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3474
+    },
+    {
+      "name": "treadmill__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/treadmill__normal.svg",
+      "export": "assets/ui-icons/treadmill__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2807
+    },
+    {
+      "name": "treadmill__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/treadmill__mono.svg",
+      "export": "assets/ui-icons/treadmill__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2812
+    },
+    {
+      "name": "weights__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/weights__normal.svg",
+      "export": "assets/ui-icons/weights__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2311
+    },
+    {
+      "name": "weights__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/weights__mono.svg",
+      "export": "assets/ui-icons/weights__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2871
+    },
+    {
+      "name": "speed-training__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed-training__normal.svg",
+      "export": "assets/ui-icons/speed-training__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3297
+    },
+    {
+      "name": "speed-training__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/speed-training__mono.svg",
+      "export": "assets/ui-icons/speed-training__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3205
+    },
+    {
+      "name": "force-training__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force-training__normal.svg",
+      "export": "assets/ui-icons/force-training__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3670
+    },
+    {
+      "name": "force-training__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/force-training__mono.svg",
+      "export": "assets/ui-icons/force-training__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4194
+    },
+    {
+      "name": "health-training__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health-training__normal.svg",
+      "export": "assets/ui-icons/health-training__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3041
+    },
+    {
+      "name": "health-training__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/health-training__mono.svg",
+      "export": "assets/ui-icons/health-training__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3511
+    },
+    {
+      "name": "companionship-training__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship-training__normal.svg",
+      "export": "assets/ui-icons/companionship-training__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4032
+    },
+    {
+      "name": "companionship-training__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/companionship-training__mono.svg",
+      "export": "assets/ui-icons/companionship-training__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3872
+    },
+    {
+      "name": "afk-zone__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/afk-zone__normal.svg",
+      "export": "assets/ui-icons/afk-zone__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1868
+    },
+    {
+      "name": "afk-zone__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/afk-zone__mono.svg",
+      "export": "assets/ui-icons/afk-zone__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1561
+    },
+    {
+      "name": "training-bonus__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/training-bonus__normal.svg",
+      "export": "assets/ui-icons/training-bonus__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3632
+    },
+    {
+      "name": "training-bonus__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/training-bonus__mono.svg",
+      "export": "assets/ui-icons/training-bonus__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "training",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3526
+    },
+    {
+      "name": "animals__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/animals__normal.svg",
+      "export": "assets/ui-icons/animals__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3915
+    },
+    {
+      "name": "animals__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/animals__mono.svg",
+      "export": "assets/ui-icons/animals__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3761
+    },
+    {
+      "name": "skins__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/skins__normal.svg",
+      "export": "assets/ui-icons/skins__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2855
+    },
+    {
+      "name": "skins__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/skins__mono.svg",
+      "export": "assets/ui-icons/skins__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2019
+    },
+    {
+      "name": "pets__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/pets__normal.svg",
+      "export": "assets/ui-icons/pets__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4651
+    },
+    {
+      "name": "pets__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/pets__mono.svg",
+      "export": "assets/ui-icons/pets__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4517
+    },
+    {
+      "name": "inventory__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/inventory__normal.svg",
+      "export": "assets/ui-icons/inventory__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2911
+    },
+    {
+      "name": "inventory__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/inventory__mono.svg",
+      "export": "assets/ui-icons/inventory__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2349
+    },
+    {
+      "name": "accessories__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/accessories__normal.svg",
+      "export": "assets/ui-icons/accessories__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3184
+    },
+    {
+      "name": "accessories__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/accessories__mono.svg",
+      "export": "assets/ui-icons/accessories__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3117
+    },
+    {
+      "name": "auras__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/auras__normal.svg",
+      "export": "assets/ui-icons/auras__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5516
+    },
+    {
+      "name": "auras__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/auras__mono.svg",
+      "export": "assets/ui-icons/auras__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5039
+    },
+    {
+      "name": "crates__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/crates__normal.svg",
+      "export": "assets/ui-icons/crates__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3057
+    },
+    {
+      "name": "crates__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/crates__mono.svg",
+      "export": "assets/ui-icons/crates__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3949
+    },
+    {
+      "name": "collection-book__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/collection-book__normal.svg",
+      "export": "assets/ui-icons/collection-book__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2739
+    },
+    {
+      "name": "collection-book__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/collection-book__mono.svg",
+      "export": "assets/ui-icons/collection-book__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3417
+    },
+    {
+      "name": "locked-item__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/locked-item__normal.svg",
+      "export": "assets/ui-icons/locked-item__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2749
+    },
+    {
+      "name": "locked-item__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/locked-item__mono.svg",
+      "export": "assets/ui-icons/locked-item__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2690
+    },
+    {
+      "name": "unlocked-item__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/unlocked-item__normal.svg",
+      "export": "assets/ui-icons/unlocked-item__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2680
+    },
+    {
+      "name": "unlocked-item__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/unlocked-item__mono.svg",
+      "export": "assets/ui-icons/unlocked-item__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2555
+    },
+    {
+      "name": "equipped-item__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/equipped-item__normal.svg",
+      "export": "assets/ui-icons/equipped-item__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1433
+    },
+    {
+      "name": "equipped-item__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/equipped-item__mono.svg",
+      "export": "assets/ui-icons/equipped-item__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1450
+    },
+    {
+      "name": "favorite-item__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/favorite-item__normal.svg",
+      "export": "assets/ui-icons/favorite-item__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3095
+    },
+    {
+      "name": "favorite-item__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/favorite-item__mono.svg",
+      "export": "assets/ui-icons/favorite-item__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "collection",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3026
+    },
+    {
+      "name": "daily-wheel__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/daily-wheel__normal.svg",
+      "export": "assets/ui-icons/daily-wheel__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5104
+    },
+    {
+      "name": "daily-wheel__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/daily-wheel__mono.svg",
+      "export": "assets/ui-icons/daily-wheel__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5518
+    },
+    {
+      "name": "daily-reward__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/daily-reward__normal.svg",
+      "export": "assets/ui-icons/daily-reward__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2718
+    },
+    {
+      "name": "daily-reward__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/daily-reward__mono.svg",
+      "export": "assets/ui-icons/daily-reward__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2128
+    },
+    {
+      "name": "rampage__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rampage__normal.svg",
+      "export": "assets/ui-icons/rampage__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3545
+    },
+    {
+      "name": "rampage__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rampage__mono.svg",
+      "export": "assets/ui-icons/rampage__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3389
+    },
+    {
+      "name": "event-countdown__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/event-countdown__normal.svg",
+      "export": "assets/ui-icons/event-countdown__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4050
+    },
+    {
+      "name": "event-countdown__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/event-countdown__mono.svg",
+      "export": "assets/ui-icons/event-countdown__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3922
+    },
+    {
+      "name": "event-rewards__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/event-rewards__normal.svg",
+      "export": "assets/ui-icons/event-rewards__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2862
+    },
+    {
+      "name": "event-rewards__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/event-rewards__mono.svg",
+      "export": "assets/ui-icons/event-rewards__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2850
+    },
+    {
+      "name": "rare-reward__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rare-reward__normal.svg",
+      "export": "assets/ui-icons/rare-reward__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3983
+    },
+    {
+      "name": "rare-reward__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/rare-reward__mono.svg",
+      "export": "assets/ui-icons/rare-reward__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "events",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4305
+    },
+    {
+      "name": "shop__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/shop__normal.svg",
+      "export": "assets/ui-icons/shop__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3411
+    },
+    {
+      "name": "shop__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/shop__mono.svg",
+      "export": "assets/ui-icons/shop__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2743
+    },
+    {
+      "name": "settings__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/settings__normal.svg",
+      "export": "assets/ui-icons/settings__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4394
+    },
+    {
+      "name": "settings__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/settings__mono.svg",
+      "export": "assets/ui-icons/settings__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3883
+    },
+    {
+      "name": "home__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/home__normal.svg",
+      "export": "assets/ui-icons/home__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2722
+    },
+    {
+      "name": "home__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/home__mono.svg",
+      "export": "assets/ui-icons/home__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2978
+    },
+    {
+      "name": "leaderboard__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/leaderboard__normal.svg",
+      "export": "assets/ui-icons/leaderboard__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3056
+    },
+    {
+      "name": "leaderboard__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/leaderboard__mono.svg",
+      "export": "assets/ui-icons/leaderboard__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2552
+    },
+    {
+      "name": "information__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/information__normal.svg",
+      "export": "assets/ui-icons/information__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4272
+    },
+    {
+      "name": "information__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/information__mono.svg",
+      "export": "assets/ui-icons/information__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3475
+    },
+    {
+      "name": "help__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/help__normal.svg",
+      "export": "assets/ui-icons/help__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4554
+    },
+    {
+      "name": "help__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/help__mono.svg",
+      "export": "assets/ui-icons/help__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3932
+    },
+    {
+      "name": "close__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/close__normal.svg",
+      "export": "assets/ui-icons/close__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1442
+    },
+    {
+      "name": "close__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/close__mono.svg",
+      "export": "assets/ui-icons/close__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1526
+    },
+    {
+      "name": "back__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/back__normal.svg",
+      "export": "assets/ui-icons/back__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1139
+    },
+    {
+      "name": "back__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/back__mono.svg",
+      "export": "assets/ui-icons/back__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1014
+    },
+    {
+      "name": "search__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/search__normal.svg",
+      "export": "assets/ui-icons/search__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2384
+    },
+    {
+      "name": "search__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/search__mono.svg",
+      "export": "assets/ui-icons/search__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2281
+    },
+    {
+      "name": "filter__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/filter__normal.svg",
+      "export": "assets/ui-icons/filter__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2673
+    },
+    {
+      "name": "filter__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/filter__mono.svg",
+      "export": "assets/ui-icons/filter__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 1888
+    },
+    {
+      "name": "sound__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/sound__normal.svg",
+      "export": "assets/ui-icons/sound__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2762
+    },
+    {
+      "name": "sound__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/sound__mono.svg",
+      "export": "assets/ui-icons/sound__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2837
+    },
+    {
+      "name": "music__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/music__normal.svg",
+      "export": "assets/ui-icons/music__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3127
+    },
+    {
+      "name": "music__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/music__mono.svg",
+      "export": "assets/ui-icons/music__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 3499
+    },
+    {
+      "name": "reduced-effects__normal",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/reduced-effects__normal.svg",
+      "export": "assets/ui-icons/reduced-effects__normal.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4474
+    },
+    {
+      "name": "reduced-effects__mono",
+      "purpose": "ui-icons",
+      "source": "assets/ui-icons/reduced-effects__mono.svg",
+      "export": "assets/ui-icons/reduced-effects__mono.png",
+      "dimensions": [
+        128,
+        128
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "navigation",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4292
+    },
+    {
+      "name": "common__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__badge.svg",
+      "export": "assets/rarity/common__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2542
+    },
+    {
+      "name": "common__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__card.svg",
+      "export": "assets/rarity/common__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7030
+    },
+    {
+      "name": "common__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__border.svg",
+      "export": "assets/rarity/common__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5170
+    },
+    {
+      "name": "common__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__glow.svg",
+      "export": "assets/rarity/common__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 14000
+    },
+    {
+      "name": "common__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__unlock.svg",
+      "export": "assets/rarity/common__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 14856
+    },
+    {
+      "name": "common__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__reveal.svg",
+      "export": "assets/rarity/common__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 15717
+    },
+    {
+      "name": "common__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/common__indicator.svg",
+      "export": "assets/rarity/common__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "common",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 6055
+    },
+    {
+      "name": "uncommon__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__badge.svg",
+      "export": "assets/rarity/uncommon__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4851
+    },
+    {
+      "name": "uncommon__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__card.svg",
+      "export": "assets/rarity/uncommon__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7771
+    },
+    {
+      "name": "uncommon__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__border.svg",
+      "export": "assets/rarity/uncommon__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5117
+    },
+    {
+      "name": "uncommon__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__glow.svg",
+      "export": "assets/rarity/uncommon__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 13744
+    },
+    {
+      "name": "uncommon__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__unlock.svg",
+      "export": "assets/rarity/uncommon__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16068
+    },
+    {
+      "name": "uncommon__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__reveal.svg",
+      "export": "assets/rarity/uncommon__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16017
+    },
+    {
+      "name": "uncommon__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/uncommon__indicator.svg",
+      "export": "assets/rarity/uncommon__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "uncommon",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7508
+    },
+    {
+      "name": "rare__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__badge.svg",
+      "export": "assets/rarity/rare__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 4636
+    },
+    {
+      "name": "rare__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__card.svg",
+      "export": "assets/rarity/rare__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 6845
+    },
+    {
+      "name": "rare__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__border.svg",
+      "export": "assets/rarity/rare__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5054
+    },
+    {
+      "name": "rare__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__glow.svg",
+      "export": "assets/rarity/rare__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 13965
+    },
+    {
+      "name": "rare__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__unlock.svg",
+      "export": "assets/rarity/rare__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16354
+    },
+    {
+      "name": "rare__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__reveal.svg",
+      "export": "assets/rarity/rare__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 15151
+    },
+    {
+      "name": "rare__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/rare__indicator.svg",
+      "export": "assets/rarity/rare__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rare",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7481
+    },
+    {
+      "name": "epic__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__badge.svg",
+      "export": "assets/rarity/epic__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5729
+    },
+    {
+      "name": "epic__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__card.svg",
+      "export": "assets/rarity/epic__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7286
+    },
+    {
+      "name": "epic__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__border.svg",
+      "export": "assets/rarity/epic__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5073
+    },
+    {
+      "name": "epic__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__glow.svg",
+      "export": "assets/rarity/epic__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 13953
+    },
+    {
+      "name": "epic__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__unlock.svg",
+      "export": "assets/rarity/epic__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16945
+    },
+    {
+      "name": "epic__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__reveal.svg",
+      "export": "assets/rarity/epic__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 15397
+    },
+    {
+      "name": "epic__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/epic__indicator.svg",
+      "export": "assets/rarity/epic__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "epic",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 8088
+    },
+    {
+      "name": "legendary__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__badge.svg",
+      "export": "assets/rarity/legendary__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 6338
+    },
+    {
+      "name": "legendary__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__card.svg",
+      "export": "assets/rarity/legendary__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7688
+    },
+    {
+      "name": "legendary__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__border.svg",
+      "export": "assets/rarity/legendary__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5046
+    },
+    {
+      "name": "legendary__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__glow.svg",
+      "export": "assets/rarity/legendary__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 13501
+    },
+    {
+      "name": "legendary__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__unlock.svg",
+      "export": "assets/rarity/legendary__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16972
+    },
+    {
+      "name": "legendary__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__reveal.svg",
+      "export": "assets/rarity/legendary__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 15943
+    },
+    {
+      "name": "legendary__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/legendary__indicator.svg",
+      "export": "assets/rarity/legendary__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "legendary",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 8546
+    },
+    {
+      "name": "mythical__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__badge.svg",
+      "export": "assets/rarity/mythical__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5597
+    },
+    {
+      "name": "mythical__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__card.svg",
+      "export": "assets/rarity/mythical__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 7501
+    },
+    {
+      "name": "mythical__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__border.svg",
+      "export": "assets/rarity/mythical__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5031
+    },
+    {
+      "name": "mythical__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__glow.svg",
+      "export": "assets/rarity/mythical__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 13569
+    },
+    {
+      "name": "mythical__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__unlock.svg",
+      "export": "assets/rarity/mythical__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16422
+    },
+    {
+      "name": "mythical__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__reveal.svg",
+      "export": "assets/rarity/mythical__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 15897
+    },
+    {
+      "name": "mythical__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/mythical__indicator.svg",
+      "export": "assets/rarity/mythical__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "mythical",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 8093
+    },
+    {
+      "name": "rebirth-exclusive__badge",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__badge.svg",
+      "export": "assets/rarity/rebirth-exclusive__badge.png",
+      "dimensions": [
+        256,
+        256
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 6236
+    },
+    {
+      "name": "rebirth-exclusive__card",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__card.svg",
+      "export": "assets/rarity/rebirth-exclusive__card.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 9027
+    },
+    {
+      "name": "rebirth-exclusive__border",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__border.svg",
+      "export": "assets/rarity/rebirth-exclusive__border.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 5196
+    },
+    {
+      "name": "rebirth-exclusive__glow",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__glow.svg",
+      "export": "assets/rarity/rebirth-exclusive__glow.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 14029
+    },
+    {
+      "name": "rebirth-exclusive__unlock",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__unlock.svg",
+      "export": "assets/rarity/rebirth-exclusive__unlock.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 16915
+    },
+    {
+      "name": "rebirth-exclusive__reveal",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__reveal.svg",
+      "export": "assets/rarity/rebirth-exclusive__reveal.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 17051
+    },
+    {
+      "name": "rebirth-exclusive__indicator",
+      "purpose": "rarity",
+      "source": "assets/rarity/rebirth-exclusive__indicator.svg",
+      "export": "assets/rarity/rebirth-exclusive__indicator.png",
+      "dimensions": [
+        320,
+        420
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "rebirth-exclusive",
+      "approval": "review",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 8259
+    },
+    {
+      "name": "logo_1_provisional",
+      "purpose": "branding",
+      "source": "assets/branding/logo_1_provisional.svg",
+      "export": "assets/branding/logo_1_provisional.png",
+      "dimensions": [
+        1880,
+        560
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "",
+      "approval": "provisional name; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 47690
+    },
+    {
+      "name": "logo_2_provisional",
+      "purpose": "branding",
+      "source": "assets/branding/logo_2_provisional.svg",
+      "export": "assets/branding/logo_2_provisional.png",
+      "dimensions": [
+        1880,
+        560
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "",
+      "approval": "provisional name; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 46410
+    },
+    {
+      "name": "logo_3_provisional",
+      "purpose": "branding",
+      "source": "assets/branding/logo_3_provisional.svg",
+      "export": "assets/branding/logo_3_provisional.png",
+      "dimensions": [
+        1880,
+        560
+      ],
+      "format": "PNG (SVG source)",
+      "method": "original procedural vector",
+      "system": "",
+      "approval": "provisional name; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 51945
+    },
+    {
+      "name": "thumb_01_progression__clean",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_01_progression__clean.svg",
+      "export": "assets/thumbnails/thumb_01_progression__clean.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_01_progression",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2529803
+    },
+    {
+      "name": "thumb_01_progression__text",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_01_progression__text.svg",
+      "export": "assets/thumbnails/thumb_01_progression__text.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_01_progression",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2354526
+    },
+    {
+      "name": "thumb_02_arena_concept__clean",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_02_arena_concept__clean.svg",
+      "export": "assets/thumbnails/thumb_02_arena_concept__clean.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_02_arena_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2742821
+    },
+    {
+      "name": "thumb_02_arena_concept__text",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_02_arena_concept__text.svg",
+      "export": "assets/thumbnails/thumb_02_arena_concept__text.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_02_arena_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2558694
+    },
+    {
+      "name": "thumb_03_training__clean",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_03_training__clean.svg",
+      "export": "assets/thumbnails/thumb_03_training__clean.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_03_training",
+      "approval": "review: implemented prototype; not approved for marketing",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2550731
+    },
+    {
+      "name": "thumb_03_training__text",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_03_training__text.svg",
+      "export": "assets/thumbnails/thumb_03_training__text.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_03_training",
+      "approval": "review: implemented prototype; not approved for marketing",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2375568
+    },
+    {
+      "name": "thumb_04_rebirth_concept__clean",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_04_rebirth_concept__clean.svg",
+      "export": "assets/thumbnails/thumb_04_rebirth_concept__clean.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_04_rebirth_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2460404
+    },
+    {
+      "name": "thumb_04_rebirth_concept__text",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_04_rebirth_concept__text.svg",
+      "export": "assets/thumbnails/thumb_04_rebirth_concept__text.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_04_rebirth_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2287990
+    },
+    {
+      "name": "thumb_05_rampage_concept__clean",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_05_rampage_concept__clean.svg",
+      "export": "assets/thumbnails/thumb_05_rampage_concept__clean.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_05_rampage_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2544641
+    },
+    {
+      "name": "thumb_05_rampage_concept__text",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_05_rampage_concept__text.svg",
+      "export": "assets/thumbnails/thumb_05_rampage_concept__text.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_05_rampage_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2355664
+    },
+    {
+      "name": "thumb_06_collection_concept__clean",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_06_collection_concept__clean.svg",
+      "export": "assets/thumbnails/thumb_06_collection_concept__clean.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_06_collection_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2600210
+    },
+    {
+      "name": "thumb_06_collection_concept__text",
+      "purpose": "thumbnails",
+      "source": "assets/thumbnails/thumb_06_collection_concept__text.svg",
+      "export": "assets/thumbnails/thumb_06_collection_concept__text.png",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "thumb_06_collection_concept",
+      "approval": "concept only: unimplemented feature/skin",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 2434007
+    },
+    {
+      "name": "icon_a_tiny_titan",
+      "purpose": "game-icons",
+      "source": "assets/game-icons/icon_a_tiny_titan.svg",
+      "export": "assets/game-icons/icon_a_tiny_titan.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "",
+      "approval": "concept; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 347369
+    },
+    {
+      "name": "icon_b_ultimate",
+      "purpose": "game-icons",
+      "source": "assets/game-icons/icon_b_ultimate.svg",
+      "export": "assets/game-icons/icon_b_ultimate.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "",
+      "approval": "concept; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 319421
+    },
+    {
+      "name": "icon_c_confrontation",
+      "purpose": "game-icons",
+      "source": "assets/game-icons/icon_c_confrontation.svg",
+      "export": "assets/game-icons/icon_c_confrontation.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "",
+      "approval": "concept; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 340082
+    },
+    {
+      "name": "icon_d_evolution",
+      "purpose": "game-icons",
+      "source": "assets/game-icons/icon_d_evolution.svg",
+      "export": "assets/game-icons/icon_d_evolution.png",
+      "dimensions": [
+        512,
+        512
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "",
+      "approval": "concept; owner approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 347493
+    },
+    {
+      "name": "banner_rampage__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_rampage__clean.svg",
+      "export": "assets/banners/banner_rampage__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "rampage",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 394825
+    },
+    {
+      "name": "banner_rampage__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_rampage__text.svg",
+      "export": "assets/banners/banner_rampage__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "rampage",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 401218
+    },
+    {
+      "name": "banner_rebirth__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_rebirth__clean.svg",
+      "export": "assets/banners/banner_rebirth__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "rebirth",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 379815
+    },
+    {
+      "name": "banner_rebirth__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_rebirth__text.svg",
+      "export": "assets/banners/banner_rebirth__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "rebirth",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 386938
+    },
+    {
+      "name": "banner_daily-wheel__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_daily-wheel__clean.svg",
+      "export": "assets/banners/banner_daily-wheel__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "daily-wheel",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 402463
+    },
+    {
+      "name": "banner_daily-wheel__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_daily-wheel__text.svg",
+      "export": "assets/banners/banner_daily-wheel__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "daily-wheel",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 408997
+    },
+    {
+      "name": "banner_new-animal__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_new-animal__clean.svg",
+      "export": "assets/banners/banner_new-animal__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "new-animal",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 401355
+    },
+    {
+      "name": "banner_new-animal__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_new-animal__text.svg",
+      "export": "assets/banners/banner_new-animal__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "new-animal",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 409685
+    },
+    {
+      "name": "banner_rare-skin__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_rare-skin__clean.svg",
+      "export": "assets/banners/banner_rare-skin__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "rare-skin",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 380936
+    },
+    {
+      "name": "banner_rare-skin__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_rare-skin__text.svg",
+      "export": "assets/banners/banner_rare-skin__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "rare-skin",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 389678
+    },
+    {
+      "name": "banner_training__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_training__clean.svg",
+      "export": "assets/banners/banner_training__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "training",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 383805
+    },
+    {
+      "name": "banner_training__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_training__text.svg",
+      "export": "assets/banners/banner_training__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "training",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 391872
+    },
+    {
+      "name": "banner_tournament__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_tournament__clean.svg",
+      "export": "assets/banners/banner_tournament__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "tournament",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 428558
+    },
+    {
+      "name": "banner_tournament__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_tournament__text.svg",
+      "export": "assets/banners/banner_tournament__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "tournament",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 437183
+    },
+    {
+      "name": "banner_collection__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_collection__clean.svg",
+      "export": "assets/banners/banner_collection__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "collection",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 406942
+    },
+    {
+      "name": "banner_collection__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_collection__text.svg",
+      "export": "assets/banners/banner_collection__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "collection",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 415251
+    },
+    {
+      "name": "banner_seasonal__clean",
+      "purpose": "banners",
+      "source": "assets/banners/banner_seasonal__clean.svg",
+      "export": "assets/banners/banner_seasonal__clean.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "seasonal",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 406062
+    },
+    {
+      "name": "banner_seasonal__text",
+      "purpose": "banners",
+      "source": "assets/banners/banner_seasonal__text.svg",
+      "export": "assets/banners/banner_seasonal__text.png",
+      "dimensions": [
+        1280,
+        400
+      ],
+      "format": "PNG (SVG source)",
+      "method": "native project-mesh render with original SVG composition",
+      "system": "seasonal",
+      "approval": "template; feature approval required",
+      "robloxAssetId": null,
+      "testedInGame": false,
+      "bytes": 414726
+    }
+  ]
+}
