@@ -71,3 +71,7 @@ Details: [[Animals and Training#7. Starter models (built 2026-12-06)]].
 | Editable scene and generators | `assets/source-files/`, `assets/renders/` | Existing authorized animal sources + exported Studio primitives | Textures packed in `.blend`; no source animal changed |
 
 The authoritative per-export inventory is `assets/branding/manifest.json` (244 entries). Roblox IDs remain null. See [[Graphical Asset Inventory]] and [[Graphical Style Guide]].
+
+## Discovery artwork — 6 December 2026
+
+Three square PNG icons and three wide JPEG thumbnails for the Roblox Home feed and game detail page. Built-in ImageGen used the project's animal and gym renders as references. The 512 px icons and 1920 × 1080 thumbnails have been reviewed at feed size. Original raster masters, prompts, export sizes, and alt text accompany the artwork. Owner selection and Roblox upload are pending. [Gallery](../../assets/branding/discovery/index.html) · [Manifest](../../assets/branding/discovery/manifest.json)

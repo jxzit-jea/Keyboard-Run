@@ -1,0 +1,101 @@
+{
+  "tool": "Built-in ImageGen",
+  "assets": [
+    {
+      "id": "icon-mouse-dash",
+      "title": "Mouse Dash",
+      "alt": "The pink-eared starter mouse leaps toward the viewer on turquoise.",
+      "source": "masters/icon-mouse-dash.png",
+      "file": "icons/icon-mouse-dash.png",
+      "size": [
+        512,
+        512
+      ],
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "bytes": 349810
+    },
+    {
+      "id": "icon-knuckle-bump",
+      "title": "Knuckle Bump",
+      "alt": "The mouse and gorilla meet paw to fist.",
+      "source": "masters/icon-knuckle-bump.png",
+      "file": "icons/icon-knuckle-bump.png",
+      "size": [
+        512,
+        512
+      ],
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "bytes": 326897
+    },
+    {
+      "id": "icon-wolf",
+      "title": "Wolf at Sunset",
+      "alt": "A blue-gray wolf raises its head in front of a golden sun.",
+      "source": "masters/icon-wolf.png",
+      "file": "icons/icon-wolf.png",
+      "size": [
+        512,
+        512
+      ],
+      "sourceSize": [
+        1254,
+        1254
+      ],
+      "bytes": 294299
+    },
+    {
+      "id": "wide-speed-gym",
+      "title": "Speed Gym",
+      "alt": "A wolf sprints on a slatted treadmill in the outdoor gym.",
+      "source": "masters/wide-speed-gym.png",
+      "file": "thumbnails/wide-speed-gym.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "bytes": 435440
+    },
+    {
+      "id": "wide-strength-gym",
+      "title": "Strength Gym",
+      "alt": "A gorilla curls a barbell while a small mouse looks up.",
+      "source": "masters/wide-strength-gym.png",
+      "file": "thumbnails/wide-strength-gym.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "bytes": 474915
+    },
+    {
+      "id": "wide-first-meeting",
+      "title": "First Meeting",
+      "alt": "A tiny mouse and a crouching gorilla meet on the training lawn.",
+      "source": "masters/wide-first-meeting.png",
+      "file": "thumbnails/wide-first-meeting.jpg",
+      "size": [
+        1920,
+        1080
+      ],
+      "sourceSize": [
+        1672,
+        941
+      ],
+      "bytes": 534425
+    }
+  ]
+}

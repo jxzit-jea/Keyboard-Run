@@ -1,0 +1,46 @@
+[
+  {
+    "id": "icon-knuckle-bump",
+    "prompt": "Original polished game key art for Beast Evolution. Use the attached project's models as exact character design references and reinterpret their action, camera and lighting. Square-studded chunky toy construction, flat block faces, bold faceted silhouette, crisp bright eyes. High-end stylized 3D game illustration, purposeful limited color palette with simplified background, readable at feed size. Full bleed, no type, numbers, logos, watermark, frame, panel layout, UI, currencies or new abilities. Keep character expressions and shapes readable even if downsampled. SQUARE 1:1 game icon. HERO IMAGE. Mouse and Gorilla touch knuckles in a tiny fist bump. Gorilla's large friendly head and shoulder dominate right half, leaning toward small but distinct mouse at lower left, ears pink and upright. Their touching fists at center. Gold backlight and simple luminous apricot-to-coral background, navy silhouettes, sharp teal reflected light. One clear gaze between the characters, playful sense of enormous scale. Three-quarter close crop, intentionally crop massive shoulder at edge. Retain brown gorilla muzzle and stepped gray crown. Mouse normal quadruped mouse anatomy reaching one forepaw. Composition should be instantly legible.",
+    "refs": [
+      "thumb_01_progression.png"
+    ]
+  },
+  {
+    "id": "icon-mouse-dash",
+    "prompt": "Original polished game key art for Beast Evolution. Use the attached project's models as exact character design references and reinterpret their action, camera and lighting. Square-studded chunky toy construction, flat block faces, bold faceted silhouette, crisp bright eyes. High-end stylized 3D game illustration, purposeful limited color palette with simplified background, readable at feed size. Full bleed, no type, numbers, logos, watermark, frame, panel layout, UI, currencies or new abilities. Keep character expressions and shapes readable even if downsampled. SQUARE 1:1 game icon. One charismatic tiny gray-brown block MOUSE accelerating straight toward the lens, face taking up over half the image, one pink forepaw foreshortened, two iconic stepped pink ears fully visible, single thin pink tail arcing behind. Big square glinting brown eyes, white whisker bars, playful determined expression. Silhouette on electric turquoise gradient with three diagonals of pale lemon reflected light, dark cyan deepest values. Painterly crisp-edged toy advertising photography. Remove platform and every other character. Minimal high-impact graphic contrast.",
+    "refs": [
+      "thumb_01_progression.png"
+    ]
+  },
+  {
+    "id": "icon-wolf",
+    "prompt": "Original polished game key art for Beast Evolution. Use the attached project's models as exact character design references and reinterpret their action, camera and lighting. Square-studded chunky toy construction, flat block faces, bold faceted silhouette, crisp bright eyes. High-end stylized 3D game illustration, purposeful limited color palette with simplified background, readable at feed size. Full bleed, no type, numbers, logos, watermark, frame, panel layout, UI, currencies or new abilities. Keep character expressions and shapes readable even if downsampled. SQUARE 1:1 game icon. The slate-blue and white wolf from the reference, shown as a bold near-profile bust looking up and left, ears erect, amber square eye sharply lit, squared white muzzle and layered white throat. Cold blue shadows against a vivid tangerine sun disk and deep purple sky. Crop chest at bottom and keep ears just inside top edge. More graphic than photographic, expressive, confident and highly recognizable at 50 px. Absolutely only one wolf, no mouse/gorilla, no moon, magic, lightning or trophies.",
+    "refs": [
+      "thumb_01_progression.png"
+    ]
+  },
+  {
+    "id": "wide-speed-gym",
+    "prompt": "Original polished game key art for Beast Evolution. Use the attached project's models as exact character design references and reinterpret their action, camera and lighting. Square-studded chunky toy construction, flat block faces, bold faceted silhouette, crisp bright eyes. High-end stylized 3D game illustration, purposeful limited color palette with simplified background, readable at feed size. Full bleed, no type, numbers, logos, watermark, frame, panel layout, UI, currencies or new abilities. Keep character expressions and shapes readable even if downsampled. WIDE LANDSCAPE 16:9 experience-detail and Roblox Home thumbnail. Outdoor sunny stud-world SPEED GYM. Hero is the white-chested slate-blue Wolf from image one sprinting on all fours on a block-built treadmill inspired by image two. Side-on three-quarter camera at belt height, camera on open side so face visible and paws visibly contact/slightly lift from the black moving slatted belt. Wolf fills central two thirds of frame. Frame with turquoise chassis, console ahead of wolf at far right lower than face; leave plenty of open blue behind ears. Simple defocused square-leaf trees, warm amber gym floor and cyan sky, a few motion ticks trailing toward left. Clear air around the face, no podium, just the single actual training activity. Keep important action in central 80 percent.",
+    "refs": [
+      "thumb_01_progression.png",
+      "thumb_03_training.png"
+    ]
+  },
+  {
+    "id": "wide-strength-gym",
+    "prompt": "Original polished game key art for Beast Evolution. Use the attached project's models as exact character design references and reinterpret their action, camera and lighting. Square-studded chunky toy construction, flat block faces, bold faceted silhouette, crisp bright eyes. High-end stylized 3D game illustration, purposeful limited color palette with simplified background, readable at feed size. Full bleed, no type, numbers, logos, watermark, frame, panel layout, UI, currencies or new abilities. Keep character expressions and shapes readable even if downsampled. WIDE LANDSCAPE 16:9 experience-detail and Roblox Home thumbnail. One vivid strength-training moment: the enormous slate gorilla from the project image does a controlled barbell curl at outdoor stud-world gym. Low frontal three-quarter view, hands wrapped around one continuous straight iron bar left/right of center anatomically correctly, teal faceted weight plates on each end. His bright face is fully visible above bar with the big brow and broad brown square muzzle; determined slight grin. Small pink-eared Mouse in foreground on a corner looking up in encouragement, legible against warm paved gym floor. Giant hero and bar read first. Sunlit golden backlight, blue-sky highlights on deep navy arms, a very soft gym rack in background, dramatic perspective with near bar end enlarged but no fish-eye. Simple composition, warm afternoon.",
+    "refs": [
+      "thumb_01_progression.png",
+      "thumb_03_training.png"
+    ]
+  },
+  {
+    "id": "wide-first-meeting",
+    "prompt": "Original polished game key art for Beast Evolution. Use the attached project's models as exact character design references and reinterpret their action, camera and lighting. Square-studded chunky toy construction, flat block faces, bold faceted silhouette, crisp bright eyes. High-end stylized 3D game illustration, purposeful limited color palette with simplified background, readable at feed size. Full bleed, no type, numbers, logos, watermark, frame, panel layout, UI, currencies or new abilities. Keep character expressions and shapes readable even if downsampled. WIDE LANDSCAPE 16:9 title-free Roblox game-page cover, imaginative and emotionally warm key illustration. Story beat: the project's tiny mouse meets the massive gentle gorilla for the first time on the sunny green studded training lawn. Very low viewpoint over mouse's shoulder (foreground left), stepped pink ears, thin pink tail and white whiskers in rim light, looking up. Gorilla crouches right and lowers face to mouse eye level; their gazes meet across central gap; huge slab-like forearm rests on the ground. Medium-close so BOTH read immediately in thumbnail. Blocky trees and cobalt sky frame soft sunlit opening, grass tilts in perspective. No action streaks or floating objects. Rich chartreuse grass, cream sun, blue-gray gorilla and a repeated small pink accent. Warm animated-film storytelling in the actual blocky game world.",
+    "refs": [
+      "thumb_01_progression.png"
+    ]
+  }
+]
