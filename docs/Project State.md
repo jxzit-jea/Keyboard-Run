@@ -18,6 +18,7 @@ Proposed order. The project owner confirms scope in [[Game Design]]. Phases in [
 - [ ] M0 approved by project owner
 - [x] P0a Phase 0 pre-production docs drafted (2026-12-06, #65)
 - [x] Hub greybox v0 built in Studio on the owner's request (2026-12-06, [[World Art and UI#6. Hub greybox v0 (built 2026-12-06)]])
+- [x] Hub detail pass v1 + ambient VFX + clash burst template in Studio (2026-12-06, [[World Art and UI#7. Detail pass v1 and ambience (built 2026-12-06)]], [[VFX]])
 - [ ] P0b Owner review of Phase 0 proposals and visual references
 - [ ] P1 Combat prototype (one ring, 3 animals, clash resolver)
 - [ ] P2 Animals and training

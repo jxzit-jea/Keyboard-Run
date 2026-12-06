@@ -32,8 +32,9 @@ All three are equal, general-purpose development agents working on the single br
 
 ## All documents
 - [[Project State]] - status, milestones, blockers
+- [[Topic Index]] - every topic and the note that covers it
 - [[Game Design]] - what we are building
-- Beast Evolution design: [[Combat and Clash]] · [[Animals and Training]] · [[Progression and Economy]] · [[World Art and UI]] · [[Branding and Discovery]] · [[Technical Architecture]] · [[Roadmap]] · [[Asset Registry]]
+- Beast Evolution design: [[Combat and Clash]] · [[Animals and Training]] · [[Progression and Economy]] · [[World Art and UI]] · [[Branding and Discovery]] · [[Technical Architecture]] · [[Roadmap]] · [[Asset Registry]] · [[VFX]]
 - Research: [[Market Research]] · [[Environment and Capabilities]] · archive: [[Archive/Keyboard Run Gameplay]]
 - [[Architecture]] - code layout, Rojo, runtime rules, places
 - [[API Contracts]] - shared interfaces

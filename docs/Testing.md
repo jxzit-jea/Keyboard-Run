@@ -62,3 +62,18 @@ Measured: GitHub issue listings lag 2-10 s behind writes (D-012).
 - Claude Desktop (Free) loads keyboard-run next to their Filesystem and Roblox Studio servers; verification prompt from [[Agent Start Prompt]].
 - A real message and task hand-off between two different people.
 - Claude Code loading `.mcp.json` on Agent 1's next session (needs one approval click).
+
+
+### 2026-12-06 Hub detail pass and VFX (Agent 1, #65), Studio place 122567182970660
+Data checks only: Studio screenshots were black, nothing was looked at by eye. No playtest (no gameplay code exists).
+
+| Check | How | Result |
+| --- | --- | --- |
+| All 20 effect textures load | `ContentProvider:PreloadAsync` per texture | PASS (after fixing 5 ids missing the `rbxassetid://` prefix) |
+| Pull-up pack mesh ids usable | `CreateMeshPartAsync`, `insert_asset` | FAIL: not loadable, import needed |
+| Clash template complete | count emitters + light | PASS: 6 emitters + 1 light, all `Rate = 0` with `EmitCount` |
+| Particle budget | sum of `Rate` and `Rate x Lifetime` | ~234/s island-wide, ~294 alive at most |
+| New collidable parts blocking paths | `GetPartsInPart` vs the rest of the map | PASS: only intended contacts (bridge on pond rim, brazier stands in wall seams) |
+| Braziers resting on something | downward raycast | first build FAIL (floating 11 studs), fixed with stands to the ground |
+| Grass only on bare ground | 5 raycasts per tuft must hit `Ground` | PASS by construction (220 placed, 422 tries) |
+| Place saved | `save_place` | PASS: Team Create version 21 |

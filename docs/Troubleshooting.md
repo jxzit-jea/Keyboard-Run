@@ -43,4 +43,10 @@ Pull first (GitHub Desktop > Fetch origin > Pull, or `pull_latest_changes`). Liv
 ## Roblox Studio MCP stopped working
 The installer never edits other servers. Compare with the backup next to the config (`claude_desktop_config.json.bak-<date>`), and restore it if needed.
 
+## Studio MCP screenshots are black
+`screen_capture` returns a black frame when the Studio viewport is hidden or minimised. Bring Studio to the front with the 3D view visible and try again. Until then, verify builds with read-only Luau audits (positions, overlaps, counts) and say in the log that nothing was checked by eye.
+
+## A pack's meshes or model will not load through Studio MCP
+Mesh ids uploaded by another creator can fail (`insert_asset` 404, `CreateMeshPartAsync` "Failed to load mesh asset"). Image ids usually load. Import the pack's GLB files with Studio's 3D Importer (or drag the `.rbxm` in) by hand; see [[Asset Registry#Packs 2026-12-06 (Agent 1)]].
+
 Related: [[Onboarding]], [[Agent Start Prompt]], [[Coordination]].

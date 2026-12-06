@@ -42,6 +42,9 @@ Status legend: **working** = a real call succeeded; **installed** = present on d
 | LihFolk Vault V2 | working | 1,300+ notes in `docs/LihFolk Vault V2/`; used for combat, hitbox, data and leaderboard guidance |
 | LihFolk skills (`lihfolk:*`, `roblox-dev:*`) | available | Systems, UI kit, VFX, audit and asset-pack skills; not run this session |
 | LihFolk Asset Pack | not verified | Location not configured on this computer; check with `lihfolk:assets` |
+| Owner packs (stud voxel, treadmills, pull-up bars, icons) | installed 2026-12-06 | Extracted to `Documents/LihFolk Packs/`; skills `lihfolk-stud-voxel` and `folk-treadmills` copied to `~/.claude/skills/` (listed from the next session). Licenses and what loads: [[Asset Registry#Packs 2026-12-06 (Agent 1)]] |
+| vfxmith (`vfxmith:*`) | working | Texture shortlist and pro-effect references used for the clash burst ([[VFX]]) |
+| Studio `insert_asset` / `CreateMeshPartAsync` | limited | Mesh ids owned by another creator fail (404 / "Failed to load mesh asset"); local GLB and `.rbxm` files cannot be loaded by MCP: a person uses the 3D Importer or drags the file in |
 
 ### Research
 | Tool | Status | Evidence |

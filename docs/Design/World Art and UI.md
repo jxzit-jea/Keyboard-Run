@@ -89,3 +89,27 @@ Hooks for scripts (CollectionService tags and attributes): see [[API Contracts#W
 Measured 2026-12-06 (read-only Luau audit): 1,206 instances, 932 parts, 451 shadow casters, 1 light; 0 floating support parts; 4 spawns clear; straight walk lines from spawn to rings, Speed Gym, east lane, leaderboards and the Rampage gate unobstructed. **Not verified visually:** Studio screenshots returned a black frame (viewport hidden), so no composition or phone-aspect check yet.
 
 Old Keyboard Run objects (Baseplate, SportsCar, GreenTree) were moved, not deleted, to `ServerStorage.Archive_KeyboardRun`.
+
+
+## 7. Detail pass v1 and ambience (built 2026-12-06)
+Agent 1, on the owner's request ("more details everywhere and good VFX"). Studio-managed, same place, saved as version 21.
+
+Research used (2026-12-06):
+- Simulator hubs: landmarks and coloured districts for wayfinding, no empty dead space, more greenery (trees, grass, flowers), a pond with a bridge to fill space; keep colours from clashing ([DevForum: map building for simulators](https://devforum.roblox.com/t/a-beginners-guide-to-simulators-chapter-2-map-building/630444/4), [DevForum: what to add to fill space](https://devforum.roblox.com/t/what-should-i-add-to-fill-space-simulator-map/592273), [map-design guide](https://skills.sh/taozhuo/game-dev-skills/map-design)).
+- Fight venues: even light with extra light over the ring (overhead spotlights), stands so the arena does not look empty, screens near the ring corners ([DevForum: boxing arena feedback](https://devforum.roblox.com/t/i-need-some-feedback-on-my-low-poly-boxing-arena/602622)).
+- VFX limits: [[VFX#1. Rules]].
+
+| Added | Where | Notes |
+|---|---|---|
+| Ring stands | `Map.Detail.RingStands` | 3 double-sided stands in the gaps between rings, 1 at each end; rows rise away from the ring; seats in the 4 zone colours |
+| Ring light gantries | `Map.Detail.RingLights` | 2 poles behind each ring screen, beam and arm to a lamp housing over the canvas, one downward SpotLight per ring (no shadows) |
+| Rampage braziers | `Map.Detail.RampageBraziers` | the 13 bare neon torch cubes are now bowls with rim, glowing coals, flame particles, a stand to the ground and an orange light (the old cubes stay as invisible anchors). The stands pass through the wall seams |
+| Lamp cages | `Map.Decor.Lamp` | 20 lamps: bulb inside 4 bars + plate, warm PointLight |
+| Grove bridge | `Map.Detail.GroveBridge` | arched plank bridge with rails across the pond |
+| Spawn flags | `Map.Detail.SpawnFlags` | 4 flagpoles in the zone colours at the plaza corners |
+| Grass tufts | `Map.Detail.GrassTufts` | 220 three-blade tufts on bare ground only (ray-checked), non-colliding, no shadows |
+| Ambient effects | `Map.FX` | see [[VFX#3. Ambient zone effects (built 2026-12-06)]] |
+
+Measured after the pass (Luau audit): `Workspace.Map` 1,910 parts, 708 shadow casters, 39 lights (17 new). No new collidable part blocks a path; overlaps found are intended contacts (bridge on the pond rim, brazier stands in wall seams). **Not checked by eye** (black screenshots): composition, light levels and effect sizes need a look in Studio.
+
+Next art steps (proposal): replace greybox props with stud-voxel pipeline models (trees, rocks, lamps, fences, gym machines) once someone can import GLBs; import the treadmill and pull-up kits for the gyms; the owner's references decide the final look.

@@ -22,9 +22,28 @@ Scope searched: the repository (`assets/`, `src/`), the Studio place connected o
 **Result:** no existing animal models, skins, rigs, animations, textures, audio or UI assets. Everything for Beast Evolution must be created.
 
 ## Not yet checked
+## Packs 2026-12-06 (Agent 1)
+Four packs the owner gave Agent 1 on 2026-12-06 and stated are trusted. Extracted on Agent 1's computer only, in `Documents/LihFolk Packs/` (outside the repository). **The pack files are not committed**: the treadmill license forbids redistribution, and the others carry no license. The two skills are installed in Agent 1's `~/.claude/skills/`. Other agents get them from the owner, not from git.
+
+| Pack | Contents | License | What works in our place | Status |
+|---|---|---|---|---|
+| LihFolk Stud Voxel Pack (`lihfolk-stud-voxel` skill) | Headless Blender pipeline for stud/voxel critters, bosses, buildings, props and terrain; 25 examples (duck, fox, red panda, rhino, mammoth, croc, dragon...), prop builder (Oak, Pine, Bush, Rocks, Well, Lamp, Fence, Gym...), Roblox Luau builder/animator references | no license file | Outputs are GLB files: they need Studio's 3D Importer or an upload. Studio MCP cannot import local files | usable as a pipeline; prototype animals start from its critter rig |
+| folk-treadmills (skill + asset pack) | 512 treadmill kit GLBs (rigged, animated parts), `treadmill_set.blend`, Luau rig/animator/VFX modules, VFX textures, belt images | proprietary: use in our own games allowed, output is ours, **no redistribution** of the skill files | Meshes not uploaded: needs a 3D Importer pass by a person | usable after import |
+| Folk Pull-up Bar Pack | 50 bars (Common to Secret) as `FolkPullupPack.rbxm`, kit GLBs, Luau modules (rig, animator, VFX, player pose), 43 VFX textures | no license file | The 43 VFX image ids **load** in our place and are used in [[VFX]]. The 50 mesh ids **do not** (fetch fails / 404), so the `.rbxm` meshes will likely not show either: re-import the GLBs | VFX textures in use; meshes need import |
+| FOLK Icon Pack | 256 px PNG icons: Currency and Items (691), Eggs (150), Emojis (224), Keyboard Keys (1825), Menu and Controls (514), Ranks (727) | Ranks and Keyboard Keys: CC0 (RhosGFX). Other folders: **no license**, check before release | Not uploaded yet; for the UI pass | Ranks and keys usable; others unknown license |
+
+Items built in Studio from them:
+| Asset | Location | Source | Status |
+|---|---|---|---|
+| Clash burst template | `ReplicatedStorage.VFX.Clash` | Agent 1, vfxmith texture shortlist + pack `cube` image | needs work (not checked by eye) |
+| Ambient zone effects (44 emitters) | `Workspace.Map.FX` | Agent 1, pull-up pack VFX images | needs work (not checked by eye) |
+| Detail pass v1 (stands, ring light gantries, braziers, lamp cages, bridge, flags, 220 grass tufts) | `Workspace.Map.Detail` | Agent 1, original parts | needs work (placeholder art) |
+
+## Not yet checked
 - Agents 2 and 3 computers and any Studio places they have.
 - The LihFolk Asset Pack (if installed: `lihfolk:assets`); check its license per item before use.
 - The owner's Roblox inventory / group assets.
+- Whether the owner can upload the pull-up and treadmill meshes under the group, so all three agents see them.
 
 ## Template for new rows
 `| Name | path or asset id | format | creator + license | animal / system | tris, texture size | rig family, clips | status |`
