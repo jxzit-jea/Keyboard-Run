@@ -61,3 +61,31 @@ Mobile: attack button bottom right ≥ 120 px, thumbstick left, nothing importan
 4. Beginner ring vs a **clearly labelled training dummy** ("Practice Bot", never shown as a player): teaches move, attack, clash (the dummy attacks back slowly).
 5. First real reward from the dummy fight (small, one-time), then pointer to the ring row and the animal hall.
 Target: first attack within 60 s of joining.
+
+## 6. Hub greybox v0 (built 2026-12-06)
+Built by Agent 1 on the owner's request in the Studio place "ROCK, PAPER,SCISSOR, GROW" (placeId 122567182970660) under `Workspace.Map`. Studio-managed (not in Rojo). Layout and placeholders only: final art waits for the owner's references. Not saved to Roblox by the agent unless the owner asks.
+
+Built from Roblox parts with `SurfaceType.Studs` tops (no texture asset ids). Island 480 x 520 studs, ground top at y = 0, spawn plaza at the origin facing -Z (toward the rings).
+
+| Zone (folder) | Centre (x, z) | Contents |
+|---|---|---|
+| `01_Layout` | 0, 40 | Ground, shore, sea (non-colliding), avenues, spawn plaza, 4 `SpawnLocation`s |
+| `Rings` | x -96/-32/32/96, z -140 | 4 boxing-style rings (Beginner, Standard, Advanced, Open), join pads, screens, fighter marks, invisible `Barrier`; hero `ArenaGate` arch at z -78 |
+| `SpeedGym` | -185, 50 | 5 treadmills (tiers I-V), use pads on the avenue side |
+| `StrengthGym` | -185, -50 | 5 weight racks (tiers I-V) |
+| `CompanionGrove` | -160, 205 | AFK zone volume, pond, benches, pet beds, trees, flowers |
+| `DailyWheel` | 46, -18 | 8-slice wheel facing spawn, pointer, pedestal |
+| `Leaderboards` | 0, 165 | Boards: Most Coins, Most Wins, Rebirths (panels face spawn) |
+| `RebirthShrine` | 160, 205 | Stepped platform, neon crystal altar, 6 pillars |
+| `Shops` | 185, +/-50 | Skin Shop and Premium stalls, 3 display pedestals each |
+| `AnimalHall` | 70, 70 | Collection hall, 12 tiered display pedestals |
+| `RampageArena` | 0, 248 | Round walled arena, gate facing spawn, boss mark, countdown board |
+| `Decor` | island rim | 70 seeded trees, rock and bush clumps, 20 lamps |
+
+Lighting: LihFolk "bright cartoon" preset (ClockTime 13.5, Brightness 2.5, Atmosphere 0.25/0.1/0.5, ColorCorrection contrast 0.08 saturation 0.15, Bloom 0.5, DepthOfField disabled).
+
+Hooks for scripts (CollectionService tags and attributes): see [[API Contracts#World tags v0]].
+
+Measured 2026-12-06 (read-only Luau audit): 1,206 instances, 932 parts, 451 shadow casters, 1 light; 0 floating support parts; 4 spawns clear; straight walk lines from spawn to rings, Speed Gym, east lane, leaderboards and the Rampage gate unobstructed. **Not verified visually:** Studio screenshots returned a black frame (viewport hidden), so no composition or phone-aspect check yet.
+
+Old Keyboard Run objects (Baseplate, SportsCar, GreenTree) were moved, not deleted, to `ServerStorage.Archive_KeyboardRun`.
