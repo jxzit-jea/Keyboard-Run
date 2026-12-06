@@ -7,6 +7,8 @@ local ReplicatedStorage = game:GetService("ReplicatedStorage")
 local EVENTS = {
 	"StopTraining", -- client -> server: no payload; can only end the sender's session.
 	"ChooseAnimal", -- client -> server: (species: string). Server validates and turns the player into that animal.
+	-- PROPOSED (#84), no server handler yet: the client only fires it when the server offered RebirthSkinChoices.
+	"ChooseRebirthSkin", -- client -> server: (choice: "Animal:Skin"). Must be one of the offered choices; once per rebirth.
 }
 
 local Remotes = {}

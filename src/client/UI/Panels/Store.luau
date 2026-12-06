@@ -26,11 +26,16 @@ local function clear(frame: Instance, handles: { any })
 	end
 end
 
-local function itemCard(parent: Instance, title: string, sub: string, accent: Color3, order: number): Frame
+-- `look` is a rarity name (full rarity treatment: border, pips colour, glow, shine) or a plain accent colour.
+local function itemCard(parent: Instance, title: string, sub: string, look: string | Color3, order: number): Frame
 	local f = Kit.make("Frame", { BackgroundColor3 = C.Card, LayoutOrder = order }, parent)
 	Kit.round(f, 16)
-	Kit.stroke(f, accent, 3)
-	Kit.make("UIGradient", { Rotation = 90, Color = ColorSequence.new(accent:Lerp(C.Card, 0.6), C.CardDark) }, f)
+	if typeof(look) == "string" then
+		Kit.rarity(f, look, 16)
+	else
+		Kit.stroke(f, look, 3)
+		Kit.make("UIGradient", { Rotation = 90, Color = ColorSequence.new(look:Lerp(C.Card, 0.6), C.CardDark) }, f)
+	end
 	Kit.text(f, title, { Size = UDim2.new(1, -12, 0, 28), Position = UDim2.new(0, 6, 1, -78) })
 	Kit.text(f, sub, {
 		Font = Theme.BodyFont,
@@ -72,7 +77,7 @@ return function(ctx: any)
 		if tab == "Skins" then
 			for i, skin in def.Skins do
 				local equipped = ctx.player:GetAttribute("Animal") == def.Id
-				local card = itemCard(content, skin, if equipped then "Owned · Equipped" else "Owned · free base look", Theme.Rarity.Common, i)
+				local card = itemCard(content, skin, if equipped then "Owned · Equipped" else "Owned · free base look", "Common", i)
 				local stage = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, -12, 0, 130), Position = UDim2.fromOffset(6, 6) }, card)
 				local h = Preview.new(stage, def.Id, { Spin = true })
 				if h then
@@ -81,9 +86,9 @@ return function(ctx: any)
 					Kit.text(stage, "?", { TextColor3 = C.InkDim, Size = UDim2.fromScale(0.5, 0.8), Position = UDim2.fromScale(0.25, 0.1) })
 				end
 			end
-			local earn = itemCard(content, "Coin skins", "In design. Bought with coins, looks only.", Theme.Rarity.Rare, 50)
+			local earn = itemCard(content, "Coin skins", "In design. Bought with coins, looks only.", "Rare", 50)
 			Kit.icon(earn, Theme.Icon.Money, UDim2.fromOffset(80, 80), UDim2.new(0.5, 0, 0, 24), Vector2.new(0.5, 0))
-			local rare = itemCard(content, "Rebirth skins", "Exclusive. Chosen after each rebirth.", Theme.Rarity.RebirthExclusive, 51)
+			local rare = itemCard(content, "Rebirth skins", "Exclusive. Chosen after each rebirth.", "RebirthExclusive", 51)
 			Kit.icon(rare, Theme.RarityBadge.RebirthExclusive, UDim2.fromOffset(80, 80), UDim2.new(0.5, 0, 0, 24), Vector2.new(0.5, 0))
 		elseif tab == "Accessories" then
 			for i, slot in def.Slots do
@@ -130,15 +135,15 @@ return function(ctx: any)
 	local shop = Kit.panel(ctx.gui, "Shop", Theme.Icon.Shop, C.Green)
 	local shopTab = "Animals"
 	local shopHandles: { any } = {}
-	local shopGrid = Kit.grid(shop.Body, UDim2.fromOffset(210, 290), UDim2.new(1, 0, 1, -82), UDim2.fromOffset(0, 52))
-	Kit.text(shop.Body, "Premium items are optional and never decide fights. Prices come from Roblox when on sale.", {
-		Font = Theme.BodyFont,
-		TextColor3 = C.InkDim,
-		Size = UDim2.new(1, 0, 0, 22),
-		Position = UDim2.new(0, 0, 1, -24),
-	})
+	local shopGrid = Kit.grid(shop.Body, UDim2.fromOffset(210, 290), UDim2.new(1, 0, 1, -86), UDim2.fromOffset(0, 52))
+	-- currency legend: coins (earned, gold) and Robux (optional, green) never look alike
+	local legend = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 0, 26), Position = UDim2.new(0, 0, 1, -28) }, shop.Body)
+	Kit.icon(legend, Theme.Icon.Money, UDim2.fromOffset(26, 26))
+	Kit.text(legend, "Coins: earned by playing", { Font = Theme.BodyFont, TextColor3 = C.Gold, Size = UDim2.new(0.3, 0, 1, 0), Position = UDim2.fromOffset(30, 0), TextXAlignment = Enum.TextXAlignment.Left, MaxText = 15 })
+	Kit.pill(legend, "R$", C.Robux, UDim2.fromOffset(34, 22), UDim2.new(0.33, 0, 0, 2))
+	Kit.text(legend, "Robux: optional, looks only, never decides fights", { Font = Theme.BodyFont, TextColor3 = C.InkDim, Size = UDim2.new(0.6, 0, 1, 0), Position = UDim2.new(0.33, 40, 0, 0), TextXAlignment = Enum.TextXAlignment.Left, MaxText = 15 })
 	local refreshShop: () -> ()
-	local selectShopTab = Kit.tabs(shop.Body, { "Animals", "Cosmetics", "Bundles" }, function(name)
+	local selectShopTab = Kit.tabs(shop.Body, { "Animals", "Skins", "Cosmetics", "Passes", "Bundles" }, function(name)
 		shopTab = name
 		if refreshShop then
 			refreshShop()
@@ -148,10 +153,14 @@ return function(ctx: any)
 	refreshShop = function()
 		clear(shopGrid, shopHandles)
 		if shopTab ~= "Animals" then
-			local card = itemCard(shopGrid, if shopTab == "Cosmetics" then "Accessories & auras" else "Bundles",
-				"Coming later. Products and prices need owner approval.", C.Green, 1)
-			Kit.icon(card, if shopTab == "Cosmetics" then Theme.Icon.Accessories else Theme.Icon.RareReward,
-				UDim2.fromOffset(100, 100), UDim2.new(0.5, 0, 0, 40), Vector2.new(0.5, 0))
+			local EMPTY = {
+				Skins = { Theme.Icon.Skins, "Coin skins: in design", "Skins you buy with coins. Looks only. They appear here once the skin roster and prices are approved." },
+				Cosmetics = { Theme.Icon.Accessories, "Accessories & auras: in design", "Fixed-content Robux cosmetics. No products or prices exist yet, so nothing is for sale." },
+				Passes = { Theme.Icon.Shop, "Gamepasses: none on sale", "Gamepass products (such as the Dragon) show here with their real Roblox price once the owner creates them." },
+				Bundles = { Theme.Icon.Crates, "Bundles: in design", "Only fixed-content bundles are planned. Paid random rewards are not enabled." },
+			}
+			local e = EMPTY[shopTab]
+			Kit.empty(shopGrid, e[1], e[2], e[3], UDim2.fromOffset(210, 290))
 			return
 		end
 		local order = 0
@@ -161,7 +170,7 @@ return function(ctx: any)
 				continue
 			end
 			order += 1
-			local card = itemCard(shopGrid, def.DisplayName, ctx.unlockText(def), Theme.Rarity[def.Rarity] or C.Green, order)
+			local card = itemCard(shopGrid, def.DisplayName, ctx.unlockText(def), def.Rarity, order)
 			local stage = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, -12, 0, 140), Position = UDim2.fromOffset(6, 6) }, card)
 			local h = Preview.new(stage, def.Id, { Spin = true })
 			if h then
@@ -171,7 +180,7 @@ return function(ctx: any)
 			end
 			local buy = Kit.button(card, {
 				Text = "NOT ON SALE",
-				Color = C.Green,
+				Color = C.Robux,
 				Dark = C.GreenDark,
 				Size = UDim2.new(1, -16, 0, 40),
 				Position = UDim2.new(0, 8, 0, 150),

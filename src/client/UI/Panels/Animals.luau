@@ -83,11 +83,7 @@ return function(ctx: any)
 			LayoutOrder = order,
 		}, grid)
 		Kit.round(b, 16)
-		Kit.stroke(b, rarity, 3)
-		Kit.make("UIGradient", {
-			Rotation = 90,
-			Color = ColorSequence.new(rarity:Lerp(C.Card, 0.55), C.CardDark),
-		}, b)
+		Kit.rarity(b, def.Rarity, 16)
 		local stage = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, -12, 0, 124), Position = UDim2.fromOffset(6, 6) }, b)
 		local h = Preview.new(stage, def.Id, { Spin = false })
 		if h then
@@ -96,21 +92,26 @@ return function(ctx: any)
 			Kit.text(stage, "?", { TextColor3 = rarity, Size = UDim2.fromScale(0.6, 0.7), Position = UDim2.fromScale(0.2, 0.05) })
 			Kit.text(stage, "IN PRODUCTION", { TextColor3 = C.InkDim, Size = UDim2.new(1, 0, 0, 18), Position = UDim2.new(0, 0, 1, -20) })
 		end
-		Kit.text(b, def.DisplayName, { Size = UDim2.new(1, -12, 0, 30), Position = UDim2.fromOffset(6, 132) })
-		Kit.text(b, string.upper(def.Rarity), { TextColor3 = rarity, Size = UDim2.new(0.6, 0, 0, 20), Position = UDim2.fromOffset(8, 166), TextXAlignment = Enum.TextXAlignment.Left })
-		Kit.text(b, def.SizeClass, { Font = Theme.BodyFont, TextColor3 = C.InkDim, Size = UDim2.new(0.42, 0, 0, 16), Position = UDim2.new(0.56, 0, 0, 168), TextXAlignment = Enum.TextXAlignment.Right })
+		Kit.text(b, def.DisplayName, { Size = UDim2.new(1, -12, 0, 30), Position = UDim2.fromOffset(6, 128), MaxText = 26 })
+		Kit.text(b, string.upper(def.Rarity), { TextColor3 = rarity, Size = UDim2.new(0.6, 0, 0, 18), Position = UDim2.fromOffset(8, 160), TextXAlignment = Enum.TextXAlignment.Left, MaxText = 16 })
+		Kit.text(b, def.SizeClass, { Font = Theme.BodyFont, TextColor3 = C.InkDim, Size = UDim2.new(0.42, 0, 0, 16), Position = UDim2.new(0.56, 0, 0, 161), TextXAlignment = Enum.TextXAlignment.Right, MaxText = 14 })
+		Kit.pips(b, def.Rarity, 11).Position = UDim2.fromOffset(8, 182)
 		Kit.icon(b, Theme.RarityBadge[def.Rarity] or "", UDim2.fromOffset(30, 30), UDim2.new(1, -4, 0, 4), Vector2.new(1, 0))
 		local status = statusOf(def)
-		local icon = if status == "Equipped" then Theme.Icon.Equipped elseif status == "Owned" then Theme.Icon.Unlocked else Theme.Icon.Locked
-		Kit.icon(b, icon, UDim2.fromOffset(34, 34), UDim2.fromOffset(2, 2))
-		if status == "Locked" then
-			stage.BackgroundTransparency = 1
+		if status == "Equipped" then
+			Kit.pill(b, "EQUIPPED", C.GreenDark, UDim2.fromOffset(90, 22), UDim2.fromOffset(6, 6))
+		elseif status == "Locked" then
+			Kit.icon(b, Theme.Icon.Locked, UDim2.fromOffset(34, 34), UDim2.fromOffset(2, 2))
 			if h then
 				h.Frame.ImageColor3 = Color3.fromRGB(90, 95, 120) -- dim locked animals, still inspectable
 			end
+		else
+			Kit.icon(b, Theme.Icon.Unlocked, UDim2.fromOffset(30, 30), UDim2.fromOffset(4, 4))
 		end
-		if def.RebirthRequired and ctx.wins(def.Id) > 0 then
-			Kit.icon(b, Theme.Icon.Victory, UDim2.fromOffset(26, 26), UDim2.new(1, -6, 1, -6), Vector2.new(1, 1))
+		if def.Unlock.Type == "Gamepass" then
+			Kit.pill(b, "PREMIUM", C.Robux, UDim2.fromOffset(76, 20), UDim2.new(1, -6, 1, -6), Vector2.new(1, 1))
+		elseif def.RebirthRequired and ctx.wins(def.Id) > 0 then
+			Kit.icon(b, Theme.Icon.Victory, UDim2.fromOffset(28, 28), UDim2.new(1, -6, 1, -4), Vector2.new(1, 1))
 		end
 		b.Activated:Connect(function()
 			showProfile(def.Id)
@@ -158,7 +159,27 @@ return function(ctx: any)
 	local profileId: string? = nil
 	local left = Kit.make("Frame", { BackgroundColor3 = C.PanelDark, Size = UDim2.new(0.44, 0, 1, 0) }, profileView)
 	Kit.round(left, 18)
+	Kit.texture(left, Theme.Texture.Studs, 48, 0.93, nil, 18)
 	local leftStroke = Kit.stroke(left, C.Gold, 3)
+	local profileGlow = Kit.make("ImageLabel", {
+		BackgroundTransparency = 1,
+		Image = Theme.Texture.Glow,
+		ImageTransparency = 0.45,
+		AnchorPoint = Vector2.new(0.5, 0.5),
+		Position = UDim2.fromScale(0.5, 0.48),
+		Size = UDim2.fromScale(1.1, 0.85),
+		ZIndex = 0,
+	}, left)
+	Kit.make("ImageLabel", { -- contact shadow under the model
+		BackgroundTransparency = 1,
+		Image = Theme.Texture.Disc,
+		ImageColor3 = Color3.new(0, 0, 0),
+		ImageTransparency = 0.6,
+		AnchorPoint = Vector2.new(0.5, 0.5),
+		Position = UDim2.fromScale(0.5, 0.8),
+		Size = UDim2.fromScale(0.7, 0.09),
+		ZIndex = 0,
+	}, left)
 	local stage = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, 0, 1, -40) }, left)
 	local placeholder = Kit.text(stage, "?\nIN PRODUCTION", { TextColor3 = C.InkDim, Size = UDim2.fromScale(0.7, 0.5), Position = UDim2.fromScale(0.15, 0.25) })
 	Kit.text(left, "Drag to rotate", { Font = Theme.BodyFont, TextColor3 = C.InkDim, Size = UDim2.new(1, 0, 0, 20), Position = UDim2.new(0, 0, 1, -30) })
@@ -218,6 +239,8 @@ return function(ctx: any)
 		end
 		local rarity = Theme.Rarity[def.Rarity] or C.Grey
 		leftStroke.Color = rarity
+		profileGlow.ImageColor3 = rarity
+		profileGlow.Visible = Kit.effectsOn()
 		badge.Image = Theme.RarityBadge[def.Rarity] or ""
 		nameLabel.Text = string.upper(def.DisplayName)
 		nameLabel.TextColor3 = rarity

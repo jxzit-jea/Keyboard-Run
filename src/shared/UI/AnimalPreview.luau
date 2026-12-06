@@ -31,7 +31,7 @@ end
 
 export type Handle = { Frame: ViewportFrame, Destroy: (self: Handle) -> () }
 
-function Preview.new(parent: Instance, id: string, opts: { Spin: boolean?, Drag: boolean?, Size: UDim2?, Position: UDim2? }?): Handle?
+function Preview.new(parent: Instance, id: string, opts: { Spin: boolean?, Drag: boolean?, Size: UDim2?, Position: UDim2?, Yaw: number?, Zoom: number? }?): Handle?
 	local t = template(id)
 	if not t then
 		return nil
@@ -54,8 +54,8 @@ function Preview.new(parent: Instance, id: string, opts: { Spin: boolean?, Drag:
 
 	local center, size = model:GetBoundingBox()
 	local radius = size.Magnitude / 2
-	local dist = radius / math.sin(math.rad(FOV / 2)) * 0.92
-	local yaw = math.rad(200) -- front three-quarter view (animals face -Z)
+	local dist = radius / math.sin(math.rad(FOV / 2)) * 0.92 * (o.Zoom or 1) -- Zoom < 1 frames tighter
+	local yaw = math.rad(o.Yaw or 200) -- default: front three-quarter view (animals face -Z); 270/90 = side profiles
 	local function place()
 		cam.CFrame = CFrame.new(center.Position) * CFrame.Angles(0, yaw, 0) * CFrame.Angles(PITCH, 0, 0) * CFrame.new(0, 0, dist)
 	end

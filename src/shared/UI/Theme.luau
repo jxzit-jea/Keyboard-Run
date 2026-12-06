@@ -26,6 +26,32 @@ Theme.Color = {
 	GreyDark = Color3.fromRGB(70, 76, 96),
 	Purple = Color3.fromRGB(170, 110, 255),
 	PurpleDark = Color3.fromRGB(90, 50, 160),
+	Cyan = Color3.fromRGB(80, 240, 230),
+	CyanDark = Color3.fromRGB(20, 130, 140),
+	Orange = Color3.fromRGB(255, 140, 50),
+	OrangeDark = Color3.fromRGB(170, 70, 20),
+	Shade = Color3.fromRGB(6, 8, 18), -- menu backdrop
+	Robux = Color3.fromRGB(0, 176, 111), -- Robux prices: always green, never gold, so they never look like coins
+}
+
+-- Design tokens (docs/Design/UI Design System.md). Offsets are in 1280x720 design pixels; HUD UIScale adapts them.
+Theme.Space = { XS = 4, S = 8, M = 12, L = 16, XL = 24 }
+Theme.Radius = { S = 8, M = 12, L = 16, XL = 22 }
+Theme.TextSize = { Caption = 14, Body = 16, Label = 20, Title = 30, Display = 64 } -- max sizes for TextScaled text
+Theme.Stroke = { Text = 2, Thin = 2, Card = 3, Panel = 4 }
+Theme.Motion = { Fast = 0.12, Pop = 0.22, Fill = 0.5, Count = 0.6, Banner = 1.3, Shine = 2.6 }
+Theme.MinTouch = 44 -- smallest tap target (px at UIScale 1)
+
+-- Rarity is never colour alone: each tier also has a pip count (diamond studs on the card), a badge numeral
+-- (Theme.RarityBadge), and from Epic up an animated shine; Legendary+ add a glow behind the model.
+Theme.RarityStyle = {
+	Common = { Pips = 1, Shine = false, Glow = false },
+	Uncommon = { Pips = 2, Shine = false, Glow = false },
+	Rare = { Pips = 3, Shine = false, Glow = false },
+	Epic = { Pips = 4, Shine = true, Glow = false },
+	Legendary = { Pips = 5, Shine = true, Glow = true },
+	Mythical = { Pips = 6, Shine = true, Glow = true },
+	RebirthExclusive = { Pips = 0, Shine = true, Glow = true, Label = "REBIRTH EXCLUSIVE" },
 }
 
 Theme.Rarity = {
@@ -85,6 +111,36 @@ Theme.Icon = {
 	RareReward = id(126584263616073),
 	Fight = id(123419885864493),
 	Inventory = id(121436621052656),
+	-- uploaded 2026-12-06 for UI v2 (#84)
+	Clash = id(109719054169757),
+	Cancel = id(94422739189651),
+	Defeat = id(101966394673432),
+	Damage = id(122897270563389),
+	Attack = id(113451971694758),
+	AttackCooldown = id(84025395340575),
+	Treadmill = id(88435270423875),
+	Weights = id(105754147122039),
+	AfkZone = id(132416860181520),
+	WinStreak = id(104256374838935),
+	EventRewards = id(107930588111904),
+	DailyReward = id(104821308975376),
+	Crates = id(138653221744856),
+	Arena = id(140551996435478),
+	Collection = id(110356593885333),
+	TrainingBonus = id(72281818873657),
+}
+
+-- Original textures drawn by assets/source-files/ui_textures.py (white/grey on transparent: tint with ImageColor3).
+Theme.Texture = {
+	Studs = id(101061472975553), -- 2x2 square studs, 128 px tile
+	Rays = id(78006069211364),
+	Glow = id(104340808916898),
+	Burst = id(76588873606681),
+	Ring = id(77175162563039),
+	Disc = id(86601742902436),
+	Stripes = id(111008641162763),
+	Wheel = id(78968823163632), -- 8 segments, segment 1 at the top, clockwise
+	Pointer = id(130350350681388),
 }
 
 Theme.RarityBadge = {
