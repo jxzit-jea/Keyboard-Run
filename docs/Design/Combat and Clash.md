@@ -1,8 +1,29 @@
 # Combat and Clash
 
-Status: **proposed** (Agent 1, 2026-12-06). Nothing here is approved or implemented. Numbers are starting points for the Phase 1 prototype, all in config.
+Status: **prototype implemented** (Agent 1, 2026-12-08, #86, owner chat request, [[Decisions]] D-019). Values are proposals in `src/shared/Config/Combat.luau`; formulas in [[Combat Formulas]]. Section 0 is what exists; sections 1+ are the original design (still the reference).
 
 Related: [[Game Design]], [[Animals and Training]], [[Progression and Economy]], [[Technical Architecture]]. Vault: [[LihFolk Vault V2/09 Gameplay Systems/Hitboxes and Hit Detection|Hitboxes and Hit Detection]], [[LihFolk Vault V2/03 Architecture and Networking/Client Prediction and Reconciliation for Combat|Client Prediction for Combat]], [[LihFolk Vault V2/22 Anti-Exploit and Security/Detecting Combat Exploits - Reach Rate and Aim|Detecting Combat Exploits]].
+
+## 0. Combat v1 as built (2026-12-08, #86)
+| Piece | File | What it does |
+|---|---|---|
+| Config | `src/shared/Config/Combat.luau` | Attack timings per size class + species overrides, clash window 0.14 s, hit stun 0.22 s, knockback, soft aim 70 deg, dash, stat curves, rings and reward tiers, rank caps, repeat-opponent taper, bot rules and difficulty profiles, camera |
+| Maths | `src/shared/Combat/Formulas.luau`, `ClashResolver.luau` | Snapshot, power, hits-to-kill band, bot stat solver; pending-hit clash resolver (server clock only) |
+| Server | `src/server/Combat/Arena.server.luau`, `Fighter.luau`, `Bot.luau` | Ring queue (humans first, bot after 6 s), fight lifecycle, state machine, server hit query, clash, dash, ring clamp + movement check, spectator eviction, settle (idempotent), cleanup, forfeit on leave |
+| Client | `src/client/Controllers/CombatController.client.luau`, `FightCamera.luau`, `AnimalAnimate.client.luau`, `src/client/Effects/CombatFX.client.luau` | Input (PC / touch / gamepad), third-person camera, attack / hit / clash / dash / win clips, VFX, sounds, camera kick |
+| UI | `src/client/UI/FightHUD.luau`, `ArenaPanel.luau` | Fight cards, timer, reward, ATTACK + DASH buttons with cooldowns, key hints, CLASH banner, result screen; ring entry card |
+
+**Lifecycle:** stand by a ring's pads, the ring card shows the tiers (above-rank tiers locked) -> FIGHT -> search 6 s (a human at the same ring and tier starts PvP at once) -> labelled bot if nobody comes -> both placed on the marks, frozen, camera snaps behind the animal -> 3 s countdown -> 90 s live -> KO, timeout (higher HP %) or forfeit -> server settles reward once -> result screen (REMATCH / CONTINUE) -> both returned outside the ring, controls and camera restored, ring released.
+
+**Attack:** `Ready -> Windup -> Active -> Recovery -> Ready`. The client sends only `CombatAction("Attack")`; the server starts the windup if Ready (0.08 s grace), applies soft aim once at the press (same rule for bots), samples its own hit query every server frame during Active (OBB closest point + cone, reach + 1 stud latency tolerance), one hit per attack id. A committed hit interrupts the target for 0.22 s (shorter than any attack cycle: no stun-lock). A missed attack is punishable through its full recovery.
+
+**Clash:** a valid hit is held for `ClashWindow` 0.14 s. If the target lands a valid hit on the attacker inside that window, both are cancelled: no damage, both recoil 0.25 s, pushed apart, `CombatEvent("Clash")` + CLASH banner. Clients never send timestamps.
+
+**Dash:** `CombatAction("Dash", x, z)`; direction = move input relative to the camera, or backwards when idle. Server allows it only from Ready, off cooldown (1.3 s), and adds a movement budget so the movement check accepts the burst. The ring clamp still applies (no escape through walls or ropes).
+
+**Camera:** behind and slightly above, free yaw/pitch (mouse lock, touch swipe, right stick), wheel / pinch zoom 0.6-1.5x of a size-scaled distance, sphere-cast collision, smoothing, local body fade when inside a giant. It never orbits to the opponent and never goes top-down; it snaps behind the animal only at fight start. CTRL frees the cursor; the result screen frees it automatically.
+
+**Verified in Studio (2026-12-08):** see [[Testing]] "Combat v1". Not verified: a live clash between two inputs, PvP with two real clients, real phones and controllers.
 
 ## 1. Pillars
 1. **One button.** Move + Attack. Nothing else in Phase 1.

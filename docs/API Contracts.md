@@ -37,6 +37,20 @@ All remotes are declared in `src/shared/Net/Remotes.luau` and created by the ser
 - Folders under the player: `Owned` (attribute `<AnimalId> = true`), `Wins` (attribute `<AnimalId>` = qualifying wins this cycle).
 - Clients only read these. Session-only: nothing is saved yet and nothing awards money or wins. The future data layer must keep the same names or bump this contract.
 
+### Combat v1 (2026-12-08, #86)
+- Provider: Agent 1 (`src/server/Combat/Arena.server.luau`)   Consumers: `CombatController`, `CombatFX`, `AnimalAnimate`, `FightHUD`, `ArenaPanel`
+- Status: proposed
+- `ArenaRequest` (client to server): `("Join", ringId: string, tierIndex: integer 1..3)` | `("Leave")` | `("Rematch")`. Server checks: ring exists, integer tier in range, player alive within 60 studs of the ring's pads, not fighting, tier reward <= rank cap (`Combat.RankCap`). Rematch re-joins the last ring and tier.
+- `CombatAction` (client to server): `("Attack")` | `("Dash", dirX: number, dirZ: number)`. Token bucket 12/s per player; direction must be finite and non-zero (normalised on the server). Intent only: the server decides timing, hits, damage, clashes.
+- `CombatEvent` (server to all clients, presentation only): `Start {ring, a, b}`, `Attack {m, aim, windup, total, id}`, `Hit {a, t, dmg, pos, kb, strength, hp, max}`, `Clash {a, b, pos, push}`, `Dash {m, dir}`, `Miss {m}`, `End {ring, winner, reason}` (`a`, `b`, `m`, `t`, `winner` are character models).
+- Player attributes during a fight: `FightId, FightPhase ("Countdown" | "Live" | "Ended"), FightPhaseEnd (server time), FightHealth, FightMaxHealth, FightOppHealth, FightOppMaxHealth, FightOpponentId, FightOpponentAnimal, FightOpponentName, FightOpponentBot, FightOpponentPower, FightPower, FightReward, FightClashes, FightResult ("Win" | "Loss" | "Draw"), FightRing, AttackReadyAt, DashReadyAt (server time), FightDashDistance, FightAttackName, FightDifficulty`.
+- After settling: `FightEarned`, `FightNote`, `FightReason ("KO" | "Time" | "Forfeit")`, `FightSummary` (JSON `{hits, dealt, taken, attacks, clashes, dashes, seconds, opponent, oppAnimal, bot}`), counters `Fights`, `PvPWins`, `BotWins`. Qualifying PvP wins also add to the `Wins` folder (rebirth); bot wins never do.
+- Queue attributes: `ArenaState ("Searching" | "RingBusy")`, `ArenaRing`, `ArenaTier`, `ArenaSearchEnd`.
+- Character attributes: `FightId`, `FightState`, `BodyHeight`, `BodyLength`, `IsBot` (bots, tag `AnimalBot`). Local-only (client prediction): `LocalAttackAt`, `LocalDashAt`.
+- GUI BindableEvents in `PlayerGui.BeastUI`: `AttackRequested`, `DashRequested` (touch buttons -> `CombatController`).
+- Workspace: `ArenaReady` (bool), `DayNightOffset` (seconds, [[Day Night Cycle]]). Lighting (local): `Clock`, `Night`.
+- Map contract: `workspace.Map.Rings/<Model>` with attribute `RingId` (`Beginner|Standard|Advanced|Open`) and parts `Canvas`, `FighterMark1/2`, `Pad1/2`.
+
 ## UI modules v1 (2026-12-06, #78)
 - `Shared.UI.Theme`: colours, fonts, rarity colours, stat colours, icon asset ids. Only place for them.
 - `Shared.UI.Kit`: `make, round, stroke, sheen, text, icon, button, bar, chip, tag, toast, panel, tabs, grid, confirm`. `panel(gui, title, icon, colour)` returns `{Root, Body, Open, Close, IsOpen, OnClose}`; a panel may define `Show()`.

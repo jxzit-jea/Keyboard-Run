@@ -118,6 +118,8 @@ Theme.Icon = {
 	Damage = id(122897270563389),
 	Attack = id(113451971694758),
 	AttackCooldown = id(84025395340575),
+	-- uploaded 2026-12-08 (#86): original, assets/ui-icons/dash__normal.svg
+	Dash = id(105808061346591),
 	Treadmill = id(88435270423875),
 	Weights = id(105754147122039),
 	AfkZone = id(132416860181520),

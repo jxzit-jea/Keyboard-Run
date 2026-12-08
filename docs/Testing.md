@@ -126,3 +126,21 @@ Not tested: phone and gamepad input, two players at once, animals fighting insid
 | Size lineup | `workspace.SizeComparison` rebuilt in Edit with `AnimalBuild` at registry scale, translucent target boxes removed, screenshot | PASS: 14 real models side by side, labels show measured height and length |
 | Place saved | `save_place` | PASS: Team Create version 46 |
 Not tested: clip look in game for the 11 (walk/attack by eye), rings with the new animals, phone and gamepad.
+
+### 2026-12-08 Combat v1, HUD v3, day/night (Agent 1, #86), Studio integration place
+| Check | How | Result |
+| --- | --- | --- |
+| `rojo build default.project.json` | after every change | PASS |
+| Formulas, clash resolver, bot solver (~25 checks) | `tests/CombatLogic.spec.luau` run in the Studio server datamodel | PASS |
+| Ring card at the Beginner ring, tiers 25/50/100, rank cap | playtest, screenshot | PASS |
+| Join -> search countdown -> labelled bot after 6 s (BOT T-REX / MONKEY / PENGUIN, Beginner) | `ArenaRequest("Join")` from the client, attributes read back | PASS |
+| Power match: player 109 vs bots 110, 114, 105 | fight attributes | PASS (all within 90-110 %; 114 is 104.6 %) |
+| Camera: Scriptable during the fight, behind the animal at start (look dot facing = 1.00, distance 16.5 for a Lion), Custom + default mouse after | client reads | PASS after fix (first run started in front of the animal) |
+| Attack: 3 landed hits of 11 damage on the bot through `AttackRequested` | driven client, `CombatEvent` log | PASS |
+| Dash: 18.1 studs moved (configured 16.3), server broadcast `Dash`, `DashReadyAt` set | driven client | PASS (10 % overshoot noted in [[Known Bugs]]) |
+| Dash refused while attacking (client and server rule) | driven client | PASS (as designed) |
+| KO -> settle once -> result screen (DEFEAT, taken 113, time 0:35, bot note) -> returned outside the ring, camera restored | idle player vs bot | PASS |
+| REMATCH re-queues the same ring and tier | `ArenaRequest("Rematch")` | PASS |
+| Fight HUD cards, BOT badge, timer, reward, key hints; touch ATTACK/DASH layout with cooldown cover | screenshots (touch layout forced visible on desktop) | PASS |
+| Night at 22:00 via `DayNightOffset`: Night 1.00, lit ring, HUD day pill | playtest, screenshot | PASS |
+| Live clash between two inputs, PvP with two clients, phone and controller hardware, full 20-min cycle, all 14 animals in fights | - | NOT RUN |

@@ -103,3 +103,4 @@ The authoritative per-export inventory is `assets/branding/manifest.json` (244 e
 ## Discovery artwork — 6 December 2026
 
 Three square PNG icons and three wide JPEG thumbnails for the Roblox Home feed and game detail page. Built-in ImageGen used the project's animal and gym renders as references. The 512 px icons and 1920 × 1080 thumbnails have been reviewed at feed size. Original raster masters, prompts, export sizes, and alt text accompany the artwork. Owner selection and Roblox upload are pending. [Gallery](../../assets/branding/discovery/index.html) · [Manifest](../../assets/branding/discovery/manifest.json)
+| Dash icon | `assets/ui-icons/dash__normal.svg`, `dash__mono.svg`, `.png` (128 px) | Original vector paths, Agent 1, 2026-12-08 (#86), same style as the Codex set | Uploaded `rbxassetid://105808061346591` (256 px), `Theme.Icon.Dash` |

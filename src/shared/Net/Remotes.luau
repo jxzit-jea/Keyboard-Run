@@ -9,6 +9,10 @@ local EVENTS = {
 	"ChooseAnimal", -- client -> server: (species: string). Server validates and turns the player into that animal.
 	-- PROPOSED (#84), no server handler yet: the client only fires it when the server offered RebirthSkinChoices.
 	"ChooseRebirthSkin", -- client -> server: (choice: "Animal:Skin"). Must be one of the offered choices; once per rebirth.
+	-- #86 combat (docs/API Contracts.md "Combat v1"):
+	"CombatAction", -- client -> server: ("Attack") | ("Dash", dirX: number, dirZ: number). Intent only; rate-limited.
+	"CombatEvent", -- server -> clients: (kind: string, data: table) Hit / Clash / Attack / Dash / KO presentation.
+	"ArenaRequest", -- client -> server: ("Join", ringId, tierIndex) | ("Leave") | ("Rematch"). Server validates all.
 }
 
 local Remotes = {}

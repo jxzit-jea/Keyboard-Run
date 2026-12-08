@@ -16,6 +16,9 @@ local Theme = require(UI:WaitForChild("Theme"))
 local Kit = require(UI:WaitForChild("Kit"))
 local Preview = require(UI:WaitForChild("AnimalPreview"))
 local Animals = require(Shared:WaitForChild("Config"):WaitForChild("Animals"))
+local DayNight = require(Shared:WaitForChild("Config"):WaitForChild("DayNight"))
+local Formulas = require(Shared:WaitForChild("Combat"):WaitForChild("Formulas"))
+local Lighting = game:GetService("Lighting")
 local C = Theme.Color
 
 local gui = Kit.make("ScreenGui", {
@@ -130,7 +133,7 @@ local stats = ctx.scaled(Kit.make("Frame", {
 	Name = "Stats",
 	BackgroundTransparency = 1,
 	Position = UDim2.fromOffset(12, 12),
-	Size = UDim2.fromOffset(250, 260),
+	Size = UDim2.fromOffset(250, 300),
 }, gui))
 Kit.make("UIListLayout", { Padding = UDim.new(0, 8), SortOrder = Enum.SortOrder.LayoutOrder }, stats)
 local moneyChip, moneyText = Kit.chip(stats, Theme.Icon.Money, C.Gold, UDim2.fromOffset(210, 44))
@@ -146,7 +149,7 @@ local equipped = Kit.make("TextButton", {
 	Text = "",
 	AutoButtonColor = false,
 	BackgroundColor3 = C.PanelDark,
-	Size = UDim2.fromOffset(240, 96),
+	Size = UDim2.fromOffset(240, 128),
 	LayoutOrder = 1,
 }, stats)
 Kit.round(equipped, 16)
@@ -179,6 +182,68 @@ local equippedInfo = Kit.text(equipped, "Tap to open Animals", {
 })
 local pipsHolder = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.new(1, -104, 0, 16), Position = UDim2.fromOffset(96, 68) }, equipped)
 local portraitHandle: any = nil
+-- combat power (same formula the arena uses for matchmaking) + the four trained stats of the equipped animal
+local powerPill = Kit.pill(equipped, "", C.Gold, UDim2.fromOffset(70, 22), UDim2.new(1, -8, 0, 64), Vector2.new(1, 0))
+powerPill.Visible = false
+local statRow = Kit.make("Frame", { BackgroundColor3 = C.Outline, BackgroundTransparency = 0.35, Size = UDim2.new(1, -14, 0, 28), Position = UDim2.fromOffset(7, 94) }, equipped)
+Kit.round(statRow, 8)
+Kit.make("UIListLayout", { FillDirection = Enum.FillDirection.Horizontal, HorizontalAlignment = Enum.HorizontalAlignment.Center, VerticalAlignment = Enum.VerticalAlignment.Center, Padding = UDim.new(0, 2) }, statRow)
+local statLabels: { [string]: TextLabel } = {}
+for i, key in Theme.Stat.Order do
+	local cell = Kit.make("Frame", { BackgroundTransparency = 1, Size = UDim2.fromOffset(55, 26), LayoutOrder = i }, statRow)
+	Kit.icon(cell, (Theme.Icon :: any)[key], UDim2.fromOffset(24, 24), UDim2.new(0, 0, 0.5, 0), Vector2.new(0, 0.5))
+	statLabels[key] = Kit.text(cell, "-", {
+		TextColor3 = Theme.Stat.Color[key],
+		Size = UDim2.new(1, -26, 0, 18),
+		Position = UDim2.new(0, 26, 0.5, 0),
+		AnchorPoint = Vector2.new(0, 0.5),
+		TextXAlignment = Enum.TextXAlignment.Left,
+		MaxText = 16,
+	})
+end
+statRow.Visible = false
+local statConn: RBXScriptConnection? = nil
+local function refreshStatsRow()
+	local id = player:GetAttribute("Animal")
+	local def = if typeof(id) == "string" then Animals[id] else nil
+	statRow.Visible = def ~= nil
+	powerPill.Visible = def ~= nil
+	if not def then
+		return
+	end
+	local folder = player:FindFirstChild("TrainingStats")
+	local trained = folder and folder:FindFirstChild(def.Id)
+	local values = if trained then trained:GetAttributes() else def.Stats
+	for _, key in Theme.Stat.Order do
+		local v = values[key]
+		if typeof(v) == "number" then
+			Kit.countUp(statLabels[key], v, function(x)
+				return if x >= 100 then Kit.abbrev(x) else string.format("%.1f", x):gsub("%.0$", "")
+			end)
+		else
+			statLabels[key].Text = "-"
+		end
+	end
+	local ok, snap = pcall(Formulas.snapshot, def, values)
+	powerPill.Text = if ok then "PWR " .. tostring(math.floor(snap.Power + 0.5)) else "PWR -"
+end
+local function watchStats()
+	if statConn then
+		statConn:Disconnect()
+		statConn = nil
+	end
+	local id = player:GetAttribute("Animal")
+	local folder = player:FindFirstChild("TrainingStats")
+	local trained = if folder and typeof(id) == "string" then folder:FindFirstChild(id) else nil
+	if trained then
+		statConn = trained.AttributeChanged:Connect(refreshStatsRow)
+	elseif folder then
+		statConn = folder.ChildAdded:Connect(function()
+			task.defer(watchStats)
+		end)
+	end
+	refreshStatsRow()
+end
 equipped.Activated:Connect(function()
 	local id = player:GetAttribute("Animal")
 	ctx.open("Animals", if typeof(id) == "string" then id else nil)
@@ -232,12 +297,14 @@ end
 player.AttributeChanged:Connect(function(name)
 	if name == "Animal" then
 		refreshEquipped()
+		watchStats()
 		local def = Animals[player:GetAttribute("Animal") :: any]
 		if def then
 			ctx.toast("You are now a " .. def.DisplayName .. "!", Theme.Rarity[def.Rarity])
 		end
 	elseif name == "Money" or name == "Rank" or name == "Rebirths" then
 		refreshStats()
+
 	end
 end)
 
@@ -258,6 +325,36 @@ local rampageButton = Kit.make("TextButton", { Text = "", BackgroundTransparency
 rampageButton.Activated:Connect(function()
 	ctx.open("Rampage")
 end)
+-- day/night phase pill (DayNight.client writes Lighting.Clock / Lighting.Night locally from server time)
+local dayChip = Kit.make("Frame", {
+	BackgroundColor3 = C.PanelDark,
+	BackgroundTransparency = 0.1,
+	AnchorPoint = Vector2.new(0.5, 0),
+	Position = UDim2.new(0.5, 0, 0, 52),
+	Size = UDim2.fromOffset(170, 28),
+}, rampage)
+Kit.round(dayChip, 10)
+local dayStroke = Kit.stroke(dayChip, C.Gold, 2)
+local dayDisc = Kit.make("Frame", { BackgroundColor3 = C.Gold, Size = UDim2.fromOffset(18, 18), Position = UDim2.new(0, 8, 0.5, 0), AnchorPoint = Vector2.new(0, 0.5) }, dayChip)
+Kit.round(dayDisc, 9)
+Kit.stroke(dayDisc, C.Outline, 2)
+local dayText = Kit.text(dayChip, "", { Size = UDim2.new(1, -40, 0, 18), Position = UDim2.new(0, 32, 0.5, 0), AnchorPoint = Vector2.new(0, 0.5), TextXAlignment = Enum.TextXAlignment.Left, MaxText = 16 })
+local SUN, MOON = Color3.fromRGB(255, 205, 70), Color3.fromRGB(170, 200, 255)
+local function refreshDay()
+	local clock = Lighting:GetAttribute("Clock")
+	if typeof(clock) ~= "number" then
+		dayChip.Visible = false
+		return
+	end
+	dayChip.Visible = true
+	local night = Lighting:GetAttribute("Night")
+	local n = if typeof(night) == "number" then night else 0
+	local color = SUN:Lerp(MOON, math.clamp(n, 0, 1))
+	dayDisc.BackgroundColor3 = color
+	dayStroke.Color = color
+	local h = math.floor(clock) % 24
+	dayText.Text = string.format("%s  %02d:%02d", string.upper(DayNight.phaseName(clock)), h, math.floor((clock % 1) * 60))
+end
 local rampagePulse: Tween? = nil
 local function refreshRampage()
 	local active = workspace:GetAttribute("RampageActive") == true
@@ -328,6 +425,12 @@ for i, n in NAV do
 end
 -- Wheel availability: server attribute WheelReadyAt (server time of the next free spin). Missing = no wheel service.
 local wheelTag = Kit.tag(navButtons.Wheel.Frame, "SOON", C.GreyDark)
+-- Rebirth availability (server attribute RebirthEligible)
+local rebirthTag = Kit.tag(navButtons.Rebirth.Frame, "READY!", C.Green)
+local function refreshRebirthTag()
+	rebirthTag.Visible = player:GetAttribute("RebirthEligible") == true
+end
+player:GetAttributeChangedSignal("RebirthEligible"):Connect(refreshRebirthTag)
 local function refreshWheel()
 	local left = ctx.secondsUntil(player:GetAttribute("WheelReadyAt"))
 	if not left then
@@ -371,6 +474,7 @@ for name, p in panels do
 	end
 end
 local fight = require(script.Parent:WaitForChild("FightHUD"))(ctx)
+require(script.Parent:WaitForChild("ArenaPanel"))(ctx)
 
 if workspace.CurrentCamera then
 	workspace.CurrentCamera:GetPropertyChangedSignal("ViewportSize"):Connect(rescale)
@@ -380,10 +484,18 @@ refreshStats()
 refreshEquipped()
 refreshRampage()
 refreshWheel()
+refreshRebirthTag()
+watchStats()
+player.ChildAdded:Connect(function(c)
+	if c.Name == "TrainingStats" then
+		task.defer(watchStats)
+	end
+end)
 task.spawn(function()
 	while gui.Parent do
 		refreshRampage()
 		refreshWheel()
+		refreshDay()
 		task.wait(1)
 	end
 end)
